@@ -3,6 +3,8 @@
 **Author:** Kamen Petrov Levi (independent researcher) · kamenlevi@gmail.com · ORCID [0009-0003-1626-5919](https://orcid.org/0009-0003-1626-5919)
 **Conjecture:** [Claude Conjectures #199](https://conjectures.claude.com/genome-gazing/199), *"Some archaea with extremely small genomes may translate the glutamine codon CAG mainly as glutamate"* (the conjecture page's title; this repository concerns its *Sukunaarchaeum* clade)
 **Archive:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25463002.svg)](https://doi.org/10.5281/zenodo.25463002) (code and data, concept DOI: always resolves to the latest version)
+**Preprint:** Levi KP (2026). Zenodo. [doi:10.5281/zenodo.25463413](https://doi.org/10.5281/zenodo.25463413)
+**Paper:** [`manuscript/manuscript.pdf`](manuscript/manuscript.pdf) (the report below as a PDF; layout only)
 **Report:** [`audit/fix/REPORT_REVISED.md`](audit/fix/REPORT_REVISED.md) (the only write-up of this project that should be cited; revised after an independent audit)
 **Superseded:** the first-pass `REPORT.md`, `ANTHROPIC_FEEDBACK.txt` and `figures/Fig1_*` are archived, unchanged, in `original_antigravity_superseded/`. They contain claims that the audit withdrew (listed in section 8 of the revised report) and are kept only for provenance.
 
@@ -86,4 +88,4 @@ The first version (Google Antigravity, Gemini) was reviewed by an independent Cl
 
 ## Licence, citation and AI disclosure
 
-Code: MIT. Text, figures and tables: CC BY 4.0 (`LICENSE`). Citation: `CITATION.cff`; the code and data archive is doi:[10.5281/zenodo.25463002](https://doi.org/10.5281/zenodo.25463002). AI use is described in `AI_DISCLOSURE.md`: Google Antigravity (Gemini) wrote the original pipeline; Anthropic Claude (Claude Code) audited it and wrote the revised analyses and text; both under the author's direction; the author is responsible for the content.
+Code: MIT. Text, figures and tables: CC BY 4.0 (`LICENSE`). Cite the preprint, Levi KP (2026), Zenodo, doi:[10.5281/zenodo.25463413](https://doi.org/10.5281/zenodo.25463413), or this repository: Levi KP (2026), Zenodo, doi:[10.5281/zenodo.25463002](https://doi.org/10.5281/zenodo.25463002) (`CITATION.cff`). AI use is described in `AI_DISCLOSURE.md`: Google Antigravity (Gemini) wrote the original pipeline; Anthropic Claude (Claude Code) audited it and wrote the revised analyses and text; both under the author's direction; the author is responsible for the content.

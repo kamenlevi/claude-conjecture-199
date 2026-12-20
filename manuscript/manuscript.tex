@@ -102,14 +102,14 @@
   pdfcreator={LaTeX via pandoc}}
 
 \ifXeTeX
-\special{pdf:trailerid [ <3cdc83fefeb8b949d919bbe199c8272a> <3cdc83fefeb8b949d919bbe199c8272a> ]}
+\special{pdf:trailerid [ <33e997b4866e03ed1711d5b2d9876832> <33e997b4866e03ed1711d5b2d9876832> ]}
 \fi
 \ifPDFTeX
 \pdftrailerid{}
-\pdftrailer{/ID [ <3cdc83fefeb8b949d919bbe199c8272a> <3cdc83fefeb8b949d919bbe199c8272a> ]}
+\pdftrailer{/ID [ <33e997b4866e03ed1711d5b2d9876832> <33e997b4866e03ed1711d5b2d9876832> ]}
 \fi
 \ifLuaTeX
-\pdfvariable trailerid {[ <3cdc83fefeb8b949d919bbe199c8272a> <3cdc83fefeb8b949d919bbe199c8272a> ]}
+\pdfvariable trailerid {[ <33e997b4866e03ed1711d5b2d9876832> <33e997b4866e03ed1711d5b2d9876832> ]}
 \fi
 
 \title{Independent computational check of Claude Conjecture \#199,
@@ -125,7 +125,9 @@ revised after audit}
 doi:\href{https://doi.org/10.5281/zenodo.25463002}{\mbox{10.5281/zenodo.25463002}}
 (GitHub repository
 \texttt{kamenlevi/\allowbreak{}claude-\allowbreak{}conjecture-\allowbreak{}199},
-archived on Zenodo).
+archived on Zenodo). \textbf{Preprint:}
+doi:\href{https://doi.org/10.5281/zenodo.25463413}{\mbox{10.5281/zenodo.25463413}}
+(Zenodo).
 
 \textbf{Conjecture}
 (\url{https://conjectures.claude.com/genome-gazing/199}):
@@ -1576,8 +1578,16 @@ New scripts and outputs are in
 \texttt{tables/\allowbreak{}}, \texttt{figures/\allowbreak{}}); nothing
 in \texttt{scripts/\allowbreak{}}, \texttt{results/\allowbreak{}},
 \texttt{tables/\allowbreak{}} or \texttt{figures/\allowbreak{}} of the
-original project was modified (hash manifest in
-\texttt{logs/\allowbreak{}original\_\allowbreak{}manifest\_\allowbreak{}sha256.\allowbreak{}txt}).
+original project was modified (hash manifests in
+\texttt{logs/\allowbreak{}}:
+\texttt{original\_\allowbreak{}manifest\_\allowbreak{}sha256.\allowbreak{}txt}
+at the first-pass locations and
+\texttt{original\_\allowbreak{}manifest\_\allowbreak{}sha256\_\allowbreak{}archived.\allowbreak{}txt}
+after the first-pass \texttt{REPORT.\allowbreak{}md},
+\texttt{ANTHROPIC\_\allowbreak{}FEEDBACK.\allowbreak{}txt} and
+\texttt{figures/\allowbreak{}Fig1\_\allowbreak{}*} were moved unchanged
+to
+\texttt{original\_\allowbreak{}antigravity\_\allowbreak{}superseded/\allowbreak{}}).
 Revised figure:
 \texttt{figures/\allowbreak{}Fig1\_\allowbreak{}revised.\allowbreak{}png}
 (supersedes the original Fig. 1). Revised tables:
@@ -1592,13 +1602,18 @@ order: \texttt{r0}, \texttt{r1}, \texttt{r1b}, \texttt{r2}, \texttt{r3},
 \texttt{r4\_\allowbreak{}run\_\allowbreak{}trnascan.\allowbreak{}sh},
 \texttt{r4\_\allowbreak{}parse\_\allowbreak{}trnas}, \texttt{r4b},
 \texttt{r5}, \texttt{r6}, \texttt{r7}, \texttt{r8}, \texttt{r9},
-\texttt{fig1\_\allowbreak{}revised},
-\texttt{build\_\allowbreak{}report}, \texttt{check\_\allowbreak{}text}.
-Software: DIAMOND 2.2.9, MAFFT 7.526, IQ-TREE 3.1.4 (single-core build),
-HMMER 3.4, Infernal 1.1.5, tRNAscan-SE 2.0.12, Python 3.14.7 with
-Biopython 1.89, SciPy 1.18.1, pandas 3.1.2, NumPy 2.5.5, matplotlib
-3.11.2. Tools for R4 were built from source (Infernal 1.1.5, tRNAscan-SE
-2.0.12; build commands in the repository
+\texttt{r10} (page facts; needs the locally retained copy of the
+conjecture page, which is not redistributed, and otherwise the committed
+\texttt{results/\allowbreak{}page\_\allowbreak{}facts\_\allowbreak{}199.\allowbreak{}json}
+is used), \texttt{fig1\_\allowbreak{}revised},
+\texttt{build\_\allowbreak{}report}, \texttt{check\_\allowbreak{}text};
+\texttt{build\_\allowbreak{}manuscript.\allowbreak{}sh} then builds
+\texttt{manuscript/\allowbreak{}manuscript.\allowbreak{}pdf} from this
+report (layout only). Software: DIAMOND 2.2.9, MAFFT 7.526, IQ-TREE
+3.1.4 (single-core build), HMMER 3.4, Infernal 1.1.5, tRNAscan-SE
+2.0.12, Python 3.14.7 with Biopython 1.89, SciPy 1.18.1, pandas 3.1.2,
+NumPy 2.5.5, matplotlib 3.11.2. Tools for R4 were built from source
+(Infernal 1.1.5, tRNAscan-SE 2.0.12; build commands in the repository
 \texttt{README.\allowbreak{}md}); compute was run at low priority
 (\texttt{nice -\allowbreak{}n 15}); thread counts are set in each script
 (tRNAscan-SE two threads, IQ-TREE one, DIAMOND per

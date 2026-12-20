@@ -542,6 +542,7 @@ t1o.insert(3, "genetic_code_used", [int(gst.loc[g, "code"]) for g in t1o.genome]
 t1o.to_csv(F / "tables/TableS1_codon_meaning_rerun.tsv", sep="\t", index=False)
 pd.read_csv(R / "r2_core_tests.tsv", sep="\t").to_csv(F / "tables/TableS3_core_tests_gene_level.tsv", sep="\t", index=False)
 
+N["preprint_doi"] = "10.5281/zenodo.25463413"  # concept DOI of the Zenodo preprint record (assigned by Zenodo; not data-derived)
 N["code_doi"] = "10.5281/zenodo.25463002"  # concept DOI of the GitHub/Zenodo code archive (assigned by Zenodo; not data-derived)
 
 # ------------------------------------------------------------------ render

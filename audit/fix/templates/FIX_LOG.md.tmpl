@@ -74,6 +74,13 @@ An independent subagent recomputed the numbers from the source tables (`logs/num
 | Audit coordinator: cite the page's own Limitations | done | Report section 10 table: each of the page's four Limitations paragraphs against what this analysis adds; tRNA origin (section 4), contig description (section 7) and GatDE (section 6) now cite the page; "unblinded" status of the page's AP040136 test stated. |
 | Audit coordinator: "What this cannot settle" | done | Report section 10 paragraph (alignment cannot show translation; mass spectrometry of the proteins would), mirrored in the README table and the feedback text; assessment wording changed to "consistent with". |
 
+## Fifth round (list correction and preprint DOI)
+
+| Item | Status | What was done |
+|---|---|---|
+| Report section 12 lists what produced what | list correction | Added `r10_page_facts` (writes `page_facts_199.json` from the locally retained page copy), `build_manuscript.sh` (PDF from this report, layout only) and the second hash manifest (`original_manifest_sha256_archived.txt`, after the three superseded files were moved to `original_antigravity_superseded/`). No claim, number or analysis changed. |
+| Preprint DOI | inserted | {{preprint_doi}} added to the report header, README (Preprint line, Paper line, citation sentence) and the feedback text. `CITATION.cff` and `.zenodo.json` carry only the code DOI, as in the author's other repositories. `manuscript/manuscript.pdf` was rebuilt from the changed report, so it differs from the file first uploaded to the preprint record by these two additions. |
+
 ## Things this log does not claim
 
 * The mechanism (tRNA/GatDE) and translation of CAG as Glu remain untested.
