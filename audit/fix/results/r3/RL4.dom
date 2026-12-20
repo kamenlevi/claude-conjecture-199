@@ -1,0 +1,23 @@
+#                                                                                                                                      --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                  accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                          ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+GCA_030055615.1@@GCA_030055615.1|JASFYN010000002.1|219_65945_66734_m           -            263 RL4                  -            254  6.7e-124  412.1   2.6   1   1  4.7e-127  7.8e-124  411.9   2.6     1   253     7   259     7   260 1.00 -
+GCF_000016525.1@@GCF_000016525.1|NC_009515.1|877_720802_721564_m               -            254 RL4                  -            254    6e-116  386.0   3.8   1   1    4e-119  6.7e-116  385.9   3.8     1   253     1   253     1   254 0.99 -
+GCF_000017185.1@@GCF_000017185.1|NC_009635.1|771_834415_835183_m               -            256 RL4                  -            254  1.9e-113  377.8   2.5   1   1  1.3e-116  2.2e-113  377.6   2.5     1   253     5   256     5   256 0.99 -
+GCA_027068385.1@@GCA_027068385.1|JAMOTR010000004.1|9_2410_3169_m               -            253 RL4                  -            254  2.7e-108  360.9   3.2   1   1  1.8e-111    3e-108  360.8   3.2     1   253     1   250     1   251 0.99 -
+GCA_018829335.1@@GCA_018829335.1|JAHJUD010000073.1|3_986_1787_m                -            267 RL4                  -            254     2e-91  305.7   6.2   1   1   1.6e-94   2.6e-91  305.3   6.2     1   253     1   266     1   267 0.95 -
+GCA_035655375.1@@GCA_035655375.1|DASRUO010000033.1|5_2812_3664_m               -            284 RL4                  -            254   7.4e-81  271.0   9.0   1   1   7.5e-84   1.2e-80  270.3   9.0     1   251     1   266     1   269 0.93 -
+GCA_000008085.1@@GCA_000008085.1|AE017199.1|221_133826_134630_p                -            268 RL4                  -            254   4.6e-79  265.2   0.4   1   1   3.5e-82   5.7e-79  264.9   0.4     1   252     1   264     1   266 0.90 -
+ERZ21818090@@ERZ21818090|NODE_4_length_116670_cov_4.252808|52_23722_24442_m    -            240 RL4                  -            254   3.4e-22   78.8   0.0   1   2   8.8e-23   1.5e-19   70.2   0.0     2   165     5   173     1   178 0.90 -
+ERZ21818090@@ERZ21818090|NODE_4_length_116670_cov_4.252808|52_23722_24442_m    -            240 RL4                  -            254   3.4e-22   78.8   0.0   2   2    0.0016       2.6    7.1   0.0   194   250   179   236   173   240 0.85 -
+ERZ28654971@@ERZ28654971|TARA_SAMEA4397265_METAG-scaffold_5|77_126736_127447_m -            237 RL4                  -            254   4.8e-05   22.6   0.3   1   1   4.4e-08   7.3e-05   22.0   0.3    50   117    62   130    42   138 0.85 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL4.hmm
+# Target file:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa
+# Option settings: hmmsearch -o /dev/null --domtblout /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL4.dom -E 1e-3 --cpu 1 /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL4.hmm /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa 
+# Current dir:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199
+# Date:            Sun Dec 20 18:44:47 2026
+# [ok]

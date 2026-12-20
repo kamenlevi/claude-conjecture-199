@@ -1,0 +1,20 @@
+#                                                                                                                                    --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                        ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+GCA_030055615.1@@GCA_030055615.1|JASFYN010000003.1|255_198408_198588_m       -             60 RL37                 -             62   4.7e-32  109.4  12.0   1   1   2.4e-35   5.1e-32  109.3  12.0     2    62     1    60     1    60 0.97 -
+GCF_000016525.1@@GCF_000016525.1|NC_009515.1|1747_181740_181926_m            -             62 RL37                 -             62   2.7e-31  107.0  12.4   1   1   1.3e-34   2.8e-31  106.9  12.4     2    59     2    58     1    62 0.93 -
+GCF_000091665.1@@GCF_000091665.1|NC_000909.1|1788_91674_91857_m              -             61 RL37                 -             62   7.9e-31  105.5  14.6   1   1     4e-34   8.6e-31  105.4  14.6     1    62     1    61     1    61 0.98 -
+GCF_000017185.1@@GCF_000017185.1|NC_009635.1|1545_314987_315173_p            -             62 RL37                 -             62   2.7e-30  103.8  12.0   1   1   1.4e-33   2.9e-30  103.7  12.0     1    61     1    61     1    62 0.98 -
+GCA_000008085.1@@GCA_000008085.1|AE017199.1|585_5539_5707_m                  -             56 RL37                 -             62     4e-23   80.8  17.7   1   1   2.1e-26   4.6e-23   80.6  17.7     6    58     4    55     2    56 0.95 -
+ERZ21818090@@ERZ21818090|NODE_4_length_116670_cov_4.252808|136_57481_57619_m -             46 RL37                 -             62   5.1e-10   38.8  12.1   1   1   2.6e-13   5.6e-10   38.7  12.1    14    47     7    40     2    46 0.91 -
+AP040136@@AP040136|AP040136.1|179_186339_186555_m                            -             72 RL37                 -             62   6.4e-09   35.3  13.4   1   1   4.4e-12   9.3e-09   34.8  13.4    11    48     9    45     3    67 0.83 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL37.hmm
+# Target file:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa
+# Option settings: hmmsearch -o /dev/null --domtblout /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL37.dom -E 1e-3 --cpu 1 /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL37.hmm /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa 
+# Current dir:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199
+# Date:            Sun Dec 20 18:44:45 2026
+# [ok]

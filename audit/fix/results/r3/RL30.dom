@@ -1,0 +1,25 @@
+#                                                                                                                                     --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                 accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                         ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+GCF_000091665.1@@GCF_000091665.1|NC_000909.1|1263_419151_419613_p             -            154 RL30                 -            155   1.4e-72  242.5   1.1   1   1   1.1e-75   1.6e-72  242.3   1.1     1   155     1   154     1   154 0.99 -
+GCA_030055615.1@@GCA_030055615.1|JASFYN010000002.1|364_56498_56951_m          -            151 RL30                 -            155   3.4e-67  225.0   1.0   1   1   2.5e-70   3.8e-67  224.9   1.0     1   155     1   151     1   151 0.99 -
+GCF_000017185.1@@GCF_000017185.1|NC_009635.1|1167_1460125_1460587_p           -            154 RL30                 -            155   5.1e-66  221.2   1.6   1   1   3.8e-69   5.7e-66  221.0   1.6     1   155     1   154     1   154 0.99 -
+GCF_000016525.1@@GCF_000016525.1|NC_009515.1|1336_711112_711568_m             -            152 RL30                 -            155   1.1e-62  210.4   0.2   1   1   7.8e-66   1.2e-62  210.3   0.2     3   155     2   152     1   152 0.99 -
+GCA_000008085.1@@GCA_000008085.1|AE017199.1|392_282424_282889_m               -            155 RL30                 -            155   4.1e-60  202.0   0.7   1   1     3e-63   4.5e-60  201.9   0.7     1   153     1   153     1   155 0.97 -
+GCA_035655375.1@@GCA_035655375.1|DASRUO010000128.1|3_1096_1555_m              -            153 RL30                 -            155   1.1e-53  181.1   0.6   1   1   8.1e-57   1.2e-53  181.0   0.6     1   155     1   153     1   153 0.98 -
+GCA_018829335.1@@GCA_018829335.1|JAHJUD010000008.1|4_0_234_m                  -             78 RL30                 -            155   7.4e-28   97.2   2.0   1   1   5.4e-31     8e-28   97.1   2.0     1    79     1    78     1    78 0.98 -
+AP040136@@AP040136|AP040136.1|139_27230_27623_m                               -            131 RL30                 -            155   4.6e-21   75.2   0.1   1   2   2.9e-13   4.3e-10   39.5   0.0     3    60     5    62     1    68 0.91 -
+AP040136@@AP040136|AP040136.1|139_27230_27623_m                               -            131 RL30                 -            155   4.6e-21   75.2   0.1   2   2   8.1e-12   1.2e-08   34.8   0.1    95   154    67   123    60   124 0.85 -
+ERZ21818090@@ERZ21818090|NODE_4_length_116670_cov_4.252808|100_63292_63658_m  -            122 RL30                 -            155     7e-09   35.6   0.4   1   2   5.4e-09   8.1e-06   25.6   0.0     1    68     7    73     5    78 0.96 -
+ERZ21818090@@ERZ21818090|NODE_4_length_116670_cov_4.252808|100_63292_63658_m  -            122 RL30                 -            155     7e-09   35.6   0.4   2   2   0.00025      0.37   10.5   0.1   107   133    71    96    69   113 0.76 -
+ERZ28654971@@ERZ28654971|TARA_SAMEA4397265_METAG-scaffold_5|142_23807_24122_p -            105 RL30                 -            155   0.00017   21.3   0.0   1   1   1.4e-07   0.00021   21.0   0.0     1   100     1    97     1   102 0.80 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL30.hmm
+# Target file:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa
+# Option settings: hmmsearch -o /dev/null --domtblout /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL30.dom -E 1e-3 --cpu 1 /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL30.hmm /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa 
+# Current dir:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199
+# Date:            Sun Dec 20 18:44:43 2026
+# [ok]

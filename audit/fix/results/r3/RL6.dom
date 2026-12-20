@@ -1,0 +1,26 @@
+#                                                                                                                                              --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                          accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                  ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+GCF_000091665.1@@GCF_000091665.1|NC_000909.1|1136_416286_416832_p                      -            182 RL6                  -            182   4.4e-85  283.6  10.0   1   1   4.2e-88   4.8e-85  283.5  10.0     1   181     1   181     1   182 0.99 -
+GCA_030055615.1@@GCA_030055615.1|JASFYN010000002.1|328_59023_59563_m                   -            180 RL6                  -            182   2.7e-82  274.5   8.0   1   1   2.8e-85   3.2e-82  274.3   8.0     1   177     4   179     4   180 0.98 -
+GCF_000017185.1@@GCF_000017185.1|NC_009635.1|1049_1456851_1457409_p                    -            186 RL6                  -            182   2.5e-79  264.9  11.5   1   1   2.4e-82   2.8e-79  264.7  11.5     1   180     4   184     4   186 0.97 -
+GCF_000016525.1@@GCF_000016525.1|NC_009515.1|1208_713739_714273_m                      -            178 RL6                  -            182   1.1e-76  256.2   9.9   1   1     1e-79   1.2e-76  256.1   9.9     1   178     1   178     1   178 0.99 -
+GCA_018829335.1@@GCA_018829335.1|JAHJUD010000033.1|3_1_556_m                           -            185 RL6                  -            182   9.9e-67  223.8  15.4   1   1     1e-69   1.1e-66  223.6  15.4     7   179    11   183     5   185 0.97 -
+GCA_035655375.1@@GCA_035655375.1|DASRUO010000168.1|1_1457_2003_p                       -            182 RL6                  -            182   2.5e-58  196.4   5.4   1   1   2.4e-61   2.7e-58  196.3   5.4     7   180     8   181     2   182 0.98 -
+GCA_000008085.1@@GCA_000008085.1|AE017199.1|327_215544_216120_p                        -            192 RL6                  -            182   4.7e-58  195.5   0.9   1   1   4.5e-61   5.1e-58  195.4   0.9     6   181     5   188     1   189 0.93 -
+GCA_027068385.1@@GCA_027068385.1|JAMOTR010000100.1|1_2170_2785_p                       -            205 RL6                  -            182   8.6e-58  194.7   3.8   1   1   9.8e-61   1.1e-57  194.3   3.8    10   178    23   200    18   203 0.92 -
+GCA_000402355.1@@GCA_000402355.1|AQRS01000022.1|15_10929_11472_p                       -            181 RL6                  -            182   2.4e-57  193.2   3.8   1   1   2.4e-60   2.7e-57  193.0   3.8     7   179     5   177     1   180 0.97 -
+ERZ21818090@@ERZ21818090|NODE_4_length_116670_cov_4.252808|70_65604_66153_m            -            183 RL6                  -            182     5e-24   84.6   3.0   1   1   5.2e-27   5.9e-24   84.4   3.0     7   176     8   181     2   183 0.87 -
+ERZ925373@@ERZ925373|ERR688351.PRJEB7840.256318_metagenome.k127_89846|28_20456_20996_p -            180 RL6                  -            182   1.3e-17   63.7   0.0   1   1   1.4e-20   1.5e-17   63.5   0.0     6   177     7   179     2   180 0.85 -
+AP040136@@AP040136|AP040136.1|101_29473_30106_m                                        -            211 RL6                  -            182   3.1e-14   52.7   0.1   1   1   3.2e-17   3.7e-14   52.4   0.1    36   173    62   205    19   209 0.82 -
+ERZ28654971@@ERZ28654971|TARA_SAMEA4397265_METAG-scaffold_5|101_114837_115377_m        -            180 RL6                  -            182   1.5e-13   50.5   0.0   1   1   1.4e-16   1.6e-13   50.3   0.0     4   176     3   176     1   180 0.87 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL6.hmm
+# Target file:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa
+# Option settings: hmmsearch -o /dev/null --domtblout /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL6.dom -E 1e-3 --cpu 1 /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL6.hmm /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa 
+# Current dir:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199
+# Date:            Sun Dec 20 18:44:50 2026
+# [ok]

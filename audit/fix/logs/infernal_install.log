@@ -1,0 +1,12 @@
+/usr/bin/install -c -d /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/bin
+/usr/bin/install -c -d /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/share/man/man1
+/usr/bin/install -c -d /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/share/doc/infernal
+     SUBDIR src
+for file in cmalign cmbuild cmcalibrate cmconvert cmemit cmfetch cmpress cmscan cmsearch cmstat; do \
+	   /usr/bin/install -c -m 0755 $file /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/bin/ ;\
+	done
+     SUBDIR documentation
+/Applications/Xcode.app/Contents/Developer/usr/bin/make -C man install
+for file in infernal cmalign cmbuild cmcalibrate cmconvert cmemit cmfetch cmpress cmsearch cmscan cmstat; do \
+	   /usr/bin/install -c -m 0664 $file.man /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/share/man/man1/${file}.1 ;\
+	done

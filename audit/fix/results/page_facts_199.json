@@ -1,0 +1,100 @@
+{
+ "source_url": "https://conjectures.claude.com/genome-gazing/199",
+ "retrieved": "2026-12-20",
+ "copy_sha256": "6d8171626ea822e340b522f68eb4c83716c7753513039a3e82d89a9b6f6e784e",
+ "copy_bytes": 26988,
+ "copy_status": "retained locally, not redistributed (verbatim copy of a third-party page; listed in .gitignore)",
+ "values": {
+  "page_sk_E": "29",
+  "page_sk_n": "47",
+  "page_sk_Q": "1",
+  "page_rel_E": "163",
+  "page_rel_n": "284",
+  "page_rel_Q": "6",
+  "page_trna_all": "14",
+  "page_5163_clade": "13",
+  "page_5163_glu": "61",
+  "page_5163_gln_n": "15",
+  "page_5163_gln_tot": "64",
+  "page_au_n": "5,970",
+  "page_au_tot": "6,040",
+  "page_exch_obs": "32",
+  "page_exch_exp": "274",
+  "page_t80_rule": "at least three homologs and 80% agreement",
+  "page_sk_rule": "ten reference genomes and 80% agreement",
+  "page_gatde_undetected": "three"
+ },
+ "controls_on_page": {
+  "AP040136": true,
+  "ERZ21818090": true,
+  "ERZ28654971": true,
+  "ERZ925373": true,
+  "GCA_000023645.1": false,
+  "GCA_000147015.1": false,
+  "GCF_000010365.1": false,
+  "GCF_000017525.1": false,
+  "GCF_000219195.1": false,
+  "GCF_000442605.1": false,
+  "GCA_000008085.1": true,
+  "GCA_000402355.1": true,
+  "GCA_002399785.1": true,
+  "GCA_002404835.1": true,
+  "GCA_002438785.1": true,
+  "GCA_002483745.1": true,
+  "GCA_018829335.1": true,
+  "GCA_027068385.1": true,
+  "GCA_030055615.1": true,
+  "GCA_035655375.1": true,
+  "GCF_000016525.1": true,
+  "GCF_000017185.1": true,
+  "GCF_000091665.1": true,
+  "GCF_003550015.1": true
+ },
+ "quotations": [
+  {
+   "key": "title",
+   "text": "Some archaea with extremely small genomes may translate the glutamine codon CAG mainly as glutamate",
+   "used_in": "page title (the conjecture)"
+  },
+  {
+   "key": "limit_translation",
+   "text": "Alignments alone do not show that CAG is translated as glutamate",
+   "used_in": "Limitations, supporting evidence; report section 10"
+  },
+  {
+   "key": "limit_genome_size",
+   "text": "Extreme genome reduction could still bias the method",
+   "used_in": "Limitations, controls; report section 10"
+  },
+  {
+   "key": "limit_blinding",
+   "text": "Two partly blinded analyses detected the CAG reassignment only after cutoffs were adjusted",
+   "used_in": "Limitations, controls; report section 10"
+  },
+  {
+   "key": "limit_trna",
+   "text": "could instead descend from a glutamate tRNA",
+   "used_in": "Limitations, tRNA; report sections 4 and 10"
+  },
+  {
+   "key": "limit_gatde",
+   "text": "Homology alone does not show that GatDE is active",
+   "used_in": "Limitations, GatDE; report sections 6 and 10"
+  },
+  {
+   "key": "unblinded",
+   "text": "(unblinded test)",
+   "used_in": "label of the page's Sukunaarchaeum test; report sections 1 and 10"
+  },
+  {
+   "key": "preset",
+   "text": "had preset criteria and followed an inspection of 14 sites",
+   "used_in": "page, Sukunaarchaeum test; report section 1"
+  },
+  {
+   "key": "contigs",
+   "text": "comprised 12 metagenome contigs, including at least two closed circles",
+   "used_in": "page, Inputs; report section 7"
+  }
+ ]
+}

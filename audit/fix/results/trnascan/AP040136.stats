@@ -1,0 +1,91 @@
+
+tRNAscan-SE v.2.0.12 (Nov 2022) scan results (on host Kamens-MacBook-Pro.local)
+Started: Sun Dec 20 18:16:14 EET 2026
+
+------------------------------------------------------------
+Sequence file(s) to search:        /Users/kamen/.gemini/antigravity/scratch/conjecture-199/data/clade/AP040136.fna
+Search Mode:                       Archaeal
+Results written to:                AP040136.out
+Output format:                     Tabular
+Searching with:                    Infernal First Pass->Infernal
+Isotype-specific model scan:       Yes
+Scan for noncanonical introns
+Covariance model:                  /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib/tRNAscan-SE/models/TRNAinf-arch.cm
+                                   /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib/tRNAscan-SE/models/TRNAinf-arch-SeC.cm
+Infernal first pass cutoff score:  10
+
+Temporary directory:               /var/folders/z2/6l7f7bcs2c5gtxzfv2vm91zr0000gn/T/
+tRNA secondary structure
+    predictions saved to:          AP040136.ss
+tRNA predictions saved to:         AP040136.bed
+Predicted tRNA sequences
+    saved to:                      AP040136.fa
+Search statistics saved in:        AP040136.stats
+------------------------------------------------------------
+
+First-pass Stats:
+---------------
+Sequences read:         1
+Seqs w/at least 1 hit:  1
+Bases read:             238034 (x2 for both strands)
+Bases in tRNAs:         1743
+tRNAs predicted:        23
+Av. tRNA length:        75
+Script CPU time:        0.01 s
+Scan CPU time:          0.61 s
+Scan speed:             780.4 Kbp/sec
+
+First pass search(es) ended: Sun Dec 20 18:16:15 EET 2026
+
+Infernal Stats:
+-----------
+Candidate tRNAs read:     23
+Infernal-confirmed tRNAs:     23
+Bases scanned by Infernal:  2203
+% seq scanned by Infernal:  0.5 %
+Script CPU time:          0.08 s
+Infernal CPU time:            9.13 s
+Scan speed:               241.3 bp/sec
+
+Infernal analysis of tRNAs ended: Sun Dec 20 18:16:26 EET 2026
+
+Overall scan speed: 48430.1 bp/sec
+
+tRNAs decoding Standard 20 AA:              6
+Selenocysteine tRNAs (TCA):                 0
+Possible suppressor tRNAs (CTA,TTA,TCA):    0
+tRNAs with undetermined/unknown isotypes:   0
+tRNAs with mismatch isotypes:               8
+Predicted pseudogenes:                      9
+                                            -------
+Total tRNAs:                                23
+
+tRNAs with introns:     	0
+
+|
+
+Isotype / Anticodon Counts:
+
+Ala     : 1 (0)	  AGC:         GGC:         CGC:         TGC: 1     
+Gly     : 1 (5)	  ACC:         GCC: 1       CCC:         TCC:       
+Pro     : 0 (0)	  AGG:         GGG:         CGG:         TGG:       
+Thr     : 2 (2)	  AGT: 1       GGT:         CGT:         TGT: 1     
+Val     : 0 (0)	  AAC:         GAC:         CAC:         TAC:       
+Ser     : 2 (4)	  AGA:         GGA: 1       CGA:         TGA: 1       ACT:         GCT:       
+Arg     : 2 (1)	  ACG:         GCG:         CCG:         TCG: 1       CCT:         TCT: 1     
+Leu     : 4 (2)	  AAG: 1       GAG:         CAG:         TAG: 1       CAA: 1       TAA: 1     
+Phe     : 0 (0)	  AAA:         GAA:                                 
+Asn     : 1 (1)	  ATT:         GTT: 1                               
+Lys     : 2 (0)	                            CTT: 1       TTT: 1     
+Asp     : 1 (1)	  ATC:         GTC: 1                               
+Glu     : 2 (2)	                            CTC: 1       TTC: 1     
+His     : 0 (1)	  ATG:         GTG:                                 
+Gln     : 1 (1)	                            CTG: 1       TTG:       
+Ile     : 2 (0)	  AAT:         GAT: 1       CAT:         TAT: 1     
+Met/iMet: 1 (1)	                            CAT: 1                  
+Tyr     : 0 (0)	  ATA:         GTA:                                 
+Supres  : 0 (0)	               CTA:         TTA:         TCA:       
+Cys     : 0 (2)	  ACA:         GCA:                                 
+Trp     : 1 (0)	                            CCA: 1                  
+SelCys  : 0 (0)	                                         TCA:       
+

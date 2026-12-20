@@ -1,0 +1,25 @@
+genome	group	n_columns_compared	n_columns_differing	differing
+AP040136	clade	56	0	
+ERZ21818090	clade	56	0	
+ERZ28654971	clade	56	0	
+ERZ925373	clade	56	0	
+GCA_000023645.1	ultra_reduced_ctrl	56	0	
+GCA_000147015.1	ultra_reduced_ctrl	56	34	n_orfs,n_orfs_matched,tot_CAG,tot_CAA,tot_GAG,tot_GAA...
+GCF_000010365.1	ultra_reduced_ctrl	56	0	
+GCF_000017525.1	ultra_reduced_ctrl	56	0	
+GCF_000219195.1	ultra_reduced_ctrl	56	0	
+GCF_000442605.1	ultra_reduced_ctrl	56	37	n_orfs,n_orfs_matched,tot_CAG,tot_CAA,tot_GAG,tot_GAA...
+GCA_000008085.1	archaeal_dpann_ctrl	56	0	
+GCA_000402355.1	archaeal_dpann_ctrl	56	0	
+GCA_002399785.1	archaeal_dpann_ctrl	56	0	
+GCA_002404835.1	archaeal_dpann_ctrl	56	0	
+GCA_002438785.1	archaeal_dpann_ctrl	56	0	
+GCA_002483745.1	archaeal_dpann_ctrl	56	0	
+GCA_018829335.1	archaeal_dpann_ctrl	56	0	
+GCA_027068385.1	archaeal_dpann_ctrl	56	0	
+GCA_030055615.1	archaeal_dpann_ctrl	56	0	
+GCA_035655375.1	archaeal_dpann_ctrl	56	0	
+GCF_000016525.1	archaeal_dpann_ctrl	56	0	
+GCF_000017185.1	archaeal_dpann_ctrl	56	0	
+GCF_000091665.1	archaeal_dpann_ctrl	56	0	
+GCF_003550015.1	archaeal_dpann_ctrl	56	0	

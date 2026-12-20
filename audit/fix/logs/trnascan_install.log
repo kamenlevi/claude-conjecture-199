@@ -1,0 +1,12 @@
+ ./install-sh -c -d '/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/bin'
+  /usr/bin/install -c bin/eufindtRNA bin/trnascan-1.4 bin/covels-SE bin/coves-SE '/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/bin'
+ ./install-sh -c -d '/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/bin'
+ /usr/bin/install -c bin/sstofa bin/fasta2gsi bin/EukHighConfidenceFilter bin/MitoHighConfidenceFilter tRNAscan-SE tRNAscan-SE.conf '/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/bin'
+ ./install-sh -c -d '/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/include'
+ /usr/bin/install -c -m 644 ./src/dbmalloc.h ./src/eufind_const.h ./src/funcs.h ./src/gnuregex.h ./src/maspar.h ./src/pavesi.h ./src/prior.h ./src/sqfuncs.h ./src/squid.h ./src/structs.h ./src/version.h '/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/include'
+/Applications/Xcode.app/Contents/Developer/usr/bin/make  install-data-hook
+chmod u+w /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local
+test -d /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib || mkdir /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib
+chmod u+w /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib
+test -d /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib/tRNAscan-SE || mkdir /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib/tRNAscan-SE
+cp -rf ./lib/* /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib/tRNAscan-SE 

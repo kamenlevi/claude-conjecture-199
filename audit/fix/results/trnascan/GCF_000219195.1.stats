@@ -1,0 +1,89 @@
+
+tRNAscan-SE v.2.0.12 (Nov 2022) scan results (on host Kamens-MacBook-Pro.local)
+Started: Sun Dec 20 18:46:02 EET 2026
+
+------------------------------------------------------------
+Sequence file(s) to search:        /Users/kamen/.gemini/antigravity/scratch/conjecture-199/data/ultra_reduced/GCF_000219195.1.fna
+Search Mode:                       Bacterial
+Results written to:                GCF_000219195.1.out
+Output format:                     Tabular
+Searching with:                    Infernal First Pass->Infernal
+Isotype-specific model scan:       Yes
+Covariance model:                  /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib/tRNAscan-SE/models/TRNAinf-bact.cm
+                                   /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib/tRNAscan-SE/models/TRNAinf-bact-SeC.cm
+Infernal first pass cutoff score:  10
+
+Temporary directory:               /var/folders/z2/6l7f7bcs2c5gtxzfv2vm91zr0000gn/T/
+tRNA secondary structure
+    predictions saved to:          GCF_000219195.1.ss
+Predicted tRNA sequences
+    saved to:                      GCF_000219195.1.fa
+Search statistics saved in:        GCF_000219195.1.stats
+------------------------------------------------------------
+
+First-pass Stats:
+---------------
+Sequences read:         1
+Seqs w/at least 1 hit:  1
+Bases read:             138927 (x2 for both strands)
+Bases in tRNAs:         1451
+tRNAs predicted:        19
+Av. tRNA length:        76
+Script CPU time:        0.01 s
+Scan CPU time:          0.58 s
+Scan speed:             479.1 Kbp/sec
+
+First pass search(es) ended: Sun Dec 20 18:46:02 EET 2026
+
+Infernal Stats:
+-----------
+Candidate tRNAs read:     19
+Infernal-confirmed tRNAs:     16
+Bases scanned by Infernal:  1831
+% seq scanned by Infernal:  0.7 %
+Script CPU time:          0.04 s
+Infernal CPU time:            3.73 s
+Scan speed:               490.9 bp/sec
+
+Infernal analysis of tRNAs ended: Sun Dec 20 18:46:07 EET 2026
+
+Overall scan speed: 63728.0 bp/sec
+
+tRNAs decoding Standard 20 AA:              5
+Selenocysteine tRNAs (TCA):                 0
+Possible suppressor tRNAs (CTA,TTA,TCA):    0
+tRNAs with undetermined/unknown isotypes:   2
+tRNAs with mismatch isotypes:               7
+Predicted pseudogenes:                      2
+                                            -------
+Total tRNAs:                                16
+
+tRNAs with introns:     	0
+
+|
+
+Isotype / Anticodon Counts:
+
+Ala     : 1 (1)	  AGC:         GGC:         CGC:         TGC: 1     
+Gly     : 1 (0)	  ACC:         GCC:         CCC: 1       TCC:       
+Pro     : 0 (0)	  AGG:         GGG:         CGG:         TGG:       
+Thr     : 0 (0)	  AGT:         GGT:         CGT:         TGT:       
+Val     : 0 (2)	  AAC:         GAC:         CAC:         TAC:       
+Ser     : 1 (0)	  AGA:         GGA:         CGA:         TGA: 1       ACT:         GCT:       
+Arg     : 1 (1)	  ACG: 1       GCG:         CCG:         TCG:         CCT:         TCT:       
+Leu     : 2 (3)	  AAG:         GAG:         CAG:         TAG: 2       CAA:         TAA:       
+Phe     : 0 (0)	  AAA:         GAA:                                 
+Asn     : 0 (0)	  ATT:         GTT:                                 
+Lys     : 3 (1)	                            CTT: 3       TTT:       
+Asp     : 0 (0)	  ATC:         GTC:                                 
+Glu     : 1 (1)	                            CTC:         TTC: 1     
+His     : 0 (1)	  ATG:         GTG:                                 
+Gln     : 0 (2)	                            CTG:         TTG:       
+Ile     : 1 (3)	  AAT:         GAT: 1       CAT:         TAT:       
+Met/fMet: 1 (1)	                            CAT: 1                  
+Tyr     : 0 (0)	  ATA:         GTA:                                 
+Supres  : 1 (0)	               CTA: 1       TTA:         TCA:       
+Cys     : 0 (0)	  ACA:         GCA:                                 
+Trp     : 1 (0)	                            CCA: 1                  
+SelCys  : 0 (0)	                                         TCA:       
+

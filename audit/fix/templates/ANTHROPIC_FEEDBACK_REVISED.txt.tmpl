@@ -1,0 +1,25 @@
+=== SEND-FEEDBACK TEXT FOR {{page_url}} (revised {{date}}; supersedes ANTHROPIC_FEEDBACK.txt) ===
+Paste only the lines between the two marker lines. The pasted text is {{feedback_chars}} characters (the form's limit is 4,000; counted from the first character after the first marker line to the last character before the second, with line breaks as one character). Replace both DOI placeholders (they have the length of a real DOI link) and re-measure before sending. Longer version of every item: audit/fix/REPORT_REVISED.md.
+----- PASTE FROM THE NEXT LINE -----
+Subject: Re-analysis of Conjecture #199: alignment evidence consistent with CAG read as glutamate; translation untested
+
+Assessment: the alignment evidence is consistent with CAG being read mainly as glutamate in this lineage. This is a re-analysis of the page's own signal (same published genome AP040136, a different reference set, independently written code), not a replication on new data, and the page labels its Sukunaarchaeum test unblinded. As the page notes, alignments alone do not show that CAG is translated as glutamate; I do not show it. The page's ten-relative result is not re-tested.
+
+1. Core result. Masking CAG and CAA before ultra-sensitive alignment to {{sprot_n}} reviewed Swiss-Prot proteins, CAG in AP040136 sits at conserved Glu, not Gln. T80 (the page's 80%-agreement rule): {{ap_T80_CAG}} for CAG vs {{ap_T80_CAA}} for CAA. T100 (100% agreement): {{ap_T100_CAG}} vs {{ap_T100_CAA}}. One-sided gene-stratified exact p = {{ap_claim_range}}. T80 holds in every ORF-level variant; T100 is marginal; T80 was named primary after all three tiers had been seen. The page itself reports {{page_sk_E}} of {{page_sk_n}} sites for this genome, so this re-tests the same signal. Pooling AP040136 with three contigs of unconfirmed clade membership gives the same direction (stratified exact p = {{T100_p_strat}} at T100).
+
+2. Anti-drift expectation: {{T100_ad_obs}} CAG observed at {{T100_ad_nQ}} Gln-called sites where {{T100_ad_exp}} are expected (T100). This is the same CAG-at-Gln observation as item 1 set against an a priori expectation, not independent evidence; its p-value assumes independent sites.
+
+3. Controls. Six endosymbiont genomes under 250 kb (genetic code corrected; the page does not use them) show CAG at Glu in {{endo_new_CAG}} (T100). {{gc_n_page_ctrl}} of the {{gc_n_ctrl_le}} low-GC controls are the page's own. The page's limitation stands: the lineage's genomes are smaller than any control.
+
+4. tRNA and GatDE. tRNAscan-SE agrees with the page (G1:C72 in both clade tRNA(CUG) genes). A glutamate-tRNA origin is not excluded (p-AU {{au_p_H1}} and {{au_p_H2}}), and four of six GatDE reference domains are undetected in AP040136 (the page reports three undetected in its candidates).
+
+5. Tests: {{reg_n_total}} items in {{reg_n_families}} families; {{reg_n_conf}} confirmatory p-values, largest {{reg_conf_largest_p}}, {{reg_bonf_conf}} after Bonferroni over all of them.
+
+6. Not reproduced or withdrawn. The page's drift-test false positives (3 of 24 controls) were not reproduced and I make no claim about them; my approximation of the page's own criterion does not reproduce its {{page_sk_E}} of {{page_sk_n}} sites; the identity of my three contigs with the page's cannot be confirmed. Withdrawn from my first-pass report (archived in the repository): the "computationally proved" framing, the aligned-codon exchange test as evidence against drift, a GC3 explanation of the page's false positives, the tRNA base pairs as new, and "all GatDE domains present".
+
+What this cannot settle: how the codon is translated. This evidence is indirect; establishing it needs mass spectrometry of the actual proteins (Glu at CAG-encoded and Gln at CAA-encoded positions of the same proteins). Contig membership and the tRNA/GatDE mechanism are not demonstrated either.
+
+Code and data: https://doi.org/10.5281/zenodo.XXXXXXXX
+Preprint: https://doi.org/10.5281/zenodo.XXXXXXXX
+AI use: the original pipeline was written with Google Antigravity (Gemini); the audit, reruns and rewrite with Claude (Claude Code), both under my direction; I am responsible for the content.
+----- END OF PASTED TEXT -----

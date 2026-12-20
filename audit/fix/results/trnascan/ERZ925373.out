@@ -1,0 +1,13 @@
+Sequence                                         		tRNA 	Bounds	tRNA	Anti	Intron Bounds	Inf	Isotype	Isotype	      
+Name                                             	tRNA #	Begin	End  	Type	Codon	Begin	End	Score	CM	Score	Note
+--------                                         	------	-----	------	----	-----	-----	----	------	-------	-------	------
+ERR688351.PRJEB7840.256318_metagenome.k127_89846 	1	9861 	9932 	Thr	TGT	0	0	34.5	Asn	40.1	pseudo,IPD:-15.50
+ERR688351.PRJEB7840.256318_metagenome.k127_89846 	2	11029	11099	Pro	TGG	0	0	25.8	Gln	17.8	pseudo,IPD:-20.40
+ERR688351.PRJEB7840.256318_metagenome.k127_89846 	3	12673	12743	Ala	TGC	0	0	18.1	Gly	22.7	pseudo,IPD:-16.90
+ERR688351.PRJEB7840.256318_metagenome.k127_89846 	4	15658	15730	Cys	GCA	0	0	31.1	Cys	36.1	pseudo
+ERR688351.PRJEB7840.256318_metagenome.k127_89846 	5	31757	31827	Val	GAC	0	0	36.2	Gly	23.0	pseudo,IPD:-25.30
+ERR688351.PRJEB7840.256318_metagenome.k127_89846 	6	31868	31941	Gln	TTG	0	0	41.0	Gln	46.4	pseudo
+ERR688351.PRJEB7840.256318_metagenome.k127_89846 	7	31948	32018	Trp	CCA	0	0	32.8	Trp	30.8	pseudo
+ERR688351.PRJEB7840.256318_metagenome.k127_89846 	8	32767	32837	Arg	TCG	0	0	17.9	Arg	15.8	pseudo
+ERR688351.PRJEB7840.256318_metagenome.k127_89846 	9	48577	48663	Leu	TAA	0	0	59.7	Leu	81.4	
+ERR688351.PRJEB7840.256318_metagenome.k127_89846 	10	51636	51717	Ser	GGA	0	0	45.2	Ser	62.1	pseudo

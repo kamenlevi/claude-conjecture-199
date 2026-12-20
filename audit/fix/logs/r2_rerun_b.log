@@ -1,0 +1,56 @@
+clade ORFs with sites: 166, of which in an ortholog family: 117
+tier                                                                                            method  CAG_E  CAG_Q  CAA_E  CAA_Q  n_units   OR  ci_lo  ci_hi        p
+ T80                                                  pooled sites (Fisher, assumes independent sites)     45      3     33    182      263 82.7    NaN    NaN 9.58e-26
+ T80                                     ortholog-collapsed sites (Fisher; 0 mixed-call sites dropped)     43      3     32    121      199 54.2    NaN    NaN 1.38e-19
+ T80 gene-stratified exact conditional test, one-sided (n_units = gene clusters); OR = Mantel-Haenszel     45      3     33    182       61 64.1    NaN    NaN 1.03e-16
+ T80                               gene-cluster bootstrap (B=10000); p = share of resamples with OR<=1     45      3     33    182       61 70.8   28.7    514        0
+ T90                                                  pooled sites (Fisher, assumes independent sites)     30      2     18    137      187  114    NaN    NaN 6.21e-20
+ T90                                     ortholog-collapsed sites (Fisher; 0 mixed-call sites dropped)     29      2     18     93      142 74.9    NaN    NaN 1.11e-15
+ T90 gene-stratified exact conditional test, one-sided (n_units = gene clusters); OR = Mantel-Haenszel     30      2     18    137       49  143    NaN    NaN 3.08e-12
+ T90                               gene-cluster bootstrap (B=10000); p = share of resamples with OR<=1     30      2     18    137       49 90.7   33.9    590        0
+T100                                                  pooled sites (Fisher, assumes independent sites)     25      1     14    111      151  198    NaN    NaN 1.49e-17
+T100                                     ortholog-collapsed sites (Fisher; 0 mixed-call sites dropped)     24      1     14     77      116  132    NaN    NaN 4.69e-14
+T100 gene-stratified exact conditional test, one-sided (n_units = gene clusters); OR = Mantel-Haenszel     25      1     14    111       44  195    NaN    NaN 9.08e-10
+T100                               gene-cluster bootstrap (B=10000); p = share of resamples with OR<=1     25      1     14    111       44  131   50.3    604        0
+tier                            group  n_genomes  n_Q_called_sites  CAG_at_Q_sites_observed  CAG_at_Q_sites_expected_if_CAG_were_Gln  obs_over_exp  p_obs_or_fewer
+ T80                            clade          4               185                        3                                     47.8         0.063    2.376479e-20
+ T80               ultra_reduced_ctrl          6               837                      172                                    165.0         1.043    8.111769e-01
+ T80                    archaeal_ctrl          9              5468                     2479                                   2221.4         1.116    1.000000e+00
+ T80 bacterial_ctrl_labelled_archaeal          5              2614                     1086                                    892.5         1.217    1.000000e+00
+ T90                            clade          4               139                        2                                     36.0         0.056    6.517839e-16
+ T90               ultra_reduced_ctrl          6               543                      110                                    105.2         1.046    7.778680e-01
+ T90                    archaeal_ctrl          9              3757                     1727                                   1529.4         1.129    1.000000e+00
+ T90 bacterial_ctrl_labelled_archaeal          5              1582                      658                                    536.7         1.226    1.000000e+00
+T100                            clade          4               112                        1                                     29.1         0.034    6.142938e-14
+T100               ultra_reduced_ctrl          6               486                       98                                     93.9         1.043    7.575202e-01
+T100                    archaeal_ctrl          9              2726                     1239                                   1104.0         1.122    1.000000e+00
+T100 bacterial_ctrl_labelled_archaeal          5              1387                      572                                    464.1         1.232    1.000000e+00
+tier                                                                group codon  n_genomes   E    Q  frac_E  ci_lo  ci_hi  n_clusters
+ T80                                                  clade (4 sequences)   CAG          4  45    3   0.938  0.857      1          28
+ T80                                                  clade (4 sequences)   CAA          4  33  182   0.153  0.105  0.203          55
+ T80 endosymbionts AT-rich (GC<30%: Nasuia, Zinderia, Carsonella, Sulcia)   CAG          4   3   28  0.0968      0  0.219          29
+ T80 endosymbionts AT-rich (GC<30%: Nasuia, Zinderia, Carsonella, Sulcia)   CAA          4  44  623   0.066  0.047 0.0867         256
+ T80                         endosymbionts GC-rich (Hodgkinia, Tremblaya)   CAG          2  11  144   0.071 0.0351  0.116          65
+ T80                         endosymbionts GC-rich (Hodgkinia, Tremblaya)   CAA          2   3   42  0.0667      0  0.143          28
+ T80                                                  endosymbionts all 6   CAG          6  14  172  0.0753 0.0406  0.116          94
+ T80                                                  endosymbionts all 6   CAA          6  47  665   0.066 0.0476 0.0857         284
+ T80                                        archaeal controls (9 archaea)   CAG          9 198 2479   0.074 0.0638 0.0846        1582
+ T80                                        archaeal controls (9 archaea)   CAA          9 192 2989  0.0604 0.0522  0.069        1772
+ T80            bacterial controls labelled 'archaeal/DPANN' (5 bacteria)   CAG          5 109 1086  0.0912 0.0745  0.108         626
+ T80            bacterial controls labelled 'archaeal/DPANN' (5 bacteria)   CAA          5 157 1528  0.0932 0.0788  0.108         868
+ T80                                     all 14 labelled 'archaeal/DPANN'   CAG         14 307 3565  0.0793 0.0705 0.0883        2208
+ T80                                     all 14 labelled 'archaeal/DPANN'   CAA         14 349 4517  0.0717 0.0642 0.0796        2640
+T100                                                  clade (4 sequences)   CAG          4  25    1   0.962   0.88      1          20
+T100                                                  clade (4 sequences)   CAA          4  14  111   0.112 0.0643  0.171          39
+T100 endosymbionts AT-rich (GC<30%: Nasuia, Zinderia, Carsonella, Sulcia)   CAG          4   0   16       0      0      0          15
+T100 endosymbionts AT-rich (GC<30%: Nasuia, Zinderia, Carsonella, Sulcia)   CAA          4  10  364  0.0267 0.0118 0.0437         180
+T100                         endosymbionts GC-rich (Hodgkinia, Tremblaya)   CAG          2   5   82  0.0575 0.0132  0.108          47
+T100                         endosymbionts GC-rich (Hodgkinia, Tremblaya)   CAA          2   1   24    0.04      0  0.115          19
+T100                                                  endosymbionts all 6   CAG          6   5   98  0.0485 0.0104 0.0917          62
+T100                                                  endosymbionts all 6   CAA          6  11  388  0.0276 0.0128 0.0441         199
+T100                                        archaeal controls (9 archaea)   CAG          9  38 1239  0.0298 0.0206 0.0398         871
+T100                                        archaeal controls (9 archaea)   CAA          9  30 1487  0.0198 0.0129 0.0276         998
+T100            bacterial controls labelled 'archaeal/DPANN' (5 bacteria)   CAG          5  17  572  0.0289 0.0154 0.0448         362
+T100            bacterial controls labelled 'archaeal/DPANN' (5 bacteria)   CAA          5  21  815  0.0251 0.0148 0.0367         515
+T100                                     all 14 labelled 'archaeal/DPANN'   CAG         14  55 1811  0.0295 0.0219 0.0377        1233
+T100                                     all 14 labelled 'archaeal/DPANN'   CAA         14  51 2302  0.0217 0.0159 0.0281        1513

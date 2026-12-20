@@ -1,0 +1,167 @@
+clade ORFs with sites: 166, of which in an ortholog family: 117
+                       set tier  CAG_E  CAG_Q  CAA_E  CAA_Q  pooled_OR  pooled_p_two_sided  n_clusters  n_informative_clusters  stratified_p_one_sided  MH_OR  boot_OR_corrected  boot_ci_lo  boot_ci_hi  share_boot_OR_le_1
+     AP040136 genome alone  T80     22      2     14     71       55.8            1.23e-11          36                      13                1.33e-06   26.9               44.4        13.9         360                   0
+     AP040136 genome alone  T90     14      1      9     53       82.4            1.26e-08          29                      10                0.000225   39.5               54.4          15         387                   0
+     AP040136 genome alone T100     13      1      6     45       97.5            2.07e-08          26                       9                0.000811   34.5                 63        16.8         496                   0
+3 metagenome contigs alone  T80     23      1     19    111        134            6.54e-15          52                      12                 9.7e-10    inf               89.6        26.8         454                   0
+3 metagenome contigs alone  T90     16      1      9     84        149            4.53e-12          41                       9                3.09e-07    inf               97.8        26.1         567                   0
+3 metagenome contigs alone T100     12      0      8     66        inf            8.24e-10          37                       7                2.22e-05    inf                196        71.4         530                   0
+tier  p_reported  n_informative_orfs  loo_worst_p                          loo_worst_orf  n_loo_fits  worst3_p  n_triples  runcollapse_p              runcollapse_counts
+ T80    0.000001                  13     0.000125 AP040136|AP040136.1|22_172133_174221_p          36  0.002082        286       0.000009 CAG 21 E / 2 Q; CAA 14 E / 62 Q
+ T90    0.000225                  10     0.001238 AP040136|AP040136.1|63_131791_132832_m          29  0.016818        120       0.000450  CAG 14 E / 1 Q; CAA 9 E / 47 Q
+T100    0.000811                   9     0.003373 AP040136|AP040136.1|63_131791_132832_m          26  0.043651         84       0.001238  CAG 13 E / 1 Q; CAA 6 E / 41 Q
+         genome               group tier  CAG_share_of_CAGplusCAA  n_Q_called_sites  CAG_observed  CAG_expected  obs_over_exp  p_obs_or_fewer
+       AP040136               clade T100                    0.224                46             1          10.3        0.0969        0.000121
+    ERZ21818090               clade T100                    0.214                33             0          7.05             0        0.000358
+    ERZ28654971               clade T100                    0.354                31             0            11             0        1.29e-06
+      ERZ925373               clade T100                    0.382                 2             0         0.765             0           0.381
+GCA_000023645.1  ultra_reduced_ctrl T100                    0.592                57            36          33.7          1.07           0.771
+GCA_000147015.1  ultra_reduced_ctrl T100                   0.0251               115             1          2.89         0.346           0.213
+GCF_000010365.1  ultra_reduced_ctrl T100                   0.0522                70             3          3.65         0.821             0.5
+GCF_000017525.1  ultra_reduced_ctrl T100                   0.0603               137             5          8.27         0.605            0.16
+GCF_000219195.1  ultra_reduced_ctrl T100                     0.77                49            46          37.7          1.22               1
+GCF_000442605.1  ultra_reduced_ctrl T100                    0.132                58             7          7.68         0.912           0.492
+GCA_000008085.1 archaeal_dpann_ctrl T100                   0.0723               149            11          10.8          1.02           0.608
+GCA_000402355.1 archaeal_dpann_ctrl T100                    0.646               204           162           132          1.23               1
+GCA_002399785.1 archaeal_dpann_ctrl T100                   0.0667               284            16          18.9         0.845           0.289
+GCA_002404835.1 archaeal_dpann_ctrl T100                    0.628               224           164           141          1.17               1
+GCA_002438785.1 archaeal_dpann_ctrl T100                   0.0696               264            14          18.4         0.762           0.175
+GCA_002483745.1 archaeal_dpann_ctrl T100                    0.624               280           201           175          1.15               1
+GCA_018829335.1 archaeal_dpann_ctrl T100                    0.433               228           130          98.8          1.32               1
+GCA_027068385.1 archaeal_dpann_ctrl T100                    0.645               192           138           124          1.11           0.988
+GCA_030055615.1 archaeal_dpann_ctrl T100                    0.299               386           116           115          1.01           0.555
+GCA_035655375.1 archaeal_dpann_ctrl T100                    0.769               191           167           147          1.14               1
+GCF_000016525.1 archaeal_dpann_ctrl T100                    0.388               443           149           172         0.867          0.0138
+GCF_000017185.1 archaeal_dpann_ctrl T100                    0.289               457           152           132          1.15           0.982
+GCF_000091665.1 archaeal_dpann_ctrl T100                    0.363               476           214           173          1.24               1
+GCF_003550015.1 archaeal_dpann_ctrl T100                    0.332               335           177           111          1.59               1
+{
+ "T80": {
+  "n_columns": 123,
+  "n_gene_clusters": 52,
+  "CAG_columns_observed": 3,
+  "CAG_columns_expected": 43.0,
+  "p_obs_or_fewer": 3.595869286747519e-20
+ },
+ "T90": {
+  "n_columns": 94,
+  "n_gene_clusters": 44,
+  "CAG_columns_observed": 2,
+  "CAG_columns_expected": 32.5,
+  "p_obs_or_fewer": 8.55320176383759e-16
+ },
+ "T100": {
+  "n_columns": 77,
+  "n_gene_clusters": 38,
+  "CAG_columns_observed": 1,
+  "CAG_columns_expected": 26.4,
+  "p_obs_or_fewer": 7.015509065044476e-14
+ }
+}
+         genome               group          domain    gc   gc3  T100_CAG_E  T100_CAG_Q  T80_CAG_E  T80_CAG_Q
+GCA_000147015.1  ultra_reduced_ctrl        Bacteria 0.135 0.037           0           1          0          2
+GCF_000010365.1  ultra_reduced_ctrl        Bacteria 0.166 0.080           0           3          2          7
+GCF_000442605.1  ultra_reduced_ctrl        Bacteria 0.171 0.101           0           7          0          7
+GCF_000017525.1  ultra_reduced_ctrl        Bacteria 0.224 0.086           0           5          1         12
+    ERZ21818090               clade Archaea (clade) 0.227 0.136           2           0          3          0
+GCA_002438785.1 archaeal_dpann_ctrl        Bacteria 0.262 0.141           0          14          1         24
+       AP040136               clade Archaea (clade) 0.290 0.193          13           1         22          2
+GCF_000017185.1 archaeal_dpann_ctrl         Archaea 0.300 0.226           1         152         15        298
+GCA_002399785.1 archaeal_dpann_ctrl        Bacteria 0.301 0.198           0          16          2         21
+GCF_003550015.1 archaeal_dpann_ctrl        Bacteria 0.309 0.210           4         177         32        336
+GCF_000016525.1 archaeal_dpann_ctrl         Archaea 0.310 0.205           5         149         19        309
+GCF_000091665.1 archaeal_dpann_ctrl         Archaea 0.313 0.251           0         214          8        424
+GCA_000008085.1 archaeal_dpann_ctrl         Archaea 0.316 0.254           0          11          1         17
+GCA_018829335.1 archaeal_dpann_ctrl         Archaea 0.323 0.247           8         130         30        248
+      ERZ925373               clade Archaea (clade) 0.334 0.261           2           0          3          0
+    ERZ28654971               clade Archaea (clade) 0.338 0.261           8           0         17          1
+GCA_002483745.1 archaeal_dpann_ctrl        Bacteria 0.371 0.361           7         201         32        372
+GCA_030055615.1 archaeal_dpann_ctrl         Archaea 0.392 0.365           1         116         12        252
+GCA_002404835.1 archaeal_dpann_ctrl        Bacteria 0.411 0.457           6         164         42        333
+GCA_000402355.1 archaeal_dpann_ctrl         Archaea 0.474 0.555          10         162         47        340
+GCA_035655375.1 archaeal_dpann_ctrl         Archaea 0.489 0.588           9         167         40        336
+GCA_027068385.1 archaeal_dpann_ctrl         Archaea 0.503 0.608           4         138         26        255
+GCA_000023645.1  ultra_reduced_ctrl        Bacteria 0.584 0.630           3          36          3         56
+GCF_000219195.1  ultra_reduced_ctrl        Bacteria 0.588 0.625           2          46          8         88
+{
+ "ap_loo_worst_p_T80": 0.0001253768331957633,
+ "ap_worst3_p_T80": 0.0020819601066514645,
+ "ap_runcollapse_p_T80": 8.997136663307295e-06,
+ "ap_runcollapse_counts_T80": "CAG 21 E / 2 Q; CAA 14 E / 62 Q",
+ "ap_n_loo_fits_T80": 36,
+ "ap_loo_worst_p_T90": 0.0012377173091458807,
+ "ap_worst3_p_T90": 0.016817838246409672,
+ "ap_runcollapse_p_T90": 0.00045036533131771224,
+ "ap_runcollapse_counts_T90": "CAG 14 E / 1 Q; CAA 9 E / 47 Q",
+ "ap_n_loo_fits_T90": 29,
+ "ap_loo_worst_p_T100": 0.0033730158730158736,
+ "ap_worst3_p_T100": 0.04365079365079364,
+ "ap_runcollapse_p_T100": 0.0012377173091458807,
+ "ap_runcollapse_counts_T100": "CAG 13 E / 1 Q; CAA 6 E / 41 Q",
+ "ap_n_loo_fits_T100": 26,
+ "ap_page_criterion": {
+  "CAG": "9 E / 0 Q",
+  "CAA": "12 E / 40 Q",
+  "fisher_p_two_sided": 1.6949256626366387e-05
+ },
+ "residues_T80_CAG_clade": "E 45, D 8, G 8, P 7, Q 3, L 3, K 3, N 3, S 2, Y 2, T 2, W 1, H 1, A 1, F 1, R 1, V 1, I 1",
+ "nonEQ_T80_CAG_clade": 45,
+ "total_T80_CAG_clade": 93,
+ "nonEQ_T80_CAG_controls": 888,
+ "total_T80_CAG_controls": 4946,
+ "residues_T80_CAA_clade": "Q 182, E 33, G 23, R 16, A 15, L 11, K 11, P 9, D 9, V 7, Y 6, N 6, S 5, H 5, T 4, M 3, W 2, F 2",
+ "nonEQ_T80_CAA_clade": 134,
+ "total_T80_CAA_clade": 349,
+ "nonEQ_T80_CAA_controls": 1105,
+ "total_T80_CAA_controls": 6683,
+ "residues_T100_CAG_clade": "E 25, G 2, Q 1, P 1, A 1, V 1, L 1, Y 1",
+ "nonEQ_T100_CAG_clade": 7,
+ "total_T100_CAG_clade": 33,
+ "nonEQ_T100_CAG_controls": 168,
+ "total_T100_CAG_controls": 2137,
+ "residues_T100_CAA_clade": "Q 111, E 14, R 5, G 4, L 4, H 4, S 3, D 3, P 2, V 2, A 2, N 2, M 1, T 1, Y 1, K 1, F 1, W 1",
+ "nonEQ_T100_CAA_clade": 37,
+ "total_T100_CAA_clade": 162,
+ "nonEQ_T100_CAA_controls": 194,
+ "total_T100_CAA_controls": 2946,
+ "nonEQ_CAG_vs_CAA_p_T80": 0.09595553735366111,
+ "nonEQ_CAG_vs_CAA_p_T100": 1.0,
+ "resid_tests_n_T80": 17,
+ "resid_top_T80": {
+  "residue": "D",
+  "CAG": "8 of 93",
+  "CAA": "9 of 349",
+  "p": 0.013147335465619263
+ },
+ "resid_n_p05_T80": 1,
+ "resid_enriched_CAG_p05_T80": "D (8/93 vs 9/349, p = 0.013)",
+ "resid_tests_n_T100": 16,
+ "resid_top_T100": {
+  "residue": "G",
+  "CAG": "2 of 33",
+  "CAA": "4 of 162",
+  "p": 0.2684203938910972
+ },
+ "resid_n_p05_T100": 0,
+ "resid_enriched_CAG_p05_T100": "",
+ "antidrift_ctrl_T80_n_genomes": 20,
+ "antidrift_ctrl_T80_ratio_min": 0.42,
+ "antidrift_ctrl_T80_ratio_max": 1.53,
+ "antidrift_ctrl_T80_min_genome": "GCA_000147015.1",
+ "antidrift_clade_T80_ratio_max": 0.12,
+ "antidrift_ctrl_T90_n_genomes": 20,
+ "antidrift_ctrl_T90_ratio_min": 0.31,
+ "antidrift_ctrl_T90_ratio_max": 1.58,
+ "antidrift_ctrl_T90_min_genome": "GCA_000147015.1",
+ "antidrift_clade_T90_ratio_max": 0.08,
+ "antidrift_ctrl_T100_n_genomes": 20,
+ "antidrift_ctrl_T100_ratio_min": 0.35,
+ "antidrift_ctrl_T100_ratio_max": 1.59,
+ "antidrift_ctrl_T100_min_genome": "GCA_000147015.1",
+ "antidrift_clade_T100_ratio_max": 0.1,
+ "antidrift_collapsed": {
+  "T80": {
+   "n_columns": 123,
+   "n_gene_clusters": 52,
+   "CAG_columns_observed": 3,
+   "CAG_colum

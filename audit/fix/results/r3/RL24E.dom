@@ -1,0 +1,20 @@
+#                                                                                                                                     --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                 accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                         ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+GCF_000091665.1@@GCF_000091665.1|NC_000909.1|1735_1146279_1146489_m           -             70 RL24E                -             63   4.5e-33  112.7   3.6   1   1   2.4e-36   5.2e-33  112.5   3.6     1    61     1    61     1    63 0.97 -
+GCF_000016525.1@@GCF_000016525.1|NC_009515.1|1807_195608_195767_m             -             53 RL24E                -             63   2.7e-29  100.6   4.4   1   1   1.3e-32   2.9e-29  100.5   4.4     4    55     1    53     1    53 0.98 -
+GCF_000017185.1@@GCF_000017185.1|NC_009635.1|1533_82992_83184_m               -             64 RL24E                -             63   3.8e-29  100.1   4.7   1   1     2e-32   4.3e-29   99.9   4.7     2    60     1    59     1    62 0.94 -
+GCA_018829335.1@@GCA_018829335.1|JAHJUD010000054.1|56_14986_15172_p           -             62 RL24E                -             63   1.3e-26   91.9   4.9   1   1   6.9e-30   1.5e-26   91.8   4.9     6    61     2    58     1    60 0.96 -
+GCA_000008085.1@@GCA_000008085.1|AE017199.1|589_297702_297864_p               -             54 RL24E                -             63   1.7e-20   72.3   3.3   1   1   8.6e-24   1.8e-20   72.3   3.3     3    54     3    52     1    54 0.89 -
+GCA_035655375.1@@GCA_035655375.1|DASRUO010000105.1|13_521_722_p               -             67 RL24E                -             63   8.4e-17   60.5   0.2   1   1   4.7e-20   9.9e-17   60.3   0.2     9    60     6    58     3    61 0.96 -
+ERZ21818090@@ERZ21818090|NODE_4_length_116670_cov_4.252808|130_43287_43446_m  -             53 RL24E                -             63   2.5e-08   33.4   6.8   1   1   1.3e-11   2.7e-08   33.3   6.8     6    49     5    48     1    50 0.93 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL24E.hmm
+# Target file:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa
+# Option settings: hmmsearch -o /dev/null --domtblout /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL24E.dom -E 1e-3 --cpu 1 /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL24E.hmm /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa 
+# Current dir:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199
+# Date:            Sun Dec 20 18:44:40 2026
+# [ok]

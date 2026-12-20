@@ -1,0 +1,360 @@
+/Applications/Xcode.app/Contents/Developer/usr/bin/make  all-am
+depbase=`echo src/alignio.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/alignio.o -MD -MP -MF $depbase.Tpo -c -o src/alignio.o src/alignio.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/sqerror.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/sqerror.o -MD -MP -MF $depbase.Tpo -c -o src/sqerror.o src/sqerror.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/sqio.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/sqio.o -MD -MP -MF $depbase.Tpo -c -o src/sqio.o src/sqio.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+src/sqio.c:1030:9: warning: comparison of array 'sp' equal to a null pointer is always false [-Wtautological-pointer-compare]
+ 1030 |     if (sp==NULL || *sp=='\0')
+      |         ^~  ~~~~
+1 warning generated.
+depbase=`echo src/iupac.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/iupac.o -MD -MP -MF $depbase.Tpo -c -o src/iupac.o src/iupac.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/msf.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/msf.o -MD -MP -MF $depbase.Tpo -c -o src/msf.o src/msf.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/revcomp.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/revcomp.o -MD -MP -MF $depbase.Tpo -c -o src/revcomp.o src/revcomp.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/selex.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/selex.o -MD -MP -MF $depbase.Tpo -c -o src/selex.o src/selex.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/sre_ctype.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/sre_ctype.o -MD -MP -MF $depbase.Tpo -c -o src/sre_ctype.o src/sre_ctype.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/sre_math.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/sre_math.o -MD -MP -MF $depbase.Tpo -c -o src/sre_math.o src/sre_math.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/sre_string.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/sre_string.o -MD -MP -MF $depbase.Tpo -c -o src/sre_string.o src/sre_string.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/stack.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/stack.o -MD -MP -MF $depbase.Tpo -c -o src/stack.o src/stack.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/types.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/types.o -MD -MP -MF $depbase.Tpo -c -o src/types.o src/types.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/gnuregex.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/gnuregex.o -MD -MP -MF $depbase.Tpo -c -o src/gnuregex.o src/gnuregex.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+src/gnuregex.c:795:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+  795 | re_set_syntax (syntax)
+      | ^
+src/gnuregex.c:1175:37: warning: passing arguments to 'at_begline_loc_p' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1175 |                 || at_begline_loc_p (pattern, p, syntax))
+      |                                     ^
+src/gnuregex.c:1190:37: warning: passing arguments to 'at_endline_loc_p' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1190 |                 || at_endline_loc_p (p, pend, syntax))
+      |                                     ^
+src/gnuregex.c:1296:21: warning: passing arguments to 'store_op1' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1296 |                     STORE_JUMP (jump, b, laststart);
+      |                     ^
+src/gnuregex.c:903:13: note: expanded from macro 'STORE_JUMP'
+  903 |   store_op1 (op, loc, (to) - (loc) - 3)
+      |             ^
+src/gnuregex.c:1301:19: warning: passing arguments to 'store_op1' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1301 |                   STORE_JUMP (maybe_pop_jump, b, laststart - 3);
+      |                   ^
+src/gnuregex.c:903:13: note: expanded from macro 'STORE_JUMP'
+  903 |   store_op1 (op, loc, (to) - (loc) - 3)
+      |             ^
+src/gnuregex.c:1310:13: warning: passing arguments to 'insert_op1' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1310 |             INSERT_JUMP (keep_string_p ? on_failure_keep_string_jump
+      |             ^
+src/gnuregex.c:911:14: note: expanded from macro 'INSERT_JUMP'
+  911 |   insert_op1 (op, loc, (to) - (loc) - 3, b)
+      |              ^
+src/gnuregex.c:1324:17: warning: passing arguments to 'insert_op1' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1324 |                 INSERT_JUMP (dummy_failure_jump, laststart, laststart + 6);
+      |                 ^
+src/gnuregex.c:911:14: note: expanded from macro 'INSERT_JUMP'
+  911 |   insert_op1 (op, loc, (to) - (loc) - 3, b)
+      |              ^
+src/gnuregex.c:1407:39: warning: passing arguments to 'compile_range' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1407 |                       = compile_range (&p, pend, translate, syntax, b);
+      |                                       ^
+src/gnuregex.c:1418:41: warning: passing arguments to 'compile_range' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1418 |                     ret = compile_range (&p, pend, translate, syntax, b);
+      |                                         ^
+src/gnuregex.c:1631:19: warning: passing arguments to 'store_op1' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1631 |                   STORE_JUMP (jump_past_alt, fixup_alt_jump, b - 1);
+      |                   ^
+src/gnuregex.c:903:13: note: expanded from macro 'STORE_JUMP'
+  903 |   store_op1 (op, loc, (to) - (loc) - 3)
+      |             ^
+src/gnuregex.c:1690:15: warning: passing arguments to 'insert_op1' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1690 |               INSERT_JUMP (on_failure_jump, begalt, b + 6);
+      |               ^
+src/gnuregex.c:911:14: note: expanded from macro 'INSERT_JUMP'
+  911 |   insert_op1 (op, loc, (to) - (loc) - 3, b)
+      |              ^
+src/gnuregex.c:1711:17: warning: passing arguments to 'store_op1' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1711 |                 STORE_JUMP (jump_past_alt, fixup_alt_jump, b);
+      |                 ^
+src/gnuregex.c:903:13: note: expanded from macro 'STORE_JUMP'
+  903 |   store_op1 (op, loc, (to) - (loc) - 3)
+      |             ^
+src/gnuregex.c:1805:22: warning: passing arguments to 'insert_op1' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1805 |                      INSERT_JUMP (jump, laststart, b + 3);
+      |                      ^
+src/gnuregex.c:911:14: note: expanded from macro 'INSERT_JUMP'
+  911 |   insert_op1 (op, loc, (to) - (loc) - 3, b)
+      |              ^
+src/gnuregex.c:1830:22: warning: passing arguments to 'insert_op2' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1830 |                      INSERT_JUMP2 (succeed_n, laststart,
+      |                      ^
+src/gnuregex.c:915:14: note: expanded from macro 'INSERT_JUMP2'
+  915 |   insert_op2 (op, loc, (to) - (loc) - 3, arg, b)
+      |              ^
+src/gnuregex.c:1839:33: warning: passing arguments to 'insert_op2' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1839 |                      insert_op2 (set_number_at, laststart, 5, lower_bound, b);
+      |                                 ^
+src/gnuregex.c:1850:26: warning: passing arguments to 'store_op2' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1850 |                          STORE_JUMP2 (jump_n, b, laststart + 5,
+      |                          ^
+src/gnuregex.c:907:13: note: expanded from macro 'STORE_JUMP2'
+  907 |   store_op2 (op, loc, (to) - (loc) - 3, arg)
+      |             ^
+src/gnuregex.c:1868:37: warning: passing arguments to 'insert_op2' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1868 |                          insert_op2 (set_number_at, laststart, b - laststart,
+      |                                     ^
+src/gnuregex.c:1962:42: warning: passing arguments to 'group_in_compile_stack' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1962 |               if (group_in_compile_stack (compile_stack, c1))
+      |                                          ^
+src/gnuregex.c:2028:5: warning: passing arguments to 'store_op1' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 2028 |     STORE_JUMP (jump_past_alt, fixup_alt_jump, b);
+      |     ^
+src/gnuregex.c:903:13: note: expanded from macro 'STORE_JUMP'
+  903 |   store_op1 (op, loc, (to) - (loc) - 3)
+      |             ^
+src/gnuregex.c:1049:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 1049 | regex_compile (pattern, size, syntax, bufp)
+      | ^
+src/gnuregex.c:2054:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 2054 | store_op1 (op, loc, arg)
+      | ^
+src/gnuregex.c:829:13: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a subsequent definition [-Wdeprecated-non-prototype]
+  829 | static void store_op1 (), store_op2 ();
+      |             ^
+src/gnuregex.c:2067:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 2067 | store_op2 (op, loc, arg1, arg2)
+      | ^
+src/gnuregex.c:829:27: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a subsequent definition [-Wdeprecated-non-prototype]
+  829 | static void store_op1 (), store_op2 ();
+      |                           ^
+src/gnuregex.c:2082:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 2082 | insert_op1 (op, loc, arg, end)
+      | ^
+src/gnuregex.c:830:13: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a subsequent definition [-Wdeprecated-non-prototype]
+  830 | static void insert_op1 (), insert_op2 ();
+      |             ^
+src/gnuregex.c:2101:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 2101 | insert_op2 (op, loc, arg1, arg2, end)
+      | ^
+src/gnuregex.c:830:28: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a subsequent definition [-Wdeprecated-non-prototype]
+  830 | static void insert_op1 (), insert_op2 ();
+      |                            ^
+src/gnuregex.c:2122:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 2122 | at_begline_loc_p (pattern, p, syntax)
+      | ^
+src/gnuregex.c:831:16: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a subsequent definition [-Wdeprecated-non-prototype]
+  831 | static boolean at_begline_loc_p (), at_endline_loc_p ();
+      |                ^
+src/gnuregex.c:2141:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 2141 | at_endline_loc_p (p, pend, syntax)
+      | ^
+src/gnuregex.c:831:37: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a subsequent definition [-Wdeprecated-non-prototype]
+  831 | static boolean at_begline_loc_p (), at_endline_loc_p ();
+      |                                     ^
+src/gnuregex.c:2163:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 2163 | group_in_compile_stack (compile_stack, regnum)
+      | ^
+src/gnuregex.c:832:16: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a subsequent definition [-Wdeprecated-non-prototype]
+  832 | static boolean group_in_compile_stack ();
+      |                ^
+src/gnuregex.c:2191:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 2191 | compile_range (p_ptr, pend, translate, syntax, b)
+      | ^
+src/gnuregex.c:833:22: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a subsequent definition [-Wdeprecated-non-prototype]
+  833 | static reg_errcode_t compile_range ();
+      |                      ^
+src/gnuregex.c:2523:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 2523 | re_compile_fastmap (bufp)
+      | ^
+src/gnuregex.c:2808:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 2808 | re_set_registers (bufp, regs, num_regs, starts, ends)
+      | ^
+src/gnuregex.c:2835:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 2835 | re_search (bufp, string, size, startpos, range, regs)
+      | ^
+src/gnuregex.c:2868:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 2868 | re_search_2 (bufp, string1, size1, string2, size2, startpos, range, regs, stop)
+      | ^
+src/gnuregex.c:3127:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 3127 | re_match (bufp, string, size, pos, regs)
+      | ^
+src/gnuregex.c:3152:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 3152 | re_match_2 (bufp, string1, size1, string2, size2, pos, regs, stop)
+      | ^
+src/gnuregex.c:3608:43: warning: passing arguments to 'group_match_null_string_p' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 3608 |               = group_match_null_string_p (&p1, pend, reg_info);
+      |                                           ^
+src/gnuregex.c:3826:38: warning: passing arguments to 'bcmp_translate' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 3826 |                     ? bcmp_translate (d, d2, mcnt, translate) 
+      |                                      ^
+src/gnuregex.c:4398:48: warning: passing arguments to 'alt_match_null_string_p' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 4398 |                   if (!alt_match_null_string_p (p1, p1 + mcnt - 3, 
+      |                                                ^
+src/gnuregex.c:4428:44: warning: passing arguments to 'alt_match_null_string_p' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 4428 |               if (!alt_match_null_string_p (p1, p1 + mcnt, reg_info))
+      |                                            ^
+src/gnuregex.c:4443:46: warning: passing arguments to 'common_op_match_null_string_p' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 4443 |           if (!common_op_match_null_string_p (&p1, end, reg_info))
+      |                                              ^
+src/gnuregex.c:4348:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 4348 | group_match_null_string_p (p, end, reg_info)
+      | ^
+src/gnuregex.c:2988:16: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a subsequent definition [-Wdeprecated-non-prototype]
+ 2988 |                group_match_null_string_p ();
+      |                ^
+src/gnuregex.c:4479:46: warning: passing arguments to 'common_op_match_null_string_p' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 4479 |           if (!common_op_match_null_string_p (&p1, end, reg_info))
+      |                                              ^
+src/gnuregex.c:4457:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 4457 | alt_match_null_string_p (p, end, reg_info)
+      | ^
+src/gnuregex.c:2986:16: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a subsequent definition [-Wdeprecated-non-prototype]
+ 2986 | static boolean alt_match_null_string_p (),
+      |                ^
+src/gnuregex.c:4494:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 4494 | common_op_match_null_string_p (p, end, reg_info)
+      | ^
+src/gnuregex.c:2987:16: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a subsequent definition [-Wdeprecated-non-prototype]
+ 2987 |                common_op_match_null_string_p (),
+      |                ^
+src/gnuregex.c:4582:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 4582 | bcmp_translate (s1, s2, len, translate)
+      | ^
+src/gnuregex.c:2985:12: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a subsequent definition [-Wdeprecated-non-prototype]
+ 2985 | static int bcmp_translate ();
+      |            ^
+src/gnuregex.c:4638:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 4638 | re_comp (s)
+      | ^
+src/gnuregex.c:4676:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 4676 | re_exec (s)
+      | ^
+src/gnuregex.c:4724:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 4724 | regcomp (preg, pattern, cflags)
+      | ^
+src/gnuregex.c:4799:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 4799 | regexec (preg, string, nmatch, pmatch, eflags)
+      | ^
+src/gnuregex.c:4864:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 4864 | regerror (errcode, preg, errbuf, errbuf_size)
+      | ^
+src/gnuregex.c:4908:1: warning: a function definition without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+ 4908 | regfree (preg)
+      | ^
+62 warnings generated.
+depbase=`echo src/interleaved.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/interleaved.o -MD -MP -MF $depbase.Tpo -c -o src/interleaved.o src/interleaved.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/getopt.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/getopt.o -MD -MP -MF $depbase.Tpo -c -o src/getopt.o src/getopt.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/eufind_main.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/eufind_main.o -MD -MP -MF $depbase.Tpo -c -o src/eufind_main.o src/eufind_main.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/pavesi.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/pavesi.o -MD -MP -MF $depbase.Tpo -c -o src/pavesi.o src/pavesi.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+gcc -O -O3   -o bin/eufindtRNA  src/alignio.o src/sqerror.o src/sqio.o src/iupac.o src/msf.o src/revcomp.o src/selex.o src/sre_ctype.o src/sre_math.o src/sre_string.o src/stack.o src/types.o src/gnuregex.o src/interleaved.o src/getopt.o src/eufind_main.o src/pavesi.o -lm 
+gcc -DHAVE_CONFIG_H -I.    -DTSCANDIR=\"/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib\/tRNAscan-SE\/models\"  -O -O3 -MT src/bin_trnascan_1_4-trnascan.o -MD -MP -MF src/.deps/bin_trnascan_1_4-trnascan.Tpo -c -o src/bin_trnascan_1_4-trnascan.o `test -f 'src/trnascan.c' || echo './'`src/trnascan.c
+mv -f src/.deps/bin_trnascan_1_4-trnascan.Tpo src/.deps/bin_trnascan_1_4-trnascan.Po
+gcc -DTSCANDIR=\"/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib\/tRNAscan-SE\/models\"  -O -O3   -o bin/trnascan-1.4 src/bin_trnascan_1_4-trnascan.o -lm 
+depbase=`echo src/align.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/align.o -MD -MP -MF $depbase.Tpo -c -o src/align.o src/align.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/dbviterbi.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/dbviterbi.o -MD -MP -MF $depbase.Tpo -c -o src/dbviterbi.o src/dbviterbi.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/debug.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/debug.o -MD -MP -MF $depbase.Tpo -c -o src/debug.o src/debug.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/emit.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/emit.o -MD -MP -MF $depbase.Tpo -c -o src/emit.o src/emit.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/fast-dbviterbi.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/fast-dbviterbi.o -MD -MP -MF $depbase.Tpo -c -o src/fast-dbviterbi.o src/fast-dbviterbi.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/fastmodelmaker.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/fastmodelmaker.o -MD -MP -MF $depbase.Tpo -c -o src/fastmodelmaker.o src/fastmodelmaker.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/konings.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/konings.o -MD -MP -MF $depbase.Tpo -c -o src/konings.o src/konings.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/lengthdist.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/lengthdist.o -MD -MP -MF $depbase.Tpo -c -o src/lengthdist.o src/lengthdist.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/maxmodelmaker.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/maxmodelmaker.o -MD -MP -MF $depbase.Tpo -c -o src/maxmodelmaker.o src/maxmodelmaker.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/misc.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/misc.o -MD -MP -MF $depbase.Tpo -c -o src/misc.o src/misc.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/model.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/model.o -MD -MP -MF $depbase.Tpo -c -o src/model.o src/model.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/modelmaking.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/modelmaking.o -MD -MP -MF $depbase.Tpo -c -o src/modelmaking.o src/modelmaking.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/prior.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/prior.o -MD -MP -MF $depbase.Tpo -c -o src/prior.o src/prior.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/probify.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/probify.o -MD -MP -MF $depbase.Tpo -c -o src/probify.o src/probify.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/save.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/save.o -MD -MP -MF $depbase.Tpo -c -o src/save.o src/save.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/smallviterbi.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/smallviterbi.o -MD -MP -MF $depbase.Tpo -c -o src/smallviterbi.o src/smallviterbi.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/scorestack.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/scorestack.o -MD -MP -MF $depbase.Tpo -c -o src/scorestack.o src/scorestack.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/structs.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/structs.o -MD -MP -MF $depbase.Tpo -c -o src/structs.o src/structs.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/trace.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/trace.o -MD -MP -MF $depbase.Tpo -c -o src/trace.o src/trace.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/viterbi.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/viterbi.o -MD -MP -MF $depbase.Tpo -c -o src/viterbi.o src/viterbi.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/scan_main.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/scan_main.o -MD -MP -MF $depbase.Tpo -c -o src/scan_main.o src/scan_main.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+gcc -O -O3   -o bin/covels-SE src/align.o src/dbviterbi.o src/debug.o src/emit.o src/fast-dbviterbi.o src/fastmodelmaker.o src/konings.o src/lengthdist.o src/maxmodelmaker.o src/misc.o src/model.o src/modelmaking.o src/prior.o src/probify.o src/save.o src/smallviterbi.o src/scorestack.o src/structs.o src/trace.o src/viterbi.o src/alignio.o src/sqerror.o src/sqio.o src/iupac.o src/msf.o src/revcomp.o src/selex.o src/sre_ctype.o src/sre_math.o src/sre_string.o src/stack.o src/types.o src/gnuregex.o src/interleaved.o src/getopt.o src/scan_main.o -lm 
+depbase=`echo src/score_main.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+	gcc -DHAVE_CONFIG_H -I.    -O -O3 -MT src/score_main.o -MD -MP -MF $depbase.Tpo -c -o src/score_main.o src/score_main.c &&\
+	mv -f $depbase.Tpo $depbase.Po
+gcc -O -O3   -o bin/coves-SE src/align.o src/dbviterbi.o src/debug.o src/emit.o src/fast-dbviterbi.o src/fastmodelmaker.o src/konings.o src/lengthdist.o src/maxmodelmaker.o src/misc.o src/model.o src/modelmaking.o src/prior.o src/probify.o src/save.o src/smallviterbi.o src/scorestack.o src/structs.o src/trace.o src/viterbi.o src/alignio.o src/sqerror.o src/sqio.o src/iupac.o src/msf.o src/revcomp.o src/selex.o src/sre_ctype.o src/sre_math.o src/sre_string.o src/stack.o src/types.o src/gnuregex.o src/interleaved.o src/getopt.o src/score_main.o -lm 
+sed -e 's,\@bindir\@,/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/bin,g' -e 's,\@libdir\@,/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib,g' -e 's,[@]PERL[@],/usr/bin/perl,g' -e 's,\@INFERNAL\@,,g'  < ./src/sstofa.in > bin/sstofa
+chmod +x bin/sstofa
+sed -e 's,\@bindir\@,/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/bin,g' -e 's,\@libdir\@,/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib,g' -e 's,[@]PERL[@],/usr/bin/perl,g' -e 's,\@INFERNAL\@,,g'  < ./src/fasta2gsi.in > bin/fasta2gsi
+chmod +x bin/fasta2gsi
+sed -e 's,\@bindir\@,/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/bin,g' -e 's,\@libdir\@,/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib,g' -e 's,[@]PERL[@],/usr/bin/perl,g' -e 's,\@INFERNAL\@,,g'  < ./EukHighConfidenceFilter.in > bin/EukHighConfidenceFilter
+chmod +x bin/EukHighConfidenceFilter
+sed -e 's,\@bindir\@,/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/bin,g' -e 's,\@libdir\@,/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib,g' -e 's,[@]PERL[@],/usr/bin/perl,g' -e 's,\@INFERNAL\@,,g'  < ./MitoHighConfidenceFilter.in > bin/MitoHighConfidenceFilter
+chmod +x bin/MitoHighConfidenceFilter
+sed -e 's,\@bindir\@,/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/bin,g' -e 's,\@libdir\@,/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib,g' -e 's,[@]PERL[@],/usr/bin/perl,g' -e 's,\@INFERNAL\@,,g'  < ./tRNAscan-SE.src > tRNAscan-SE
+chmod +x tRNAscan-SE
+sed -e 's,\@bindir\@,/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/bin,g' -e 's,\@libdir\@,/Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib,g' -e 's,[@]PERL[@],/usr/bin/perl,g' -e 's,\@INFERNAL\@,,g'  < ./tRNAscan-SE.conf.src > tRNAscan-SE.conf
+chmod +x tRNAscan-SE.conf

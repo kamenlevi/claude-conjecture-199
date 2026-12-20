@@ -1,0 +1,38 @@
+== clade sequences x expected Pfam domains (best domain hit)
+                 query  kind gene  qlen         family  dom_score  GA_domain_cutoff  passes_GA  dom_iEvalue  hmm_coverage  env_from  env_to
+   CLADE_AP040136_GATD clade GATD   344         GatD_N        NaN              25.7      False          NaN             0         0       0
+   CLADE_AP040136_GATD clade GATD   344   Asparaginase       88.7              22.5       True      1.1e-28          0.89        19     220
+   CLADE_AP040136_GATD clade GATD   344 Asparaginase_C        NaN              34.6      False          NaN             0         0       0
+   CLADE_AP040136_GATE clade GATE   527         GatB_N        105              23.4       True      1.1e-33          0.99        10     378
+   CLADE_AP040136_GATE clade GATE   527            GAD        NaN              23.4      False          NaN             0         0       0
+   CLADE_AP040136_GATE clade GATE   527      GatB_Yqey        NaN                27      False          NaN             0         0       0
+CLADE_ERZ28654971_GATE clade GATE   240         GatB_N       76.4              23.4       True      6.5e-25          0.83         9     240
+CLADE_ERZ28654971_GATE clade GATE   240            GAD        NaN              23.4      False          NaN             0         0       0
+CLADE_ERZ28654971_GATE clade GATE   240      GatB_Yqey        NaN                27      False          NaN             0         0       0
+== archaeal references: share passing GA per family
+                     sum  count
+gene family                    
+GATD Asparaginase     15     15
+     Asparaginase_C   15     15
+     GatD_N           14     15
+GATE GAD              15     15
+     GatB_N           15     15
+     GatB_Yqey        15     15
+== archaeal-reference profile vs clade sequences
+gene                  query  qlen  n_ref_seqs  full_seq_Evalue  dom_score  dom_iEvalue  model_from  model_to  model_len  env_from  env_to
+GATD    CLADE_AP040136_GATD   344          15          8.4e-28       82.5      1.1e-27          80       387        433         4     338
+GATE    CLADE_AP040136_GATE   527          15          9.5e-40        100      1.1e-32          12       263        632         4     275
+GATE    CLADE_AP040136_GATE   527          15          9.5e-40         19      3.8e-08         416       453        632       340     481
+GATE CLADE_ERZ28654971_GATE   240          15          1.5e-30          5      0.00066          10        33        632         6      44
+GATE CLADE_ERZ28654971_GATE   240          15          1.5e-30       86.2      1.8e-28          76       260        632        45     240
+ METTH_pos METTH_residue AP040136_residue  fraction_of_archaeal_refs_with_METTH_residue
+       100             G                G                                          1.00
+       101             T                T                                          1.00
+       102             V                I                                          0.40
+       176             G                G                                          1.00
+       177             T                T                                          1.00
+       178             D                D                                          1.00
+       179             T                T                                          1.00
+       252             V                T                                          0.87
+motif around METTH 101: METTH=STGGTVASIID AP040136=ITGGTIVSKAQ
+motif around METTH 177: METTH=VAHGTDTMHYT AP040136=LLHGTDTLSTT

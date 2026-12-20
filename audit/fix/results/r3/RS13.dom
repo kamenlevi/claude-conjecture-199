@@ -1,0 +1,24 @@
+#                                                                                                                                     --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                 accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                         ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+GCA_030055615.1@@GCA_030055615.1|JASFYN010000002.1|367_50781_51231_m          -            150 RS13                 -            150   2.9e-69  231.6   2.4   1   1   2.4e-72   3.3e-69  231.4   2.4     2   149     1   148     1   149 0.99 -
+GCF_000091665.1@@GCF_000091665.1|NC_000909.1|1112_187029_187587_p             -            186 RS13                 -            150   4.2e-69  231.1   0.3   1   1   3.7e-72     5e-69  230.8   0.3     2   150    38   186    37   186 0.99 -
+GCF_000016525.1@@GCF_000016525.1|NC_009515.1|1350_1454935_1455376_p           -            147 RS13                 -            150   1.9e-63  212.8   0.6   1   1   1.5e-66   2.1e-63  212.6   0.6     3   147     2   146     1   147 0.99 -
+GCF_000017185.1@@GCF_000017185.1|NC_009635.1|1139_1145403_1145889_m           -            162 RS13                 -            150   3.2e-61  205.5   0.3   1   1   2.7e-64   3.7e-61  205.3   0.3     3   149    16   162    14   162 0.99 -
+GCA_000008085.1@@GCA_000008085.1|AE017199.1|398_415319_415778_m               -            153 RS13                 -            150   4.1e-52  175.9   0.6   1   1   3.6e-55   4.9e-52  175.7   0.6     7   149    11   153     7   153 0.99 -
+GCA_027068385.1@@GCA_027068385.1|JAMOTR010000045.1|5_5151_5637_p              -            162 RS13                 -            150   7.1e-48  162.2   1.3   1   1   6.1e-51   8.3e-48  162.0   1.3     3   139     4   140     2   153 0.94 -
+GCA_018829335.1@@GCA_018829335.1|JAHJUD010000054.1|35_3450_3915_p             -            155 RS13                 -            150     1e-41  142.2   2.1   1   1   8.9e-45   1.2e-41  142.0   2.1     4   149     2   152     1   153 0.94 -
+GCA_035655375.1@@GCA_035655375.1|DASRUO010000061.1|2_58_529_p                 -            157 RS13                 -            150   1.7e-39  135.0   0.3   1   1   1.5e-42     2e-39  134.8   0.3    25   149     1   130     1   131 0.94 -
+ERZ21818090@@ERZ21818090|NODE_4_length_116670_cov_4.252808|84_33076_33508_m   -            144 RS13                 -            150   1.2e-23   83.6   0.2   1   1   1.1e-26   1.4e-23   83.3   0.2     6   147     5   143     2   144 0.87 -
+AP040136@@AP040136|AP040136.1|123_113187_113691_m                             -            168 RS13                 -            150   3.6e-13   49.5   0.1   1   1   3.5e-16   4.7e-13   49.2   0.1     9   141    27   161    20   168 0.81 -
+ERZ28654971@@ERZ28654971|TARA_SAMEA4397265_METAG-scaffold_5|103_71819_72338_p -            173 RS13                 -            150   2.4e-06   27.4   0.6   1   1   8.4e-09   1.1e-05   25.2   0.6     8   149     8   164     1   165 0.71 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RS13.hmm
+# Target file:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa
+# Option settings: hmmsearch -o /dev/null --domtblout /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RS13.dom -E 1e-3 --cpu 1 /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RS13.hmm /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa 
+# Current dir:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199
+# Date:            Sun Dec 20 18:44:55 2026
+# [ok]

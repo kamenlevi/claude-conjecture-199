@@ -1,0 +1,27 @@
+
+tRNAscan-SE v.2.0.12 (Nov 2022) - scan sequences for transfer RNAs
+Copyright (C) 2022 Patricia Chan and Todd Lowe
+                   University of California Santa Cruz
+Freely distributed under the GNU General Public License (GPLv3)
+
+------------------------------------------------------------
+Sequence file(s) to search:        /Users/kamen/.gemini/antigravity/scratch/conjecture-199/data/ultra_reduced/GCA_000023645.1.fna
+Search Mode:                       Bacterial
+Results written to:                GCA_000023645.1.out
+Output format:                     Tabular
+Searching with:                    Infernal First Pass->Infernal
+Isotype-specific model scan:       Yes
+Covariance model:                  /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib/tRNAscan-SE/models/TRNAinf-bact.cm
+                                   /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib/tRNAscan-SE/models/TRNAinf-bact-SeC.cm
+Infernal first pass cutoff score:  10
+
+Temporary directory:               /var/folders/z2/6l7f7bcs2c5gtxzfv2vm91zr0000gn/T/
+tRNA secondary structure
+    predictions saved to:          GCA_000023645.1.ss
+Predicted tRNA sequences
+    saved to:                      GCA_000023645.1.fa
+Search statistics saved in:        GCA_000023645.1.stats
+------------------------------------------------------------
+
+Status: Phase I: Searching for tRNAs with HMM-enabled Infernal
+Status: Phase II: Infernal verification of candidate tRNAs detected with first-pass scan

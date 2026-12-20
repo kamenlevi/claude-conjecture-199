@@ -1,0 +1,13 @@
+tier	method	CAG_E	CAG_Q	CAA_E	CAA_Q	n_units	OR	ci_lo	ci_hi	p
+T80	pooled sites (Fisher, assumes independent sites)	45	3	33	182	263	82.72727272727273			9.575042866062973e-26
+T80	ortholog-collapsed sites (Fisher; 0 mixed-call sites dropped)	43	3	32	121	199	54.197916666666664			1.3795238207604648e-19
+T80	gene-stratified exact conditional test, one-sided (n_units = gene clusters); OR = Mantel-Haenszel	45	3	33	182	61	64.05709642012833			1.0334009203516154e-16
+T80	gene-cluster bootstrap (B=10000); p = share of resamples with OR<=1	45	3	33	182	61	70.82089552238806	28.682353199514324	513.6149152542372	0.0
+T90	pooled sites (Fisher, assumes independent sites)	30	2	18	137	187	114.16666666666667			6.213520836654754e-20
+T90	ortholog-collapsed sites (Fisher; 0 mixed-call sites dropped)	29	2	18	93	142	74.91666666666667			1.1112066050046917e-15
+T90	gene-stratified exact conditional test, one-sided (n_units = gene clusters); OR = Mantel-Haenszel	30	2	18	137	49	143.33869047619046			3.0835729776960426e-12
+T90	gene-cluster bootstrap (B=10000); p = share of resamples with OR<=1	30	2	18	137	49	90.67567567567568	33.925851706201456	590.340909090909	0.0
+T100	pooled sites (Fisher, assumes independent sites)	25	1	14	111	151	198.21428571428572			1.494020463939703e-17
+T100	ortholog-collapsed sites (Fisher; 0 mixed-call sites dropped)	24	1	14	77	116	132.0			4.694972067419792e-14
+T100	gene-stratified exact conditional test, one-sided (n_units = gene clusters); OR = Mantel-Haenszel	25	1	14	111	44	194.98928571428573			9.080839401079068e-10
+T100	gene-cluster bootstrap (B=10000); p = share of resamples with OR<=1	25	1	14	111	44	130.72413793103448	50.25238095238095	604.2856725146195	0.0

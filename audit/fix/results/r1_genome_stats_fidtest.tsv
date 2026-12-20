@@ -1,0 +1,4 @@
+genome	group	code	length_bp	gc	n_orfs	n_orfs_matched	tot_CAG	tot_CAA	tot_GAG	tot_GAA	n_codons	gc3
+ERZ925373	clade	11	58540	0.3343	54	13	296	478	264	581	16937	0.2614
+GCF_000010365.1	ultra_reduced_ctrl	11	159662	0.1656	177	97	39	708	60	1608	49913	0.0799
+GCF_000442605.1	ultra_reduced_ctrl	4	112091	0.1713	137	75	56	367	151	992	34370	0.1007

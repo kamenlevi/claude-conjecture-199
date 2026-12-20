@@ -1,0 +1,25 @@
+{
+  "page_accessions": [
+    "3300045476",
+    "3300071366",
+    "ERZ1764467",
+    "ERZ21818090",
+    "ERZ28011780",
+    "ERZ28654971",
+    "ERZ925373",
+    "GCA_041442895.1",
+    "GCA_041443065.1",
+    "GCA_041447055.1",
+    "GCA_059737155.1",
+    "SRR23031602"
+  ],
+  "n_relatives_page": null,
+  "ours_listed": {
+    "ERZ28654971": true,
+    "ERZ21818090": true,
+    "ERZ925373": true
+  },
+  "page_marker_tree_claim": "0.999",
+  "page_n_contigs": "12",
+  "page_ten_relatives_text": "ten"
+}

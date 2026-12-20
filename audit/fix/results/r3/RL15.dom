@@ -1,0 +1,27 @@
+#                                                                                                                                              --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                          accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                  ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+GCF_000091665.1@@GCF_000091665.1|NC_000909.1|1334_419627_420056_p                      -            143 RL15                 -            146   9.8e-63  210.6   9.1   1   1   9.5e-66   1.1e-62  210.4   9.1     1   144     1   142     1   143 0.99 -
+GCA_030055615.1@@GCA_030055615.1|JASFYN010000002.1|369_56044_56488_m                   -            148 RL15                 -            146   1.5e-58  197.0  12.6   1   1   1.4e-61   1.6e-58  196.9  12.6     1   144     4   147     4   148 0.99 -
+GCF_000017185.1@@GCF_000017185.1|NC_009635.1|1213_1460666_1461095_p                    -            143 RL15                 -            146   1.8e-56  190.2   6.3   1   1   1.8e-59     2e-56  190.1   6.3     1   144     1   142     1   143 0.99 -
+GCF_000016525.1@@GCF_000016525.1|NC_009515.1|1348_710665_711109_m                      -            148 RL15                 -            146   2.5e-55  186.6   3.2   1   1   2.4e-58   2.7e-55  186.4   3.2     1   144     4   147     4   148 0.99 -
+GCA_035655375.1@@GCA_035655375.1|DASRUO010000128.1|2_605_1085_m                        -            160 RL15                 -            146   1.3e-31  109.7  13.2   1   1   1.4e-34   1.6e-31  109.3  13.2     1   143     2   137     2   140 0.93 -
+GCA_018829335.1@@GCA_018829335.1|JAHJUD010000054.1|40_112_523_p                        -            137 RL15                 -            146   2.7e-28   98.9  15.5   1   1   2.9e-31   3.4e-28   98.6  15.5     1   142     2   136     2   137 0.93 -
+GCA_027068385.1@@GCA_027068385.1|JAMOTR010000030.1|5_3059_3524_p                       -            155 RL15                 -            146   2.7e-28   98.9  13.5   1   1   2.8e-31   3.2e-28   98.6  13.5     3   145     5   150     1   151 0.85 -
+GCA_000008085.1@@GCA_000008085.1|AE017199.1|426_285016_285430_m                        -            138 RL15                 -            146   2.2e-26   92.7   4.8   1   1   2.3e-29   2.6e-26   92.4   4.8     1   142     2   137     2   138 0.95 -
+GCA_027068385.1@@GCA_027068385.1|JAMOTR010000068.1|12_4372_4741_p                      -            123 RL15                 -            146   7.1e-08   32.6   0.2   1   2       2.7   3.1e+03   -1.9   0.0    67    80    44    57    16    65 0.71 -
+GCA_027068385.1@@GCA_027068385.1|JAMOTR010000068.1|12_4372_4741_p                      -            123 RL15                 -            146   7.1e-08   32.6   0.2   2   2   1.5e-10   1.7e-07   31.4   0.1   109   145    70   106    62   107 0.93 -
+GCF_000091665.1@@GCF_000091665.1|NC_000909.1|1355_189236_189653_p                      -            139 RL15                 -            146   8.9e-08   32.3   1.1   1   1   8.7e-11     1e-07   32.2   1.1   108   145    85   122     9   123 0.89 -
+GCF_000017185.1@@GCF_000017185.1|NC_009635.1|1307_1143246_1143606_m                    -            120 RL15                 -            146   2.4e-07   30.9   0.5   1   1   2.9e-10   3.4e-07   30.4   0.5   108   145    66   103    10   104 0.86 -
+ERZ28654971@@ERZ28654971|TARA_SAMEA4397265_METAG-scaffold_5|130_24121_24499_p          -            126 RL15                 -            146   0.00041   20.4   8.9   1   1   4.5e-07   0.00052   20.1   8.8     6    49     3    44     1   106 0.89 -
+AP040136@@AP040136|AP040136.1|136_26802_27231_m                                        -            143 RL15                 -            146   0.00049   20.2  11.1   1   1   6.6e-07   0.00076   19.6  11.1     5    53     4    53     1   129 0.62 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL15.hmm
+# Target file:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa
+# Option settings: hmmsearch -o /dev/null --domtblout /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL15.dom -E 1e-3 --cpu 1 /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RL15.hmm /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa 
+# Current dir:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199
+# Date:            Sun Dec 20 18:44:30 2026
+# [ok]

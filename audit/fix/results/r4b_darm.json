@@ -1,0 +1,46 @@
+{
+ "AP040136:CUG@72786-72714": {
+  "window": "TGGTGTAATGGTTAAGCAT",
+  "best": [
+   18,
+   "Gln(TTG)@205840"
+  ],
+  "runner_up": [
+   15,
+   "Cys(GCA)@37959"
+  ],
+  "third": [
+   14,
+   "Asp(GTC)@140249"
+  ],
+  "n_other_trnas": 30,
+  "vs_UUG": [
+   [
+    18,
+    "Gln(TTG)@205840"
+   ]
+  ]
+ },
+ "ERZ28654971:CUG@111619-111548": {
+  "window": "TAGTGTAGTGGTTATCACG",
+  "best": [
+   18,
+   "Glu(TTC)@112484"
+  ],
+  "runner_up": [
+   15,
+   "Leu(AAG)@55151"
+  ],
+  "third": [
+   14,
+   "Gln(TTG)@18027"
+  ],
+  "n_other_trnas": 28,
+  "vs_UUG": [
+   [
+    14,
+    "Gln(TTG)@18027"
+   ]
+  ]
+ }
+}

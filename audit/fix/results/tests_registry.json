@@ -1,0 +1,10 @@
+{
+  "n_total": 912,
+  "n_confirmatory": 21,
+  "n_families": 20,
+  "n_exploratory": 29,
+  "bonf_F1": 8.17275546097116e-09,
+  "bonf_F2": 0.004863945578231294,
+  "bonf_F5": 4.2093054390266856e-13,
+  "bonf_conf_all": 0.01702380952380953
+}

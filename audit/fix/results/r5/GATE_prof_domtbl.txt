@@ -1,0 +1,17 @@
+#                                                                              --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name          accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#  ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+CLADE_AP040136_GATE    -            527 GATE_archaeal_refs   -            632   9.5e-40  123.4   5.5   1   2   1.1e-32   1.1e-32  100.2   3.3    12   263    12   255     4   275 0.73 -
+CLADE_AP040136_GATE    -            527 GATE_archaeal_refs   -            632   9.5e-40  123.4   5.5   2   2   3.8e-08   3.8e-08   19.0   0.0   416   453   348   385   340   481 0.76 -
+CLADE_ERZ28654971_GATE -            240 GATE_archaeal_refs   -            632   1.5e-30   93.0   0.0   1   2   0.00066   0.00066    5.0   0.0    10    33     9    31     6    44 0.86 -
+CLADE_ERZ28654971_GATE -            240 GATE_archaeal_refs   -            632   1.5e-30   93.0   0.0   2   2   1.8e-28   1.8e-28   86.2   0.0    76   260    54   236    45   240 0.87 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r5/GATE_refs.hmm
+# Target file:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r5/GATE_clade.faa
+# Option settings: hmmsearch -o /dev/null --domtblout /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r5/GATE_prof_domtbl.txt -E 10 --domE 10 --cpu 2 /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r5/GATE_refs.hmm /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r5/GATE_clade.faa 
+# Current dir:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199
+# Date:            Sun Dec 20 18:41:30 2026
+# [ok]

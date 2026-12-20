@@ -1,0 +1,23 @@
+#                                                                                                                              --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                          accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                  ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+GCF_000091665.1@@GCF_000091665.1|NC_000909.1|956_912933_913599_m       -            222 RS3A                 -            210   1.3e-85  285.6   7.3   1   1   9.7e-89   1.4e-85  285.4   7.3     3   209    10   215     1   219 0.96 -
+GCF_000017185.1@@GCF_000017185.1|NC_009635.1|879_779226_779913_m       -            229 RS3A                 -            210   2.6e-85  284.6   2.7   1   1   2.1e-88   3.1e-85  284.3   2.7     3   202     9   209     1   221 0.94 -
+GCA_030055615.1@@GCA_030055615.1|JASFYN010000002.1|297_170081_170666_p -            195 RS3A                 -            210   4.5e-83  277.3   9.3   1   1   3.4e-86     5e-83  277.1   9.3     1   195     1   195     1   195 0.99 -
+GCF_000016525.1@@GCF_000016525.1|NC_009515.1|1139_640980_641559_m      -            193 RS3A                 -            210   1.5e-76  256.0   7.5   1   1   1.1e-79   1.6e-76  255.9   7.5     1   191     1   192     1   193 0.99 -
+GCA_018829335.1@@GCA_018829335.1|JAHJUD010000054.1|19_38225_38843_p    -            206 RS3A                 -            210   1.3e-55  187.6  13.5   1   1   9.6e-59   1.4e-55  187.4  13.5     6   192    18   204     1   206 0.97 -
+GCA_035655375.1@@GCA_035655375.1|DASRUO010000127.1|2_2621_3257_m       -            212 RS3A                 -            210   6.3e-54  182.0  11.0   1   1     5e-57   7.5e-54  181.8  11.0     4   192    23   211     9   212 0.98 -
+GCA_000402355.1@@GCA_000402355.1|AQRS01000041.1|25_23260_23959_p       -            233 RS3A                 -            210   1.8e-52  177.3  12.3   1   1   1.5e-55   2.2e-52  177.0  12.3     4   191    46   233    26   233 0.98 -
+GCA_000008085.1@@GCA_000008085.1|AE017199.1|274_325601_326282_p        -            227 RS3A                 -            210   4.5e-43  146.6   2.0   1   1     4e-46   5.9e-43  146.2   2.0     8   179    34   205    29   217 0.97 -
+GCA_027068385.1@@GCA_027068385.1|JAMOTR010000069.1|15_4706_5330_p      -            208 RS3A                 -            210   1.5e-41  141.6   0.6   1   1   1.1e-44   1.7e-41  141.4   0.6     4   204     3   206     1   208 0.94 -
+AP040136@@AP040136|AP040136.1|96_165387_166053_m                       -            222 RS3A                 -            210   3.5e-12   45.6   0.1   1   1   3.4e-15     5e-12   45.1   0.1     8   164    11   170     5   179 0.88 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RS3A.hmm
+# Target file:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa
+# Option settings: hmmsearch -o /dev/null --domtblout /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RS3A.dom -E 1e-3 --cpu 1 /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/RS3A.hmm /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/all_orfs.faa 
+# Current dir:     /Users/kamen/.gemini/antigravity/scratch/conjecture-199
+# Date:            Sun Dec 20 18:45:06 2026
+# [ok]

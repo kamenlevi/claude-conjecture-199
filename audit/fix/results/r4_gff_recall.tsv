@@ -1,0 +1,21 @@
+genome	gff	gff_gln_glu_trnas	recovered_by_trnascan	trnascan_gln_glu_total
+GCA_000008085.1	yes	0.0	0.0	1.0
+GCA_000402355.1	none			
+GCA_002399785.1	none			
+GCA_002404835.1	none			
+GCA_002438785.1	none			
+GCA_002483745.1	none			
+GCA_018829335.1	yes	4.0	4.0	4.0
+GCA_027068385.1	none			
+GCA_030055615.1	yes	4.0	4.0	4.0
+GCA_035655375.1	yes	4.0	4.0	4.0
+GCF_000016525.1	yes	2.0	2.0	2.0
+GCF_000017185.1	yes	3.0	3.0	3.0
+GCF_000091665.1	yes	3.0	3.0	3.0
+GCF_003550015.1	yes	4.0	4.0	4.0
+GCA_000023645.1	none			
+GCA_000147015.1	none			
+GCF_000010365.1	yes	2.0	2.0	2.0
+GCF_000017525.1	yes	2.0	2.0	2.0
+GCF_000219195.1	yes	0.0	0.0	1.0
+GCF_000442605.1	yes	2.0	2.0	2.0

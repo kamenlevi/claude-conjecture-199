@@ -1,0 +1,6 @@
+# exact versions used for the reported results (Python 3.14.7, macOS arm64)
+biopython==1.89
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2

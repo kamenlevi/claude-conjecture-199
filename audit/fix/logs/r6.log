@@ -1,0 +1,105 @@
+pair counts rebuilt from alignments match results/03b JSON: {'CAG_GAG': (20, 20), 'CAG_GAA': (114, 114), 'CAA_GAA': (132, 132), 'CAA_GAG': (35, 35), 'CAG_CAA': (28, 28), 'GAG_GAA': (166, 166)}
+point estimates: {'frac_CAG_exchanges_to_CAA': 0.0375, 'frac_GAG_exchanges_to_GAA': 0.1744, 'frac_CAG_exchanges_to_Glu': 0.1796, 'frac_CAA_exchanges_to_Glu': 0.0964, 'OR_CAGCAA_vs_GAGGAA': 0.1874, 'OR_CAGGlu_vs_CAAGlu': 2.0537}
+gene-bootstrap 95% CI: {'frac_CAG_exchanges_to_CAA': [0.0244, 0.0502], 'frac_GAG_exchanges_to_GAA': [0.1455, 0.2057], 'frac_CAG_exchanges_to_Glu': [0.1406, 0.2185], 'frac_CAA_exchanges_to_Glu': [0.0835, 0.1082], 'OR_CAGCAA_vs_GAGGAA': [0.1106, 0.2834], 'OR_CAGGlu_vs_CAAGlu': [1.5376, 2.7493]}
+{
+ "n_families_in_all_4_sequences": 3,
+ "identity_to_AP040136_over_aligned_unmasked_columns": {
+  "ERZ28654971": {
+   "identical": 4674,
+   "aligned": 15237,
+   "pct": 30.675329789328607
+  },
+  "ERZ21818090": {
+   "identical": 4260,
+   "aligned": 12191,
+   "pct": 34.94381100812075
+  },
+  "ERZ925373": {
+   "identical": 682,
+   "aligned": 2087,
+   "pct": 32.678485864877814
+  }
+ },
+ "terminal_branch_lengths_subst_per_site": {
+  "AP040136": 1.1111467724,
+  "ERZ21818090": 0.8837414811,
+  "ERZ28654971": 1.5783453578,
+  "ERZ925373": 1.2589393023
+ },
+ "internal_branch_support_and_length": [
+  [
+   66,
+   0.2010048462
+  ]
+ ],
+ "CAG_partners_top8": [
+  [
+   "GAA",
+   114
+  ],
+  [
+   "AAA",
+   77
+  ],
+  [
+   "AAT",
+   40
+  ],
+  [
+   "GAT",
+   35
+  ],
+  [
+   "TTA",
+   31
+  ],
+  [
+   "CAA",
+   28
+  ],
+  [
+   "ATA",
+   25
+  ],
+  [
+   "TTT",
+   21
+  ]
+ ],
+ "GAG_partners_top8": [
+  [
+   "GAA",
+   166
+  ],
+  [
+   "AAA",
+   108
+  ],
+  [
+   "AAT",
+   67
+  ],
+  [
+   "GAT",
+   56
+  ],
+  [
+   "CAA",
+   35
+  ],
+  [
+   "TTA",
+   33
+  ],
+  [
+   "TCT",
+   24
+  ],
+  [
+   "TTT",
+   23
+  ]
+ ],
+ "n_families_with_CAG_Glu_pair": 41
+}
+fitch null: {'TestA_CAG_GAG_vs_CAA_GAA': (None, 1.0), 'TestB_CAG_CAA_vs_GAG_GAA': ([0, 599], 0.001), 'TestC_dir_CAG_to_GAG_vs_CAA_to_GAA': (None, 1.0), 'TestD_dir_GAG_to_CAG_vs_GAA_to_CAA': (None, 1.0), 'TestE_dir_CAG_to_CAA_vs_GAG_to_GAA': ([0, 99], 0.537)}

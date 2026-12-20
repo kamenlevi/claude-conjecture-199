@@ -1,0 +1,82 @@
+{
+  "n_taxa": 35,
+  "n_columns": 6751,
+  "n_families_used": 44,
+  "markers_found": {
+    "AP040136": 28,
+    "ERZ28654971": 13,
+    "ERZ21818090": 26,
+    "ERZ925373": 8,
+    "GCA_000008085.1": 40,
+    "GCA_000402355.1": 25,
+    "GCA_018829335.1": 35,
+    "GCA_027068385.1": 37,
+    "GCA_030055615.1": 37,
+    "GCA_035655375.1": 27,
+    "GCF_000016525.1": 43,
+    "GCF_000017185.1": 43,
+    "GCF_000091665.1": 39
+  },
+  "nongap_residues_in_supermatrix": {
+    "AP040136": 4131,
+    "ERZ28654971": 2031,
+    "ERZ21818090": 3919,
+    "ERZ925373": 1184
+  },
+  "families_with_data": {
+    "AP040136": 28,
+    "ERZ28654971": 13,
+    "ERZ21818090": 26,
+    "ERZ925373": 8
+  },
+  "clade_taxa_in_tree": [
+    "AP040136",
+    "ERZ28654971",
+    "ERZ21818090",
+    "ERZ925373"
+  ],
+  "support_for_exact_clade_split": {},
+  "support_all_clade_taxa_one_split": 100,
+  "support_split_AP040136_plus_ERZ28654971": null,
+  "support_split_AP040136_plus_ERZ21818090": null,
+  "support_split_AP040136_plus_ERZ925373": null,
+  "smallest_clade_containing_all_clade_taxa": {
+    "n_tips": 4,
+    "tips": [
+      "AP040136",
+      "ERZ21818090",
+      "ERZ28654971",
+      "ERZ925373"
+    ],
+    "support": 100,
+    "non_clade_tips": []
+  },
+  "mrca_of_other_clade_taxa_excluding": {
+    "AP040136": {
+      "n_tips": 4,
+      "non_clade_tips": [
+        "AP040136"
+      ],
+      "support": 100
+    },
+    "ERZ28654971": {
+      "n_tips": 3,
+      "non_clade_tips": [],
+      "support": 96
+    },
+    "ERZ21818090": {
+      "n_tips": 4,
+      "non_clade_tips": [
+        "ERZ21818090"
+      ],
+      "support": 100
+    },
+    "ERZ925373": {
+      "n_tips": 4,
+      "non_clade_tips": [
+        "ERZ925373"
+      ],
+      "support": 100
+    }
+  }
+}

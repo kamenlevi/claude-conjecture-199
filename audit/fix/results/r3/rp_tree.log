@@ -1,0 +1,151 @@
+IQ-TREE single-core version 3.1.4 for MacOS ARM 64-bit built Sep 10 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Kamens-MacBook-Pro.local (SSE4.2, 64 GB RAM)
+Command: iqtree3 -s /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/rp_supermatrix.faa -m LG+G4 -B 1000 -nt 1 -seed 199 -pre /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/rp_tree -redo --quiet
+Seed:    199 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec 20 18:46:10 2026
+Kernel:  SSE2
+
+NOTE: Consider using the multicore version because your CPU has 18 cores!
+
+Reading alignment file /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/rp_supermatrix.faa ... Fasta format detected
+Reading fasta file: done in 0.0035429 secs using 76.58% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.0115402 secs using 59.59% CPU
+Alignment has 35 sequences with 6751 columns, 6631 distinct patterns
+5845 parsimony-informative, 579 singleton sites, 327 constant sites
+                 Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.000653028 secs using 94.79% CPU
+   1  SULAC              1.35%    failed      0.00%
+   2  PYRCJ              1.73%    failed      0.00%
+   3  HALMA              2.40%    failed      0.00%
+   4  METJA              0.81%    failed      0.00%
+   5  SACS2              1.20%    failed      0.00%
+   6  METTH              2.49%    failed      0.00%
+   7  ARCFU              2.36%    failed      0.00%
+   8  PYRHO              1.07%    failed      0.00%
+   9  THEKO              1.01%    failed      0.00%
+  10  METMP              1.26%    failed      0.00%
+  11  METAC              2.41%    failed      0.00%
+  12  METKA              0.41%    failed      0.00%
+  13  PYRFU              1.08%    failed      0.00%
+  14  PYRAB              1.04%    failed      0.00%
+  15  AERPE              1.84%    failed      0.00%
+  16  HALSA              3.32%    failed      0.00%
+  17  PYRAE              2.50%    failed      0.00%
+  18  METMA              3.10%    failed      0.00%
+  19  SULTO              3.54%    failed      0.00%
+  20  METM5              5.20%    failed      0.00%
+  21  METM7              5.20%    failed      0.00%
+  22  THEVO              5.11%    failed      0.00%
+  23  AP040136          38.81%    failed      0.00%
+  24  ERZ28654971       69.92%    failed      0.00%
+  25  ERZ21818090       41.95%    failed      0.00%
+  26  ERZ925373         82.46%    failed      0.00%
+  27  GCA_000008085.1    9.52%    failed      0.00%
+  28  GCA_000402355.1   36.41%    failed      0.00%
+  29  GCA_018829335.1   15.76%    failed      0.00%
+  30  GCA_027068385.1   12.65%    failed      0.00%
+  31  GCA_030055615.1   16.01%    failed      0.00%
+  32  GCA_035655375.1   37.34%    failed      0.00%
+  33  GCF_000016525.1    4.27%    failed      0.00%
+  34  GCF_000017185.1    1.88%    failed      0.00%
+  35  GCF_000091665.1   10.29%    failed      0.00%
+WARNING: 2 sequences contain more than 50% gaps/ambiguity
+****  TOTAL             12.22%  35 sequences failed composition chi2 test (p-value<5%; df=19)
+Checking for duplicate sequences: done in 0.000937939 secs using 86.15% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.079 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 199)...
+
+NOTE: 169 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -259755.481
+2. Current log-likelihood: -253527.497
+3. Current log-likelihood: -253481.857
+4. Current log-likelihood: -253481.181
+Optimal log-likelihood: -253481.170
+Gamma shape alpha: 1.258
+Parameters optimization took 4 rounds (26.239 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.293452 secs using 78.22% CPU
+Computing ML distances took 0.294783 sec (of wall-clock time) 0.230764 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 5.91278e-05 secs using 59.19% CPU
+Constructing RapidNJ tree: done in 8.89301e-05 secs using 71.97% CPU
+Computing RapidNJ tree took 0.000177 sec (of wall-clock time) 0.000109 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -253888.249
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 9.621 second
+Computing log-likelihood of 98 initial trees ... 138.820 seconds
+Current best score: -253481.170
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -253461.523
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 6: -253455.596
+Iteration 10 / LogL: -253455.826 / Time: 0h:7m:17s
+Iteration 20 / LogL: -253503.364 / Time: 0h:11m:49s
+Finish initializing candidate tree set (7)
+Current best tree score: -253455.596 / CPU time: 670.968
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -253470.915 / Time: 0h:15m:53s (0h:41m:38s left)
+Iteration 40 / LogL: -253533.771 / Time: 0h:18m:38s (0h:31m:33s left)
+Iteration 50 / LogL: -253487.354 / Time: 0h:21m:22s (0h:24m:25s left)
+Log-likelihood cutoff on original alignment: -253565.681
+Iteration 60 / LogL: -253455.938 / Time: 0h:24m:52s (0h:19m:23s left)
+Iteration 70 / LogL: -253504.615 / Time: 0h:29m:3s (0h:15m:9s left)
+Iteration 80 / LogL: -253487.216 / Time: 0h:32m:43s (0h:10m:46s left)
+Iteration 90 / LogL: -253456.127 / Time: 0h:36m:41s (0h:6m:35s left)
+Iteration 100 / LogL: -253467.313 / Time: 0h:40m:24s (0h:2m:26s left)
+Log-likelihood cutoff on original alignment: -253565.681
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 107 ITERATIONS / Time: 0h:43m:11s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -253455.596
+Optimal log-likelihood: -253455.596
+Gamma shape alpha: 1.258
+Parameters optimization took 1 rounds (2.606 sec)
+BEST SCORE FOUND : -253455.596
+Creating bootstrap support values...
+Split supports printed to NEXUS file /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/rp_tree.splits.nex
+Total tree length: 19.174
+
+Total number of iterations: 107
+CPU time used for tree search: 2409.620 sec (0h:40m:9s)
+Wall-clock time used for tree search: 2552.978 sec (0h:42m:32s)
+Total CPU time used: 2440.609 sec (0h:40m:40s)
+Total wall-clock time used: 2594.170 sec (0h:43m:14s)
+
+Computing bootstrap consensus tree...
+Reading input file /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/rp_tree.splits.nex...
+35 taxa and 111 splits.
+Consensus tree written to /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/rp_tree.contree
+Reading input trees file /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/rp_tree.contree
+Log-likelihood of consensus tree: -253457.283
+
+Analysis results written to: 
+  IQ-TREE report:                /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/rp_tree.iqtree
+  Maximum-likelihood tree:       /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/rp_tree.treefile
+  Likelihood distances:          /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/rp_tree.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/rp_tree.splits.nex
+  Consensus tree:                /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/rp_tree.contree
+  Screen log file:               /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/fix/results/r3/rp_tree.log
+
+Date and Time: Sun Dec 20 19:29:32 2026

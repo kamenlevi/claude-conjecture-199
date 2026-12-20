@@ -1,0 +1,29 @@
+
+tRNAscan-SE v.2.0.12 (Nov 2022) - scan sequences for transfer RNAs
+Copyright (C) 2022 Patricia Chan and Todd Lowe
+                   University of California Santa Cruz
+Freely distributed under the GNU General Public License (GPLv3)
+
+------------------------------------------------------------
+Sequence file(s) to search:        /Users/kamen/.gemini/antigravity/scratch/conjecture-199/data/clade/ERZ925373.fna
+Search Mode:                       Archaeal
+Results written to:                ERZ925373.out
+Output format:                     Tabular
+Searching with:                    Infernal single-pass scan
+                                   Maximum sensitivity mode
+Isotype-specific model scan:       Yes
+Scan for noncanonical introns
+Covariance model:                  /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib/tRNAscan-SE/models/TRNAinf-arch.cm
+                                   /Users/kamen/.gemini/antigravity/scratch/conjecture-199/audit/tools/local/lib/tRNAscan-SE/models/TRNAinf-arch-SeC.cm
+tRNA covariance model search       
+    cutoff score:                  10
+
+Temporary directory:               /var/folders/z2/6l7f7bcs2c5gtxzfv2vm91zr0000gn/T/
+tRNA secondary structure
+    predictions saved to:          ERZ925373.ss
+Predicted tRNA sequences
+    saved to:                      ERZ925373.fa
+Search statistics saved in:        ERZ925373.stats
+------------------------------------------------------------
+
+Status: Running Infernal analysis

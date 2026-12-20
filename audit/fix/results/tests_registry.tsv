@@ -1,0 +1,21 @@
+family	analysis	role	n_tests	smallest_p	largest_p	largest_p_x_n	note
+F1	Core claim, 4 clade sequences: pooled Fisher, ortholog-collapsed Fisher, gene-stratified exact; 3 thresholds	confirmatory (pooled four sequences; the primary test is F2, AP040136 alone at T80)	9	9.575042866062973e-26	9.080839401079068e-10	8.17275546097116e-09	thresholds are sensitivity analyses of one hypothesis
+F2	Core claim, AP040136 alone and 3 contigs alone: gene-stratified exact; 3 thresholds x 2 sets	confirmatory (primary test: AP040136 alone, gene-stratified exact at T80)	6	9.700850036984498e-10	0.0008106575963718824	0.004863945578231294	
+F2b	Same subsets, pooled Fisher (two-sided)	supporting	6	6.5439339642666906e-15	2.065333911844539e-08	1.2392003471067235e-07	
+F2c	AP040136 alone, ORF-level sensitivity: leave-one-ORF-out fits, every removal of 3 informative ORFs, neighbouring-site collapse (per tier)	robustness of F2 (smallest and largest p are over the 9 per-tier summary values: worst leave-one-out, worst three-ORF removal, neighbour collapse; the other fits are counted but not listed)	584	8.997136663307295e-06	0.04365079365079364	1.0	largest p = worst case over all variants; each fit is counted
+F3	Core claim per clade sequence (Fisher): 4 sequences x 3 thresholds	descriptive (some sequences carry <=2 CAG sites)	12	1.2283001534890894e-11	0.4000000000000001	1.0	
+F4	Leave-one-sequence-out (Fisher): 4 x 3 thresholds	robustness	12	2.3377610271691138e-24	8.238595967600254e-10	9.886315161120305e-09	
+F5	Anti-drift depletion, clade: per-site Poisson-binomial and ortholog-collapsed; 3 thresholds	confirmatory (the same CAG-at-Gln observation as F1/F2 against an a priori expectation; not independent evidence)	6	2.3764794183397746e-20	7.015509065044476e-14	4.2093054390266856e-13	
+F5b	Anti-drift per genome, 24 genomes x 3 thresholds (calibration)	descriptive calibration	72	5.899208594410521e-09	1.0	1.0	
+F5c	Anti-drift, control groups (endosymbionts, archaea, bacteria) x 3 thresholds, as printed in the report table	descriptive calibration	9	0.7575201755926837	1.000000000000002	1.0	
+F6	Drift-ratio per-genome tests (p<0.01), 20 control genomes x 3 thresholds	descriptive (original test, rerun)	60				18 fire at p<0.01 in total
+F7	Exploratory associations (GC3 or GC or CAG share vs drift ratio / CAG Glu share), all subsets and thresholds	exploratory, uncorrected	29				
+F8	Fitch parsimony tests on the 4-sequence tree (one-sided and two-sided p reported for the same 5 tests)	descriptive, low power	5	0.0011547794390060191	1.0	1.0	
+F9	AU topology tests (tRNA origin), 2 constrained trees	descriptive	2	0.327	0.452	0.904	p-AU values read from the original trna_AU_test.iqtree
+F10	Glu-share intervals: control groups (7 groups x 2 thresholds x 2 codons) and AP040136 alone (2 thresholds x 2 codons)	descriptive intervals, no test	32				
+F11	Exchange fractions / odds ratios with gene bootstrap intervals (6), and the pair-level Fisher p-value shown only to be marked invalid (1)	descriptive intervals, no valid test	7				
+F12	Pfam domain decisions against gathering thresholds (clade GatD/GatE queries)	threshold decisions, no p-value test	9				
+F13	Residue-level Fisher tests, CAG vs CAA sites (every residue incl. E and Q, T80 and T100) and 2 non-E/Q-share tests	exploratory, uncorrected	39				the report quotes the 17 non-E/Q comparisons at T80 and corrects the one nominal hit for them
+F14	Gene-bootstrap odds-ratio intervals for the core tests (F1 3 tiers, F2 6 subset analyses)	descriptive intervals, no test	9				
+F15	Pooled drift-ratio Fisher tests over the 14 labelled controls (3 thresholds)	descriptive (original test, rerun)	3				
+F16	AP040136 alone under the page's own DIAMOND criterion (>=10 reference homologs, >=80% agreement): pooled Fisher	supporting	1	1.6949256626366387e-05	1.6949256626366387e-05	1.6949256626366387e-05	

@@ -1,0 +1,262 @@
+{
+  "n_families": 66,
+  "n_families_in_all_4_sequences": 3,
+  "pair_counts_rebuilt_equal_to_03b": true,
+  "pair_counts": {
+    "CAG_GAG": 20,
+    "CAG_GAA": 114,
+    "CAA_GAA": 132,
+    "CAA_GAG": 35,
+    "CAA_CAG": 28,
+    "GAA_GAG": 166
+  },
+  "totals": {
+    "CAG": 746,
+    "CAA": 1733,
+    "GAG": 952,
+    "GAA": 3627
+  },
+  "point": {
+    "CAG_total": 746,
+    "CAA_total": 1733,
+    "GAG_total": 952,
+    "GAA_total": 3627,
+    "CAG_CAA": 28,
+    "GAG_GAA": 166,
+    "CAG_to_Glu": 134,
+    "CAA_to_Glu": 167,
+    "frac_CAG_exchanges_to_CAA": 0.03753351206434316,
+    "frac_GAG_exchanges_to_GAA": 0.17436974789915966,
+    "frac_CAG_exchanges_to_Glu": 0.17962466487935658,
+    "frac_CAA_exchanges_to_Glu": 0.09636468551644548,
+    "OR_CAGCAA_vs_GAGGAA": 0.1873710871623189,
+    "OR_CAGGlu_vs_CAAGlu": 2.0536752969844656
+  },
+  "gene_bootstrap_ci95": {
+    "frac_CAG_exchanges_to_CAA": [
+      0.02435893098782138,
+      0.05022186770938306
+    ],
+    "frac_GAG_exchanges_to_GAA": [
+      0.1454541542794555,
+      0.20570254835407573
+    ],
+    "frac_CAG_exchanges_to_Glu": [
+      0.14058287474125308,
+      0.21845378148413533
+    ],
+    "frac_CAA_exchanges_to_Glu": [
+      0.08353176657572259,
+      0.10823680858707366
+    ],
+    "OR_CAGCAA_vs_GAGGAA": [
+      0.11056582562127021,
+      0.2833657316712629
+    ],
+    "OR_CAGGlu_vs_CAAGlu": [
+      1.537609021097639,
+      2.7493206161446317
+    ]
+  },
+  "naive_pair_level_fisher_p_not_valid": {
+    "CAGCAA_vs_GAGGAA": 1.97635248641792e-20,
+    "CAGGlu_vs_CAAGlu": 2.0161719019085074e-08
+  },
+  "share_bootstrap_OR_CAGCAA_vs_GAGGAA_ge_1": 0.0,
+  "share_bootstrap_OR_CAGGlu_vs_CAAGlu_le_1": 0.0,
+  "n_families_with_CAG_Glu_pair": 41,
+  "n_families_with_CAG_CAA_pair": 18,
+  "CAG_partners_top8": [
+    [
+      "GAA",
+      114
+    ],
+    [
+      "AAA",
+      77
+    ],
+    [
+      "AAT",
+      40
+    ],
+    [
+      "GAT",
+      35
+    ],
+    [
+      "TTA",
+      31
+    ],
+    [
+      "CAA",
+      28
+    ],
+    [
+      "ATA",
+      25
+    ],
+    [
+      "TTT",
+      21
+    ]
+  ],
+  "GAG_partners_top8": [
+    [
+      "GAA",
+      166
+    ],
+    [
+      "AAA",
+      108
+    ],
+    [
+      "AAT",
+      67
+    ],
+    [
+      "GAT",
+      56
+    ],
+    [
+      "CAA",
+      35
+    ],
+    [
+      "TTA",
+      33
+    ],
+    [
+      "TCT",
+      24
+    ],
+    [
+      "TTT",
+      23
+    ]
+  ],
+  "CAA_partners_top8": [
+    [
+      "AAA",
+      197
+    ],
+    [
+      "GAA",
+      132
+    ],
+    [
+      "AAT",
+      117
+    ],
+    [
+      "TTA",
+      81
+    ],
+    [
+      "GAT",
+      69
+    ],
+    [
+      "ACT",
+      63
+    ],
+    [
+      "AGA",
+      60
+    ],
+    [
+      "TTT",
+      53
+    ]
+  ],
+  "identity_to_AP040136_over_aligned_unmasked_columns": {
+    "ERZ28654971": {
+      "identical": 4674,
+      "aligned": 15237,
+      "pct": 30.675329789328607
+    },
+    "ERZ21818090": {
+      "identical": 4260,
+      "aligned": 12191,
+      "pct": 34.94381100812075
+    },
+    "ERZ925373": {
+      "identical": 682,
+      "aligned": 2087,
+      "pct": 32.678485864877814
+    }
+  },
+  "terminal_branch_lengths_subst_per_site": {
+    "AP040136": 1.1111467724,
+    "ERZ21818090": 0.8837414811,
+    "ERZ28654971": 1.5783453578,
+    "ERZ925373": 1.2589393023
+  },
+  "internal_branch_support_and_length": [
+    [
+      66,
+      0.2010048462
+    ]
+  ],
+  "fitch_parsimony_null": {
+    "TestA_CAG_GAG_vs_CAA_GAA": {
+      "OR": 0.0,
+      "p": 1.0,
+      "cag_gag": [
+        0,
+        214
+      ],
+      "caa_gaa": [
+        9,
+        1531
+      ]
+    },
+    "TestB_CAG_CAA_vs_GAG_GAA": {
+      "OR": 0.0,
+      "p": 0.0011547794390060191,
+      "cag_caa": [
+        0,
+        599
+      ],
+      "gag_gaa": [
+        16,
+        1146
+      ]
+    },
+    "TestC_dir_CAG_to_GAG_vs_CAA_to_GAA": {
+      "OR": 0.0,
+      "p": 1.0,
+      "cag_gag": [
+        0,
+        99
+      ],
+      "caa_gaa": [
+        4,
+        500
+      ]
+    },
+    "TestD_dir_GAG_to_CAG_vs_GAA_to_CAA": {
+      "OR": 0.0,
+      "p": 1.0,
+      "gag_cag": [
+        0,
+        115
+      ],
+      "gaa_caa": [
+        5,
+        1031
+      ]
+    },
+    "TestE_dir_CAG_to_CAA_vs_GAG_to_GAA": {
+      "OR": 0.0,
+      "p": 0.5373831775700935,
+      "cag_caa": [
+        0,
+        99
+      ],
+      "gag_gaa": [
+        1,
+        115
+      ]
+    }
+  }
+}

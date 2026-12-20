@@ -6,3 +6,5 @@ audit/fix/results/tmp_r1/
 __pycache__/
 *.pyc
 .DS_Store
+# verbatim copy of the third-party conjecture page: retained locally, not redistributed (see audit/fix/results/conjecture_page_199_provenance.md)
+audit/fix/results/conjecture_page_199_snapshot_*.html

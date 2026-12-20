@@ -1,0 +1,21 @@
+genome	set	domain	lineage	length_bp	gc	gc3	genetic_code_used	first_fasta_header
+GCA_000008085.1	archaeal_dpann_ctrl_as_labelled	Archaea	Nanoarchaeota (DPANN)	490885	0.3156	0.2542	11	>AE017199.1 Nanoarchaeum equitans Kin4-M chromosome, complete genome
+GCA_000402355.1	archaeal_dpann_ctrl_as_labelled	Archaea	Iainarchaeota (DPANN)	1098042	0.4739	0.5554	11	>AQRS01000001.1 Candidatus Iainarchaeum andersonii SCGC AAA011-E11 A11E11DRAFT_contig_42_0.43_C, whole genome shotgun se
+GCA_002399785.1	archaeal_dpann_ctrl_as_labelled	Bacteria	Bacillales UBA MAG	1303476	0.3014	0.1984	11	>ENA|DHEH01000001|DHEH01000001.1 TPA_asm: Bacillales bacterium UBA4855 UBA4855_contig_112, whole genome shotgun sequence
+GCA_002404835.1	archaeal_dpann_ctrl_as_labelled	Bacteria	Bacillales UBA MAG	1804421	0.4115	0.4574	11	>ENA|DHKM01000001|DHKM01000001.1 TPA_asm: Bacillales bacterium UBA4694 UBA4694_contig_10615, whole genome shotgun sequen
+GCA_002438785.1	archaeal_dpann_ctrl_as_labelled	Bacteria	Bacillales UBA MAG	1297282	0.2622	0.141	11	>ENA|DJQS01000001|DJQS01000001.1 TPA_asm: Bacillales bacterium UBA6380 UBA6380_contig_1027, whole genome shotgun sequenc
+GCA_002483745.1	archaeal_dpann_ctrl_as_labelled	Bacteria	Bacillales UBA MAG	1504116	0.3711	0.361	11	>ENA|DLIM01000001|DLIM01000001.1 TPA_asm: Bacillales bacterium UBA7642 UBA7642_contig_17999, whole genome shotgun sequen
+GCA_018829335.1	archaeal_dpann_ctrl_as_labelled	Archaea	Micrarchaeota (DPANN)	1452985	0.3229	0.2468	11	>JAHJUD010000035.1 MAG: Candidatus Micrarchaeota archaeon isolate OS_PC_MetaG.mb.82 OS_PC_MetaG.mb.82_k141_101616, whole
+GCA_027068385.1	archaeal_dpann_ctrl_as_labelled	Archaea	Heimdallarchaeota (Asgard)	912693	0.5031	0.6081	11	>JAMOTR010000001.1 MAG: Candidatus Heimdallarchaeota archaeon isolate 4571-419_metabat2_scaf2bin.036 4571-419_scaffold_1
+GCA_030055615.1	archaeal_dpann_ctrl_as_labelled	Archaea	Methanothermobacter (Euryarchaeota)	1488638	0.392	0.3651	11	>JASFYN010000001.1 MAG: Methanothermobacter sp. isolate JZ_65_OP_bin_148 NODE_1_length_543363_cov_15.025552, whole genom
+GCA_035655375.1	archaeal_dpann_ctrl_as_labelled	Archaea	unclassified archaeon MAG	951503	0.4888	0.5877	11	>DASRUO010000001.1 MAG TPA_asm: archaeon isolate SMAG_U8114 k141_1115854, whole genome shotgun sequence
+GCF_000016525.1	archaeal_dpann_ctrl_as_labelled	Archaea	Methanobrevibacter (Euryarchaeota)	1853160	0.3103	0.2049	11	>NC_009515.1 Methanobrevibacter smithii ATCC 35061, complete sequence
+GCF_000017185.1	archaeal_dpann_ctrl_as_labelled	Archaea	Methanococcus (Euryarchaeota)	1569500	0.3004	0.2259	11	>NC_009635.1 Methanococcus aeolicus Nankai-3, complete sequence
+GCF_000091665.1	archaeal_dpann_ctrl_as_labelled	Archaea	Methanocaldococcus (Euryarchaeota)	1739927	0.3129	0.2508	11	>NC_000909.1 Methanocaldococcus jannaschii DSM 2661, complete sequence
+GCF_003550015.1	archaeal_dpann_ctrl_as_labelled	Bacteria	Anaeroplasma (Mollicutes)	2199979	0.3095	0.2096	11	>NZ_QXEV01000001.1 Anaeroplasma bactoclasticum strain ATCC 27112 EI71DRAFT_scaffold00001.1, whole genome shotgun sequenc
+GCA_000023645.1	ultra_reduced_ctrl	Bacteria	Hodgkinia (endosymbiont)	143795	0.5839	0.6305	4	>CP001226.1 Candidatus Hodgkinia cicadicola Dsem, complete genome
+GCA_000147015.1	ultra_reduced_ctrl	Bacteria	Zinderia (endosymbiont)	208564	0.1354	0.0374	4	>CP002161.1 Candidatus Zinderia insecticola CARI, complete genome
+GCF_000010365.1	ultra_reduced_ctrl	Bacteria	Carsonella (endosymbiont)	159662	0.1656	0.0799	11	>NC_008512.1 Candidatus Carsonella ruddii PV, complete sequence
+GCF_000017525.1	ultra_reduced_ctrl	Bacteria	Sulcia (endosymbiont)	245530	0.2244	0.0861	11	>NC_010118.1 Candidatus Sulcia muelleri GWSS, complete genome
+GCF_000219195.1	ultra_reduced_ctrl	Bacteria	Tremblaya (endosymbiont)	138927	0.5883	0.6251	11	>NC_015736.1 Candidatus Tremblaya princeps PCIT, complete genome
+GCF_000442605.1	ultra_reduced_ctrl	Bacteria	Nasuia (endosymbiont)	112091	0.1713	0.1007	4	>NC_021919.1 Candidatus Nasuia deltocephalinicola str. NAS-ALF, complete genome
