@@ -1,0 +1,8 @@
+# large, unused or rebuildable
+audit/downloads/
+audit/tools/
+audit/fix/results/tmp_r1/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

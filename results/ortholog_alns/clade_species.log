@@ -1,0 +1,133 @@
+IQ-TREE single-core version 3.1.4 for MacOS ARM 64-bit built Sep 10 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Kamens-MacBook-Pro.local (SSE4.2, 64 GB RAM)
+Command: iqtree3 -s /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/ortholog_alns/clade_core_supermatrix.faa -m LG+G4 -B 1000 -pre /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/ortholog_alns/clade_species -redo --quiet
+Seed:    983592 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec 20 17:23:50 2026
+Kernel:  SSE2
+
+NOTE: Consider using the multicore version because your CPU has 18 cores!
+
+Reading alignment file /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/ortholog_alns/clade_core_supermatrix.faa ... Fasta format detected
+Reading fasta file: done in 0.00106597 secs using 70.73% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.0129781 secs using 43.94% CPU
+WARNING: 318 sites contain only gaps or ambiguous characters.
+Alignment has 4 sequences with 13259 columns, 4029 distinct patterns
+45 parsimony-informative, 8767 singleton sites, 4447 constant sites
+             Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 4.98295e-05 secs using 64.22% CPU
+   1  AP040136      17.73%    failed      0.00%
+   2  ERZ21818090   21.22%    failed      0.00%
+   3  ERZ28654971   26.07%    failed      0.00%
+   4  ERZ925373     88.17%    failed      0.00%
+WARNING: 1 sequences contain more than 50% gaps/ambiguity
+****  TOTAL         38.30%  4 sequences failed composition chi2 test (p-value<5%; df=19)
+Checking for duplicate sequences: done in 6.69956e-05 secs using 83.59% CPU
+WARNING: State(s) Q, E rarely appear in alignment and may cause numerical problems
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.001 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 983592)...
+
+NOTE: 25 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -88184.581
+2. Current log-likelihood: -84276.652
+3. Current log-likelihood: -84259.703
+4. Current log-likelihood: -84255.844
+5. Current log-likelihood: -84254.786
+6. Current log-likelihood: -84254.468
+Optimal log-likelihood: -84254.367
+Gamma shape alpha: 1.323
+Parameters optimization took 6 rounds (1.008 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.00247812 secs using 96.77% CPU
+Computing ML distances took 0.002593 sec (of wall-clock time) 0.002491 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 1.09673e-05 secs using 72.94% CPU
+Constructing RapidNJ tree: done in 7.15256e-06 secs using 83.89% CPU
+Computing RapidNJ tree took 0.000036 sec (of wall-clock time) 0.000022 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -84256.321
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.176 second
+Computing log-likelihood of 1 initial trees ... 0.049 seconds
+Current best score: -84254.367
+
+Do NNI search on 3 best initial trees
+Estimate model parameters (epsilon = 0.100)
+UPDATE BEST LOG-LIKELIHOOD: -84254.340
+Finish initializing candidate tree set (3)
+Current best tree score: -84254.340 / CPU time: 0.701
+Number of iterations: 3
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 10 / LogL: -84254.446 / Time: 0h:0m:3s
+Iteration 20 / LogL: -84254.345 / Time: 0h:0m:4s
+UPDATE BEST LOG-LIKELIHOOD: -84254.340
+UPDATE BEST LOG-LIKELIHOOD: -84254.340
+Iteration 30 / LogL: -84255.079 / Time: 0h:0m:6s (0h:0m:16s left)
+UPDATE BEST LOG-LIKELIHOOD: -84254.340
+UPDATE BEST LOG-LIKELIHOOD: -84254.340
+Iteration 40 / LogL: -84254.446 / Time: 0h:0m:8s (0h:0m:12s left)
+UPDATE BEST LOG-LIKELIHOOD: -84254.340
+UPDATE BEST LOG-LIKELIHOOD: -84254.340
+Iteration 50 / LogL: -84255.079 / Time: 0h:0m:10s (0h:0m:10s left)
+Log-likelihood cutoff on original alignment: -84263.946
+Iteration 60 / LogL: -84254.345 / Time: 0h:0m:11s (0h:0m:7s left)
+UPDATE BEST LOG-LIKELIHOOD: -84254.340
+Iteration 70 / LogL: -84256.306 / Time: 0h:0m:13s (0h:0m:5s left)
+UPDATE BEST LOG-LIKELIHOOD: -84254.340
+UPDATE BEST LOG-LIKELIHOOD: -84254.340
+UPDATE BEST LOG-LIKELIHOOD: -84254.340
+Iteration 80 / LogL: -84254.873 / Time: 0h:0m:14s (0h:0m:3s left)
+Iteration 90 / LogL: -84255.079 / Time: 0h:0m:16s (0h:0m:1s left)
+UPDATE BEST LOG-LIKELIHOOD: -84254.340
+Iteration 100 / LogL: -84254.340 / Time: 0h:0m:17s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -84263.946
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 101 ITERATIONS / Time: 0h:0m:17s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -84254.340
+Optimal log-likelihood: -84254.337
+Gamma shape alpha: 1.329
+Parameters optimization took 1 rounds (0.089 sec)
+BEST SCORE FOUND : -84254.337
+Creating bootstrap support values...
+Split supports printed to NEXUS file /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/ortholog_alns/clade_species.splits.nex
+Total tree length: 5.033
+
+Total number of iterations: 101
+CPU time used for tree search: 15.976 sec (0h:0m:15s)
+Wall-clock time used for tree search: 16.522 sec (0h:0m:16s)
+Total CPU time used: 17.405 sec (0h:0m:17s)
+Total wall-clock time used: 17.999 sec (0h:0m:17s)
+
+Computing bootstrap consensus tree...
+Reading input file /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/ortholog_alns/clade_species.splits.nex...
+4 taxa and 7 splits.
+Consensus tree written to /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/ortholog_alns/clade_species.contree
+Reading input trees file /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/ortholog_alns/clade_species.contree
+Log-likelihood of consensus tree: -84254.338
+
+Analysis results written to: 
+  IQ-TREE report:                /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/ortholog_alns/clade_species.iqtree
+  Maximum-likelihood tree:       /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/ortholog_alns/clade_species.treefile
+  Likelihood distances:          /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/ortholog_alns/clade_species.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/ortholog_alns/clade_species.splits.nex
+  Consensus tree:                /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/ortholog_alns/clade_species.contree
+  Screen log file:               /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/ortholog_alns/clade_species.log
+
+Date and Time: Sun Dec 20 17:24:09 2026

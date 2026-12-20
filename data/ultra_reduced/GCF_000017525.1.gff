@@ -1,0 +1,569 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+#!genome-build ASM1752v1
+#!genome-build-accession NCBI_Assembly:GCF_000017525.1
+##sequence-region NC_010118.1 1 245530
+##species http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=444179
+NC_010118.1	RefSeq	region	1	245530	.	+	.	ID=id0;Dbxref=taxon:444179;Is_circular=true;Name=ANONYMOUS;country=USA: Riverside%2C CA;gbkey=Src;genome=chromosome;mol_type=genomic DNA;nat-host=Homalodisca vitripennis (glassy-winged sharpshooter);strain=GWSS
+NC_010118.1	RefSeq	gene	10	687	.	+	.	ID=gene0;Name=SMGWSS_RS00010;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00010;old_locus_tag=SMGWSS_001
+NC_010118.1	Protein Homology	CDS	10	687	.	+	0	ID=cds0;Parent=gene0;Dbxref=Genbank:WP_041192337.1;Name=WP_041192337.1;gbkey=CDS;product=lipoyl synthase;protein_id=WP_041192337.1;transl_table=11
+NC_010118.1	RefSeq	gene	712	3324	.	+	.	ID=gene1;Name=SMGWSS_RS00015;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00015;old_locus_tag=SMGWSS_002
+NC_010118.1	Protein Homology	CDS	712	3324	.	+	0	ID=cds1;Parent=gene1;Dbxref=Genbank:WP_012221049.1;Name=WP_012221049.1;gbkey=CDS;product=valyl-tRNA synthetase;protein_id=WP_012221049.1;transl_table=11
+NC_010118.1	RefSeq	gene	3326	5200	.	+	.	ID=gene2;Name=SMGWSS_RS00020;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00020;old_locus_tag=SMGWSS_004
+NC_010118.1	Protein Homology	CDS	3326	5200	.	+	0	ID=cds2;Parent=gene2;Dbxref=Genbank:WP_012221048.1;Name=WP_012221048.1;gbkey=CDS;product=cell division protein FtsH;protein_id=WP_012221048.1;transl_table=11
+NC_010118.1	RefSeq	gene	5212	6312	.	+	.	ID=gene3;Name=SMGWSS_RS00025;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00025;old_locus_tag=SMGWSS_005
+NC_010118.1	Protein Homology	CDS	5212	6312	.	+	0	ID=cds3;Parent=gene3;Dbxref=Genbank:WP_012221047.1;Name=WP_012221047.1;gbkey=CDS;product=DNA polymerase III subunit beta;protein_id=WP_012221047.1;transl_table=11
+NC_010118.1	RefSeq	gene	6325	8547	.	+	.	ID=gene4;Name=SMGWSS_RS00030;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00030;old_locus_tag=SMGWSS_006
+NC_010118.1	Protein Homology	CDS	6325	8547	.	+	0	ID=cds4;Parent=gene4;Dbxref=Genbank:WP_012221046.1;Name=WP_012221046.1;gbkey=CDS;product=phenylalanyl-tRNA synthetase subunit beta;protein_id=WP_012221046.1;transl_table=11
+NC_010118.1	RefSeq	gene	8581	9657	.	+	.	ID=gene5;Name=SMGWSS_RS00035;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00035;old_locus_tag=SMGWSS_007
+NC_010118.1	Protein Homology	CDS	8581	9657	.	+	0	ID=cds5;Parent=gene5;Dbxref=Genbank:WP_012221045.1;Name=WP_012221045.1;gbkey=CDS;product=3-dehydroquinate synthase;protein_id=WP_012221045.1;transl_table=11
+NC_010118.1	RefSeq	gene	9644	12106	.	+	.	ID=gene6;Name=SMGWSS_RS00040;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00040;old_locus_tag=SMGWSS_008
+NC_010118.1	Protein Homology	CDS	9644	12106	.	+	0	ID=cds6;Parent=gene6;Dbxref=Genbank:WP_007743885.1;Name=WP_007743885.1;gbkey=CDS;product=DNA gyrase subunit A;protein_id=WP_007743885.1;transl_table=11
+NC_010118.1	RefSeq	gene	12127	12624	.	+	.	ID=gene7;Name=SMGWSS_RS00045;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00045;old_locus_tag=SMGWSS_009;partial=true;start_range=.,12127
+NC_010118.1	Protein Homology	CDS	12127	12624	.	+	0	ID=cds7;Parent=gene7;Dbxref=Genbank:WP_041192338.1;Name=WP_041192338.1;exception=unextendable partial coding region;gbkey=CDS;partial=true;product=hypothetical protein;protein_id=WP_041192338.1;start_range=.,12127;transl_table=11
+NC_010118.1	RefSeq	gene	12660	14333	.	+	.	ID=gene8;Name=SMGWSS_RS00050;end_range=14333,.;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00050;old_locus_tag=SMGWSS_010;partial=true
+NC_010118.1	Protein Homology	CDS	12660	14333	.	+	0	ID=cds8;Parent=gene8;Dbxref=Genbank:WP_041192339.1;Name=WP_041192339.1;end_range=14333,.;exception=unextendable partial coding region;gbkey=CDS;partial=true;product=30S ribosomal protein S1;protein_id=WP_041192339.1;transl_table=11
+NC_010118.1	RefSeq	gene	14754	16028	.	+	.	ID=gene9;Name=SMGWSS_RS00055;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00055;old_locus_tag=SMGWSS_011
+NC_010118.1	Protein Homology	CDS	14754	16028	.	+	0	ID=cds9;Parent=gene9;Dbxref=Genbank:WP_012221042.1;Name=WP_012221042.1;gbkey=CDS;product=NADH dehydrogenase;protein_id=WP_012221042.1;transl_table=11
+NC_010118.1	RefSeq	gene	16020	17087	.	-	.	ID=gene10;Name=SMGWSS_RS00060;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00060;old_locus_tag=SMGWSS_012
+NC_010118.1	Protein Homology	CDS	16020	17087	.	-	0	ID=cds10;Parent=gene10;Dbxref=Genbank:WP_038471721.1;Name=WP_038471721.1;gbkey=CDS;product=transcription termination factor Rho;protein_id=WP_038471721.1;transl_table=11
+NC_010118.1	RefSeq	gene	17237	18304	.	+	.	ID=gene11;Name=SMGWSS_RS00065;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00065;old_locus_tag=SMGWSS_013
+NC_010118.1	Protein Homology	CDS	17237	18304	.	+	0	ID=cds11;Parent=gene11;Dbxref=Genbank:WP_007743958.1;Name=WP_007743958.1;gbkey=CDS;product=peptide chain release factor 1;protein_id=WP_007743958.1;transl_table=11
+NC_010118.1	RefSeq	gene	18433	18861	.	+	.	ID=gene12;Name=SMGWSS_RS00070;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00070;old_locus_tag=SMGWSS_014
+NC_010118.1	Protein Homology	CDS	18433	18861	.	+	0	ID=cds12;Parent=gene12;Dbxref=Genbank:WP_012221040.1;Name=WP_012221040.1;gbkey=CDS;product=3-dehydroquinate dehydratase;protein_id=WP_012221040.1;transl_table=11
+NC_010118.1	RefSeq	gene	18865	20121	.	-	.	ID=gene13;Name=SMGWSS_RS00075;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00075;old_locus_tag=SMGWSS_015
+NC_010118.1	Protein Homology	CDS	18865	20121	.	-	0	ID=cds13;Parent=gene13;Dbxref=Genbank:WP_012221039.1;Name=WP_012221039.1;gbkey=CDS;product=3-oxoacyl-ACP synthase;protein_id=WP_012221039.1;transl_table=11
+NC_010118.1	RefSeq	gene	20102	20353	.	-	.	ID=gene14;Name=SMGWSS_RS00080;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00080;old_locus_tag=SMGWSS_016
+NC_010118.1	Protein Homology	CDS	20102	20353	.	-	0	ID=cds14;Parent=gene14;Dbxref=Genbank:WP_007743964.1;Name=WP_007743964.1;gbkey=CDS;product=acyl carrier protein;protein_id=WP_007743964.1;transl_table=11
+NC_010118.1	RefSeq	gene	20365	20664	.	-	.	ID=gene15;Name=SMGWSS_RS00085;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00085;old_locus_tag=SMGWSS_017
+NC_010118.1	Protein Homology	CDS	20365	20664	.	-	0	ID=cds15;Parent=gene15;Dbxref=Genbank:WP_012221038.1;Name=WP_012221038.1;gbkey=CDS;product=ATP synthase F1 subunit epsilon;protein_id=WP_012221038.1;transl_table=11
+NC_010118.1	RefSeq	gene	20664	22166	.	-	.	ID=gene16;Name=SMGWSS_RS00090;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00090;old_locus_tag=SMGWSS_018
+NC_010118.1	Protein Homology	CDS	20664	22166	.	-	0	ID=cds16;Parent=gene16;Dbxref=Genbank:WP_012221037.1;Name=WP_012221037.1;gbkey=CDS;product=F0F1 ATP synthase subunit beta;protein_id=WP_012221037.1;transl_table=11
+NC_010118.1	RefSeq	gene	22188	22943	.	+	.	ID=gene17;Name=SMGWSS_RS00095;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00095;old_locus_tag=SMGWSS_019
+NC_010118.1	Protein Homology	CDS	22188	22943	.	+	0	ID=cds17;Parent=gene17;Dbxref=Genbank:WP_007744036.1;Name=WP_007744036.1;gbkey=CDS;product=dimethyladenosine transferase;protein_id=WP_007744036.1;transl_table=11
+NC_010118.1	RefSeq	gene	22983	23058	.	+	.	ID=gene18;Name=SMGWSS_RS00100;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00100;old_locus_tag=SMGWSS_020
+NC_010118.1	tRNAscan-SE	tRNA	22983	23058	.	+	.	ID=rna0;Parent=gene18;anticodon=(pos:23016..23018);gbkey=tRNA;product=tRNA-Met
+NC_010118.1	tRNAscan-SE	exon	22983	23058	.	+	.	ID=id1;Parent=rna0;anticodon=(pos:23016..23018);gbkey=tRNA;product=tRNA-Met
+NC_010118.1	RefSeq	gene	23603	23680	.	-	.	ID=gene19;Name=SMGWSS_RS00105;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00105;old_locus_tag=SMGWSS_022
+NC_010118.1	tRNAscan-SE	tRNA	23603	23680	.	-	.	ID=rna1;Parent=gene19;anticodon=(pos:complement(23643..23645));gbkey=tRNA;product=tRNA-Asn
+NC_010118.1	tRNAscan-SE	exon	23603	23680	.	-	.	ID=id2;Parent=rna1;anticodon=(pos:complement(23643..23645));gbkey=tRNA;product=tRNA-Asn
+NC_010118.1	RefSeq	gene	23895	25538	.	-	.	ID=gene20;Name=SMGWSS_RS00110;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00110;old_locus_tag=SMGWSS_023
+NC_010118.1	Protein Homology	CDS	23895	25538	.	-	0	ID=cds18;Parent=gene20;Dbxref=Genbank:WP_012221035.1;Name=WP_012221035.1;Note=catalyzes a two-step reaction%2C first charging a glutamine molecule by linking its carboxyl group to the alpha-phosphate of ATP%2C followed by transfer of the aminoacyl-adenylate to its tRNA;gbkey=CDS;product=glutaminyl-tRNA synthetase;protein_id=WP_012221035.1;transl_table=11
+NC_010118.1	RefSeq	gene	25544	27379	.	-	.	ID=gene21;Name=SMGWSS_RS00115;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00115;old_locus_tag=SMGWSS_024
+NC_010118.1	Protein Homology	CDS	25544	27379	.	-	0	ID=cds19;Parent=gene21;Dbxref=Genbank:WP_012221034.1;Name=WP_012221034.1;gbkey=CDS;product=tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG;protein_id=WP_012221034.1;transl_table=11
+NC_010118.1	RefSeq	gene	27369	27794	.	-	.	ID=gene22;Name=SMGWSS_RS00120;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00120;old_locus_tag=SMGWSS_025
+NC_010118.1	Protein Homology	CDS	27369	27794	.	-	0	ID=cds20;Parent=gene22;Dbxref=Genbank:WP_012221033.1;Name=WP_012221033.1;gbkey=CDS;product=endoribonuclease YbeY;protein_id=WP_012221033.1;transl_table=11
+NC_010118.1	RefSeq	gene	27802	28098	.	-	.	ID=gene23;Name=SMGWSS_RS00125;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00125
+NC_010118.1	GeneMarkS+	CDS	27802	28098	.	-	0	ID=cds21;Parent=gene23;Dbxref=Genbank:WP_041192327.1;Name=WP_041192327.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_041192327.1;transl_table=11
+NC_010118.1	RefSeq	gene	28483	28553	.	-	.	ID=gene24;Name=SMGWSS_RS00130;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00130;old_locus_tag=SMGWSS_027
+NC_010118.1	tRNAscan-SE	tRNA	28483	28553	.	-	.	ID=rna2;Parent=gene24;anticodon=(pos:complement(28519..28521));gbkey=tRNA;product=tRNA-Cys
+NC_010118.1	tRNAscan-SE	exon	28483	28553	.	-	.	ID=id3;Parent=rna2;anticodon=(pos:complement(28519..28521));gbkey=tRNA;product=tRNA-Cys
+NC_010118.1	RefSeq	gene	28623	29534	.	+	.	ID=gene25;Name=SMGWSS_RS00135;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00135;old_locus_tag=SMGWSS_028
+NC_010118.1	Protein Homology	CDS	28623	29534	.	+	0	ID=cds22;Parent=gene25;Dbxref=Genbank:WP_007743907.1;Name=WP_007743907.1;Note=catalyzes the formation of 5-phospho-alpha-D-ribose 1-phosphate from D-ribose 5-phosphate and ATP;gbkey=CDS;product=ribose-phosphate pyrophosphokinase;protein_id=WP_007743907.1;transl_table=11
+NC_010118.1	RefSeq	gene	29531	30097	.	+	.	ID=gene26;Name=SMGWSS_RS00140;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00140;old_locus_tag=SMGWSS_029
+NC_010118.1	Protein Homology	CDS	29531	30097	.	+	0	ID=cds23;Parent=gene26;Dbxref=Genbank:WP_007743905.1;Name=WP_007743905.1;gbkey=CDS;product=50S ribosomal protein L25;protein_id=WP_007743905.1;transl_table=11
+NC_010118.1	RefSeq	gene	30093	30917	.	+	.	ID=gene27;Name=SMGWSS_RS00145;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00145;old_locus_tag=SMGWSS_030
+NC_010118.1	Protein Homology	CDS	30093	30917	.	+	0	ID=cds24;Parent=gene27;Dbxref=Genbank:WP_041192328.1;Name=WP_041192328.1;gbkey=CDS;product=diacylglyceryl transferase;protein_id=WP_041192328.1;transl_table=11
+NC_010118.1	RefSeq	gene	30868	31725	.	-	.	ID=gene28;Name=SMGWSS_RS00150;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00150;old_locus_tag=SMGWSS_031
+NC_010118.1	Protein Homology	CDS	30868	31725	.	-	0	ID=cds25;Parent=gene28;Dbxref=Genbank:WP_012221031.1;Name=WP_012221031.1;gbkey=CDS;product=F0F1 ATP synthase subunit gamma;protein_id=WP_012221031.1;transl_table=11
+NC_010118.1	RefSeq	gene	31725	33305	.	-	.	ID=gene29;Name=SMGWSS_RS00155;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00155;old_locus_tag=SMGWSS_032
+NC_010118.1	Protein Homology	CDS	31725	33305	.	-	0	ID=cds26;Parent=gene29;Dbxref=Genbank:WP_012221030.1;Name=WP_012221030.1;Note=produces ATP from ADP in the presence of a proton gradient across the membrane%3B the alpha chain is a catalytic subunit;gbkey=CDS;product=ATP synthase subunit alpha;protein_id=WP_012221030.1;transl_table=11
+NC_010118.1	RefSeq	gene	33283	33615	.	-	.	ID=gene30;Name=SMGWSS_RS00160;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00160;old_locus_tag=SMGWSS_033
+NC_010118.1	GeneMarkS+	CDS	33283	33615	.	-	0	ID=cds27;Parent=gene30;Dbxref=Genbank:WP_012221029.1;Name=WP_012221029.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_012221029.1;transl_table=11
+NC_010118.1	RefSeq	gene	33623	34297	.	-	.	ID=gene31;Name=SMGWSS_RS00165;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00165;old_locus_tag=SMGWSS_035
+NC_010118.1	Protein Homology	CDS	33623	34297	.	-	0	ID=cds28;Parent=gene31;Dbxref=Genbank:WP_012221028.1;Name=WP_012221028.1;gbkey=CDS;product=ATP synthase subunit b;protein_id=WP_012221028.1;transl_table=11
+NC_010118.1	RefSeq	gene	34331	34555	.	-	.	ID=gene32;Name=SMGWSS_RS00170;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00170;old_locus_tag=SMGWSS_036
+NC_010118.1	Protein Homology	CDS	34331	34555	.	-	0	ID=cds29;Parent=gene32;Dbxref=Genbank:WP_012221027.1;Name=WP_012221027.1;gbkey=CDS;product=ATP synthase F0 subunit C;protein_id=WP_012221027.1;transl_table=11
+NC_010118.1	RefSeq	gene	34560	35612	.	-	.	ID=gene33;Name=SMGWSS_RS00175;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00175;old_locus_tag=SMGWSS_037
+NC_010118.1	Protein Homology	CDS	34560	35612	.	-	0	ID=cds30;Parent=gene33;Dbxref=Genbank:WP_012221026.1;Name=WP_012221026.1;gbkey=CDS;product=ATP synthase F0 subunit A;protein_id=WP_012221026.1;transl_table=11
+NC_010118.1	RefSeq	gene	35794	37035	.	-	.	ID=gene34;Name=SMGWSS_RS00180;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00180;old_locus_tag=SMGWSS_038
+NC_010118.1	Protein Homology	CDS	35794	37035	.	-	0	ID=cds31;Parent=gene34;Dbxref=Genbank:WP_012221025.1;Name=WP_012221025.1;gbkey=CDS;product=aspartate kinase;protein_id=WP_012221025.1;transl_table=11
+NC_010118.1	RefSeq	gene	37171	37773	.	-	.	ID=gene35;Name=SMGWSS_RS00185;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00185;old_locus_tag=SMGWSS_039
+NC_010118.1	Protein Homology	CDS	37171	37773	.	-	0	ID=cds32;Parent=gene35;Dbxref=Genbank:WP_041192329.1;Name=WP_041192329.1;gbkey=CDS;product=membrane protein;protein_id=WP_041192329.1;transl_table=11
+NC_010118.1	RefSeq	gene	37816	38871	.	-	.	ID=gene36;Name=SMGWSS_RS00190;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00190;old_locus_tag=SMGWSS_040
+NC_010118.1	Protein Homology	CDS	37816	38871	.	-	0	ID=cds33;Parent=gene36;Dbxref=Genbank:WP_007743815.1;Name=WP_007743815.1;gbkey=CDS;product=3-isopropylmalate dehydrogenase;protein_id=WP_007743815.1;transl_table=11
+NC_010118.1	RefSeq	gene	38874	39461	.	-	.	ID=gene37;Name=SMGWSS_RS00195;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00195;old_locus_tag=SMGWSS_041
+NC_010118.1	Protein Homology	CDS	38874	39461	.	-	0	ID=cds34;Parent=gene37;Dbxref=Genbank:WP_007743817.1;Name=WP_007743817.1;gbkey=CDS;product=3-isopropylmalate dehydratase small subunit;protein_id=WP_007743817.1;transl_table=11
+NC_010118.1	RefSeq	gene	39469	40854	.	-	.	ID=gene38;Name=SMGWSS_RS00200;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00200;old_locus_tag=SMGWSS_042
+NC_010118.1	Protein Homology	CDS	39469	40854	.	-	0	ID=cds35;Parent=gene38;Dbxref=Genbank:WP_007743819.1;Name=WP_007743819.1;Note=dehydratase component%2C catalyzes the isomerization between 2-isopropylmalate and 3-isopropylmalate;gbkey=CDS;product=3-isopropylmalate dehydratase large subunit;protein_id=WP_007743819.1;transl_table=11
+NC_010118.1	RefSeq	gene	40859	42013	.	-	.	ID=gene39;Name=SMGWSS_RS00205;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00205;old_locus_tag=SMGWSS_043;partial=true;start_range=.,40859
+NC_010118.1	Protein Homology	CDS	40859	42013	.	-	0	ID=cds36;Parent=gene39;Dbxref=Genbank:WP_007743820.1;Name=WP_007743820.1;exception=unextendable partial coding region;gbkey=CDS;partial=true;product=2-isopropylmalate synthase;protein_id=WP_007743820.1;start_range=.,40859;transl_table=11
+NC_010118.1	RefSeq	gene	42065	42427	.	-	.	ID=gene40;Name=SMGWSS_RS00210;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00210;old_locus_tag=SMGWSS_044
+NC_010118.1	Protein Homology	CDS	42065	42427	.	-	0	ID=cds37;Parent=gene40;Dbxref=Genbank:WP_012221023.1;Name=WP_012221023.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_012221023.1;transl_table=11
+NC_010118.1	RefSeq	gene	42497	43798	.	+	.	ID=gene41;Name=SMGWSS_RS00215;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00215;old_locus_tag=SMGWSS_045
+NC_010118.1	Protein Homology	CDS	42497	43798	.	+	0	ID=cds38;Parent=gene41;Dbxref=Genbank:WP_012221022.1;Name=WP_012221022.1;gbkey=CDS;product=tyrosyl-tRNA synthetase;protein_id=WP_012221022.1;transl_table=11
+NC_010118.1	Protein Homology	gene	43807	46579	.	+	.	ID=gene42;Name=leucyl-tRNA synthetase;Note=disrupted;description=leucyl-tRNA synthetase;gbkey=Gene;gene=leucyl-tRNA synthetase;gene_biotype=pseudogene;locus_tag=SMGWSS_RS00220;old_locus_tag=SMGWSS_046;pseudo=true
+NC_010118.1	RefSeq	gene	46628	46701	.	+	.	ID=gene43;Name=SMGWSS_RS00225;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00225;old_locus_tag=SMGWSS_047
+NC_010118.1	tRNAscan-SE	tRNA	46628	46701	.	+	.	ID=rna3;Parent=gene43;anticodon=(pos:46662..46664);gbkey=tRNA;product=tRNA-Phe
+NC_010118.1	tRNAscan-SE	exon	46628	46701	.	+	.	ID=id4;Parent=rna3;anticodon=(pos:46662..46664);gbkey=tRNA;product=tRNA-Phe
+NC_010118.1	RefSeq	gene	46708	47568	.	+	.	ID=gene44;Name=SMGWSS_RS00230;end_range=47568,.;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00230;old_locus_tag=SMGWSS_048;partial=true
+NC_010118.1	Protein Homology	CDS	46708	47568	.	+	0	ID=cds39;Parent=gene44;Dbxref=Genbank:WP_041192340.1;Name=WP_041192340.1;end_range=47568,.;exception=unextendable partial coding region;gbkey=CDS;partial=true;product=2-oxoacid:ferredoxin oxidoreductase subunit beta;protein_id=WP_041192340.1;transl_table=11
+NC_010118.1	RefSeq	gene	47610	48854	.	+	.	ID=gene45;Name=SMGWSS_RS00235;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00235;old_locus_tag=SMGWSS_049
+NC_010118.1	Protein Homology	CDS	47610	48854	.	+	0	ID=cds40;Parent=gene45;Dbxref=Genbank:WP_012221020.1;Name=WP_012221020.1;gbkey=CDS;product=seryl-tRNA synthetase;protein_id=WP_012221020.1;transl_table=11
+NC_010118.1	RefSeq	gene	48858	49091	.	+	.	ID=gene46;Name=SMGWSS_RS00240;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00240;old_locus_tag=SMGWSS_050
+NC_010118.1	Protein Homology	CDS	48858	49091	.	+	0	ID=cds41;Parent=gene46;Dbxref=Genbank:WP_012221019.1;Name=WP_012221019.1;gbkey=CDS;product=50S ribosomal protein L28;protein_id=WP_012221019.1;transl_table=11
+NC_010118.1	RefSeq	gene	49072	49254	.	+	.	ID=gene47;Name=SMGWSS_RS00245;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00245;old_locus_tag=SMGWSS_051
+NC_010118.1	Protein Homology	CDS	49072	49254	.	+	0	ID=cds42;Parent=gene47;Dbxref=Genbank:WP_012221018.1;Name=WP_012221018.1;gbkey=CDS;product=50S ribosomal protein L33;protein_id=WP_012221018.1;transl_table=11
+NC_010118.1	RefSeq	gene	49385	49461	.	-	.	ID=gene48;Name=SMGWSS_RS00250;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00250;old_locus_tag=SMGWSS_053
+NC_010118.1	tRNAscan-SE	tRNA	49385	49461	.	-	.	ID=rna4;Parent=gene48;anticodon=(pos:complement(49425..49427));gbkey=tRNA;product=tRNA-His
+NC_010118.1	tRNAscan-SE	exon	49385	49461	.	-	.	ID=id5;Parent=rna4;anticodon=(pos:complement(49425..49427));gbkey=tRNA;product=tRNA-His
+NC_010118.1	RefSeq	gene	49486	50451	.	-	.	ID=gene49;Name=SMGWSS_RS00255;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00255;old_locus_tag=SMGWSS_054
+NC_010118.1	Protein Homology	CDS	49486	50451	.	-	0	ID=cds43;Parent=gene49;Dbxref=Genbank:WP_041192341.1;Name=WP_041192341.1;gbkey=CDS;product=pseudouridine synthase;protein_id=WP_041192341.1;transl_table=11
+NC_010118.1	RefSeq	gene	50463	51215	.	+	.	ID=gene50;Name=SMGWSS_RS00260;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00260;old_locus_tag=SMGWSS_055
+NC_010118.1	Protein Homology	CDS	50463	51215	.	+	0	ID=cds44;Parent=gene50;Dbxref=Genbank:WP_012221015.1;Name=WP_012221015.1;gbkey=CDS;product=tRNA pseudouridine synthase A;protein_id=WP_012221015.1;transl_table=11
+NC_010118.1	RefSeq	gene	51207	55601	.	-	.	ID=gene51;Name=SMGWSS_RS00265;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00265;old_locus_tag=SMGWSS_056
+NC_010118.1	Protein Homology	CDS	51207	55601	.	-	0	ID=cds45;Parent=gene51;Dbxref=Genbank:WP_041192342.1;Name=WP_041192342.1;gbkey=CDS;product=DNA-directed RNA polymerase subunit beta';protein_id=WP_041192342.1;transl_table=11
+NC_010118.1	RefSeq	gene	55900	59709	.	-	.	ID=gene52;Name=rpoB;gbkey=Gene;gene=rpoB;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00270;old_locus_tag=SMGWSS_057;partial=true;start_range=.,55900
+NC_010118.1	Protein Homology	CDS	55900	59709	.	-	0	ID=cds46;Parent=gene52;Dbxref=Genbank:WP_041192343.1;Name=WP_041192343.1;Note=DNA-dependent RNA polymerase catalyzes the transcription of DNA into RNA using the four ribonucleoside triphosphates as substrates%3B beta subunit is part of the catalytic core which binds with a sigma factor to produce the holoenzyme;exception=unextendable partial coding region;gbkey=CDS;gene=rpoB;partial=true;product=DNA-directed RNA polymerase subunit beta;protein_id=WP_041192343.1;start_range=.,55900;transl_table=11
+NC_010118.1	RefSeq	gene	59737	60108	.	-	.	ID=gene53;Name=SMGWSS_RS00275;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00275;old_locus_tag=SMGWSS_058
+NC_010118.1	Protein Homology	CDS	59737	60108	.	-	0	ID=cds47;Parent=gene53;Dbxref=Genbank:WP_038471737.1;Name=WP_038471737.1;gbkey=CDS;product=50S ribosomal protein L7/L12;protein_id=WP_038471737.1;transl_table=11
+NC_010118.1	RefSeq	gene	60218	60634	.	-	.	ID=gene54;Name=SMGWSS_RS00280;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00280;old_locus_tag=SMGWSS_059;partial=true;start_range=.,60218
+NC_010118.1	Protein Homology	CDS	60218	60634	.	-	0	ID=cds48;Parent=gene54;Dbxref=Genbank:WP_041192344.1;Name=WP_041192344.1;exception=unextendable partial coding region;gbkey=CDS;partial=true;product=50S ribosomal protein L10;protein_id=WP_041192344.1;start_range=.,60218;transl_table=11
+NC_010118.1	RefSeq	gene	60631	61287	.	-	.	ID=gene55;Name=SMGWSS_RS00285;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00285;old_locus_tag=SMGWSS_060
+NC_010118.1	Protein Homology	CDS	60631	61287	.	-	0	ID=cds49;Parent=gene55;Dbxref=Genbank:WP_038471387.1;Name=WP_038471387.1;gbkey=CDS;product=50S ribosomal protein L1;protein_id=WP_038471387.1;transl_table=11
+NC_010118.1	RefSeq	gene	61274	61696	.	-	.	ID=gene56;Name=SMGWSS_RS00290;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00290;old_locus_tag=SMGWSS_061
+NC_010118.1	Protein Homology	CDS	61274	61696	.	-	0	ID=cds50;Parent=gene56;Dbxref=Genbank:WP_007743801.1;Name=WP_007743801.1;gbkey=CDS;product=50S ribosomal protein L11;protein_id=WP_007743801.1;transl_table=11
+NC_010118.1	RefSeq	gene	61859	61936	.	-	.	ID=gene57;Name=SMGWSS_RS00295;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00295;old_locus_tag=SMGWSS_062
+NC_010118.1	tRNAscan-SE	tRNA	61859	61936	.	-	.	ID=rna5;Parent=gene57;anticodon=(pos:complement(61899..61901));gbkey=tRNA;product=tRNA-Trp
+NC_010118.1	tRNAscan-SE	exon	61859	61936	.	-	.	ID=id6;Parent=rna5;anticodon=(pos:complement(61899..61901));gbkey=tRNA;product=tRNA-Trp
+NC_010118.1	RefSeq	gene	61944	63131	.	-	.	ID=gene58;Name=tuf;gbkey=Gene;gene=tuf;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00300;old_locus_tag=SMGWSS_063
+NC_010118.1	Protein Homology	CDS	61944	63131	.	-	0	ID=cds51;Parent=gene58;Dbxref=Genbank:WP_007743802.1;Name=WP_007743802.1;Note=EF-Tu%3B promotes GTP-dependent binding of aminoacyl-tRNA to the A-site of ribosomes during protein biosynthesis%3B when the tRNA anticodon matches the mRNA codon%2C GTP hydrolysis results%3B the inactive EF-Tu-GDP leaves the ribosome and release of GDP is promoted by elongation factor Ts%3B many prokaryotes have two copies of the gene encoding EF-Tu;gbkey=CDS;gene=tuf;product=elongation factor Tu;protein_id=WP_007743802.1;transl_table=11
+NC_010118.1	RefSeq	gene	63186	63258	.	-	.	ID=gene59;Name=SMGWSS_RS00305;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00305;old_locus_tag=SMGWSS_064
+NC_010118.1	tRNAscan-SE	tRNA	63186	63258	.	-	.	ID=rna6;Parent=gene59;anticodon=(pos:complement(63223..63225));gbkey=tRNA;product=tRNA-Thr
+NC_010118.1	tRNAscan-SE	exon	63186	63258	.	-	.	ID=id7;Parent=rna6;anticodon=(pos:complement(63223..63225));gbkey=tRNA;product=tRNA-Thr
+NC_010118.1	RefSeq	gene	63276	63351	.	-	.	ID=gene60;Name=SMGWSS_RS00310;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00310;old_locus_tag=SMGWSS_065
+NC_010118.1	tRNAscan-SE	tRNA	63276	63351	.	-	.	ID=rna7;Parent=gene60;anticodon=(pos:complement(63316..63318));gbkey=tRNA;product=tRNA-Gly
+NC_010118.1	tRNAscan-SE	exon	63276	63351	.	-	.	ID=id8;Parent=rna7;anticodon=(pos:complement(63316..63318));gbkey=tRNA;product=tRNA-Gly
+NC_010118.1	RefSeq	gene	63357	63442	.	-	.	ID=gene61;Name=SMGWSS_RS00315;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00315;old_locus_tag=SMGWSS_066
+NC_010118.1	tRNAscan-SE	tRNA	63357	63442	.	-	.	ID=rna8;Parent=gene61;anticodon=(pos:complement(63406..63408));gbkey=tRNA;product=tRNA-Tyr
+NC_010118.1	tRNAscan-SE	exon	63357	63442	.	-	.	ID=id9;Parent=rna8;anticodon=(pos:complement(63406..63408));gbkey=tRNA;product=tRNA-Tyr
+NC_010118.1	RefSeq	gene	63455	63528	.	-	.	ID=gene62;Name=SMGWSS_RS00320;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00320;old_locus_tag=SMGWSS_067
+NC_010118.1	tRNAscan-SE	tRNA	63455	63528	.	-	.	ID=rna9;Parent=gene62;anticodon=(pos:complement(63492..63494));gbkey=tRNA;product=tRNA-Thr
+NC_010118.1	tRNAscan-SE	exon	63455	63528	.	-	.	ID=id10;Parent=rna9;anticodon=(pos:complement(63492..63494));gbkey=tRNA;product=tRNA-Thr
+NC_010118.1	RefSeq	gene	63607	64899	.	+	.	ID=gene63;Name=SMGWSS_RS00325;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00325;old_locus_tag=SMGWSS_068
+NC_010118.1	Protein Homology	CDS	63607	64899	.	+	0	ID=cds52;Parent=gene63;Dbxref=Genbank:WP_012221010.1;Name=WP_012221010.1;gbkey=CDS;product=cytochrome C;protein_id=WP_012221010.1;transl_table=11
+NC_010118.1	RefSeq	gene	64916	67849	.	+	.	ID=gene64;Name=SMGWSS_RS00330;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00330;old_locus_tag=SMGWSS_069
+NC_010118.1	Protein Homology	CDS	64916	67849	.	+	0	ID=cds53;Parent=gene64;Dbxref=Genbank:WP_012221009.1;Name=WP_012221009.1;gbkey=CDS;product=molybdopterin oxidoreductase;protein_id=WP_012221009.1;transl_table=11
+NC_010118.1	RefSeq	gene	67851	69209	.	+	.	ID=gene65;Name=SMGWSS_RS00335;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00335;old_locus_tag=SMGWSS_070
+NC_010118.1	Protein Homology	CDS	67851	69209	.	+	0	ID=cds54;Parent=gene65;Dbxref=Genbank:WP_012221008.1;Name=WP_012221008.1;gbkey=CDS;product=molybdopterin oxidoreductase;protein_id=WP_012221008.1;transl_table=11
+NC_010118.1	RefSeq	gene	69206	69733	.	+	.	ID=gene66;Name=SMGWSS_RS00340;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00340;old_locus_tag=SMGWSS_071
+NC_010118.1	Protein Homology	CDS	69206	69733	.	+	0	ID=cds55;Parent=gene66;Dbxref=Genbank:WP_012221007.1;Name=WP_012221007.1;gbkey=CDS;product=membrane protein;protein_id=WP_012221007.1;transl_table=11
+NC_010118.1	RefSeq	gene	69740	70324	.	+	.	ID=gene67;Name=SMGWSS_RS00345;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00345;old_locus_tag=SMGWSS_072
+NC_010118.1	Protein Homology	CDS	69740	70324	.	+	0	ID=cds56;Parent=gene67;Dbxref=Genbank:WP_038471399.1;Name=WP_038471399.1;gbkey=CDS;product=quinol:cytochrome C oxidoreductase;protein_id=WP_038471399.1;transl_table=11
+NC_010118.1	RefSeq	gene	70361	71566	.	+	.	ID=gene68;Name=SMGWSS_RS00350;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00350;old_locus_tag=SMGWSS_073
+NC_010118.1	Protein Homology	CDS	70361	71566	.	+	0	ID=cds57;Parent=gene68;Dbxref=Genbank:WP_012221005.1;Name=WP_012221005.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_012221005.1;transl_table=11
+NC_010118.1	RefSeq	gene	71558	71977	.	-	.	ID=gene69;Name=SMGWSS_RS00355;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00355;old_locus_tag=SMGWSS_074
+NC_010118.1	Protein Homology	CDS	71558	71977	.	-	0	ID=cds58;Parent=gene69;Dbxref=Genbank:WP_007743780.1;Name=WP_007743780.1;gbkey=CDS;product=cysteine desulfurase;protein_id=WP_007743780.1;transl_table=11
+NC_010118.1	RefSeq	gene	71993	72973	.	-	.	ID=gene70;Name=SMGWSS_RS00360;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00360;old_locus_tag=SMGWSS_075
+NC_010118.1	Protein Homology	CDS	71993	72973	.	-	0	ID=cds59;Parent=gene70;Dbxref=Genbank:WP_007743779.1;Name=WP_007743779.1;gbkey=CDS;product=polyprenyl synthetase;protein_id=WP_007743779.1;transl_table=11
+NC_010118.1	RefSeq	gene	73218	74765	.	+	.	ID=gene71;Name=SMGWSS_RS00365;gbkey=Gene;gene_biotype=rRNA;locus_tag=SMGWSS_RS00365;old_locus_tag=SMGWSS_076
+NC_010118.1	RefSeq	rRNA	73218	74765	.	+	.	ID=rna10;Parent=gene71;gbkey=rRNA;product=16S ribosomal RNA
+NC_010118.1	RefSeq	exon	73218	74765	.	+	.	ID=id11;Parent=rna10;gbkey=rRNA;product=16S ribosomal RNA
+NC_010118.1	RefSeq	gene	74816	74889	.	+	.	ID=gene72;Name=SMGWSS_RS00370;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00370;old_locus_tag=SMGWSS_077
+NC_010118.1	tRNAscan-SE	tRNA	74816	74889	.	+	.	ID=rna11;Parent=gene72;anticodon=(pos:74850..74852);gbkey=tRNA;product=tRNA-Ile
+NC_010118.1	tRNAscan-SE	exon	74816	74889	.	+	.	ID=id12;Parent=rna11;anticodon=(pos:74850..74852);gbkey=tRNA;product=tRNA-Ile
+NC_010118.1	RefSeq	gene	74894	74967	.	+	.	ID=gene73;Name=SMGWSS_RS00375;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00375;old_locus_tag=SMGWSS_078
+NC_010118.1	tRNAscan-SE	tRNA	74894	74967	.	+	.	ID=rna12;Parent=gene73;anticodon=(pos:74928..74930);gbkey=tRNA;product=tRNA-Ala
+NC_010118.1	tRNAscan-SE	exon	74894	74967	.	+	.	ID=id13;Parent=rna12;anticodon=(pos:74928..74930);gbkey=tRNA;product=tRNA-Ala
+NC_010118.1	RefSeq	gene	74992	77992	.	+	.	ID=gene74;Name=SMGWSS_RS00380;gbkey=Gene;gene_biotype=rRNA;locus_tag=SMGWSS_RS00380;old_locus_tag=SMGWSS_079
+NC_010118.1	RefSeq	rRNA	74992	77992	.	+	.	ID=rna13;Parent=gene74;gbkey=rRNA;product=23S ribosomal RNA
+NC_010118.1	RefSeq	exon	74992	77992	.	+	.	ID=id14;Parent=rna13;gbkey=rRNA;product=23S ribosomal RNA
+NC_010118.1	RefSeq	gene	78031	78140	.	+	.	ID=gene75;Name=SMGWSS_RS00385;gbkey=Gene;gene_biotype=rRNA;locus_tag=SMGWSS_RS00385;old_locus_tag=SMGWSS_080
+NC_010118.1	cmsearch	rRNA	78031	78140	.	+	.	ID=rna14;Parent=gene75;gbkey=rRNA;product=5S ribosomal RNA
+NC_010118.1	cmsearch	exon	78031	78140	.	+	.	ID=id15;Parent=rna14;gbkey=rRNA;product=5S ribosomal RNA
+NC_010118.1	RefSeq	gene	78159	79334	.	+	.	ID=gene76;Name=sucC;gbkey=Gene;gene=sucC;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00390;old_locus_tag=SMGWSS_081
+NC_010118.1	Protein Homology	CDS	78159	79334	.	+	0	ID=cds60;Parent=gene76;Dbxref=Genbank:WP_007743775.1;Name=WP_007743775.1;Note=catalyzes the interconversion of succinyl-CoA and succinate;gbkey=CDS;gene=sucC;product=malate--CoA ligase subunit beta;protein_id=WP_007743775.1;transl_table=11
+NC_010118.1	RefSeq	gene	79491	79658	.	-	.	ID=gene77;Name=SMGWSS_RS00395;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00395;old_locus_tag=SMGWSS_082
+NC_010118.1	Protein Homology	CDS	79491	79658	.	-	0	ID=cds61;Parent=gene77;Dbxref=Genbank:WP_007743773.1;Name=WP_007743773.1;gbkey=CDS;product=translocase;protein_id=WP_007743773.1;transl_table=11
+NC_010118.1	RefSeq	gene	79739	80398	.	+	.	ID=gene78;Name=SMGWSS_RS00400;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00400;old_locus_tag=SMGWSS_083
+NC_010118.1	Protein Homology	CDS	79739	80398	.	+	0	ID=cds62;Parent=gene78;Dbxref=Genbank:WP_012221004.1;Name=WP_012221004.1;Note=hydrolyzes proteins to small peptides%3B with the ATPase subunits ClpA or ClpX%2C ClpP degrades specific substrates;gbkey=CDS;product=ATP-dependent Clp protease ClpP;protein_id=WP_012221004.1;transl_table=11
+NC_010118.1	RefSeq	gene	80411	81442	.	+	.	ID=gene79;Name=SMGWSS_RS00405;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00405;old_locus_tag=SMGWSS_084
+NC_010118.1	Protein Homology	CDS	80411	81442	.	+	0	ID=cds63;Parent=gene79;Dbxref=Genbank:WP_012221003.1;Name=WP_012221003.1;gbkey=CDS;product=ATPase AAA;protein_id=WP_012221003.1;transl_table=11
+NC_010118.1	RefSeq	gene	83989	84064	.	+	.	ID=gene80;Name=SMGWSS_RS00410;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00410;old_locus_tag=SMGWSS_086
+NC_010118.1	tRNAscan-SE	tRNA	83989	84064	.	+	.	ID=rna15;Parent=gene80;anticodon=(pos:84022..84024);gbkey=tRNA;product=tRNA-Gly
+NC_010118.1	tRNAscan-SE	exon	83989	84064	.	+	.	ID=id16;Parent=rna15;anticodon=(pos:84022..84024);gbkey=tRNA;product=tRNA-Gly
+NC_010118.1	RefSeq	gene	84070	84156	.	+	.	ID=gene81;Name=SMGWSS_RS00415;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00415;old_locus_tag=SMGWSS_087
+NC_010118.1	tRNAscan-SE	tRNA	84070	84156	.	+	.	ID=rna16;Parent=gene81;anticodon=(pos:84104..84106);gbkey=tRNA;product=tRNA-Leu
+NC_010118.1	tRNAscan-SE	exon	84070	84156	.	+	.	ID=id17;Parent=rna16;anticodon=(pos:84104..84106);gbkey=tRNA;product=tRNA-Leu
+NC_010118.1	RefSeq	gene	84159	84827	.	-	.	ID=gene82;Name=SMGWSS_RS00420;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00420;old_locus_tag=SMGWSS_088
+NC_010118.1	Protein Homology	CDS	84159	84827	.	-	0	ID=cds64;Parent=gene82;Dbxref=Genbank:WP_007743806.1;Name=WP_007743806.1;gbkey=CDS;product=30S ribosomal protein S2;protein_id=WP_007743806.1;transl_table=11
+NC_010118.1	RefSeq	gene	84834	85232	.	-	.	ID=gene83;Name=SMGWSS_RS00425;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00425;old_locus_tag=SMGWSS_089
+NC_010118.1	Protein Homology	CDS	84834	85232	.	-	0	ID=cds65;Parent=gene83;Dbxref=Genbank:WP_007743807.1;Name=WP_007743807.1;gbkey=CDS;product=30S ribosomal protein S9;protein_id=WP_007743807.1;transl_table=11
+NC_010118.1	RefSeq	gene	85219	85671	.	-	.	ID=gene84;Name=SMGWSS_RS00430;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00430;old_locus_tag=SMGWSS_090
+NC_010118.1	Protein Homology	CDS	85219	85671	.	-	0	ID=cds66;Parent=gene84;Dbxref=Genbank:WP_012221000.1;Name=WP_012221000.1;gbkey=CDS;product=50S ribosomal protein L13;protein_id=WP_012221000.1;transl_table=11
+NC_010118.1	RefSeq	gene	85762	87654	.	+	.	ID=gene85;Name=SMGWSS_RS00435;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00435;old_locus_tag=SMGWSS_091
+NC_010118.1	Protein Homology	CDS	85762	87654	.	+	0	ID=cds67;Parent=gene85;Dbxref=Genbank:WP_012220999.1;Name=WP_012220999.1;Note=heat shock protein 70%3B assists in folding of nascent polypeptide chains%3B refolding of misfolded proteins%3B utilizes ATPase activity to help fold%3B co-chaperones are DnaJ and GrpE%3B multiple copies in some bacteria;gbkey=CDS;product=molecular chaperone DnaK;protein_id=WP_012220999.1;transl_table=11
+NC_010118.1	RefSeq	gene	88241	88438	.	+	.	ID=gene86;Name=SMGWSS_RS00440;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00440;old_locus_tag=SMGWSS_093
+NC_010118.1	Protein Homology	CDS	88241	88438	.	+	0	ID=cds68;Parent=gene86;Dbxref=Genbank:WP_007743809.1;Name=WP_007743809.1;gbkey=CDS;product=50S ribosomal protein L35;protein_id=WP_007743809.1;transl_table=11
+NC_010118.1	RefSeq	gene	88445	88807	.	+	.	ID=gene87;Name=SMGWSS_RS00445;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00445;old_locus_tag=SMGWSS_094
+NC_010118.1	Protein Homology	CDS	88445	88807	.	+	0	ID=cds69;Parent=gene87;Dbxref=Genbank:WP_007743811.1;Name=WP_007743811.1;gbkey=CDS;product=50S ribosomal protein L20;protein_id=WP_007743811.1;transl_table=11
+NC_010118.1	RefSeq	gene	88783	89352	.	-	.	ID=gene88;Name=SMGWSS_RS00450;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00450;old_locus_tag=SMGWSS_095
+NC_010118.1	Protein Homology	CDS	88783	89352	.	-	0	ID=cds70;Parent=gene88;Dbxref=Genbank:WP_012220997.1;Name=WP_012220997.1;gbkey=CDS;product=peptide deformylase;protein_id=WP_012220997.1;transl_table=11
+NC_010118.1	RefSeq	gene	89358	89774	.	-	.	ID=gene89;Name=SMGWSS_RS00455;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00455;old_locus_tag=SMGWSS_096
+NC_010118.1	Protein Homology	CDS	89358	89774	.	-	0	ID=cds71;Parent=gene89;Dbxref=Genbank:WP_012220996.1;Name=WP_012220996.1;gbkey=CDS;product=Holliday junction DNA helicase;protein_id=WP_012220996.1;transl_table=11
+NC_010118.1	RefSeq	gene	89814	90644	.	+	.	ID=gene90;Name=SMGWSS_RS00460;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00460;old_locus_tag=SMGWSS_097
+NC_010118.1	Protein Homology	CDS	89814	90644	.	+	0	ID=cds72;Parent=gene90;Dbxref=Genbank:WP_012220995.1;Name=WP_012220995.1;gbkey=CDS;product=2%2C3%2C4%2C5-tetrahydropyridine-2%2C6-carboxylate N-succinyltransferase;protein_id=WP_012220995.1;transl_table=11
+NC_010118.1	RefSeq	gene	90672	91718	.	+	.	ID=gene91;Name=SMGWSS_RS00465;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00465;old_locus_tag=SMGWSS_098
+NC_010118.1	Protein Homology	CDS	90672	91718	.	+	0	ID=cds73;Parent=gene91;Dbxref=Genbank:WP_012220994.1;Name=WP_012220994.1;gbkey=CDS;product=branched-chain amino acid aminotransferase;protein_id=WP_012220994.1;transl_table=11
+NC_010118.1	RefSeq	gene	91715	93052	.	-	.	ID=gene92;Name=SMGWSS_RS00470;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00470;old_locus_tag=SMGWSS_099
+NC_010118.1	Protein Homology	CDS	91715	93052	.	-	0	ID=cds74;Parent=gene92;Dbxref=Genbank:WP_012220993.1;Name=WP_012220993.1;gbkey=CDS;product=tRNA nucleotidyltransferase;protein_id=WP_012220993.1;transl_table=11
+NC_010118.1	RefSeq	gene	93060	94202	.	-	.	ID=gene93;Name=SMGWSS_RS00475;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00475;old_locus_tag=SMGWSS_100
+NC_010118.1	Protein Homology	CDS	93060	94202	.	-	0	ID=cds75;Parent=gene93;Dbxref=Genbank:WP_012220992.1;Name=WP_012220992.1;gbkey=CDS;product=tRNA-specific 2-thiouridylase MnmA;protein_id=WP_012220992.1;transl_table=11
+NC_010118.1	RefSeq	gene	94199	95320	.	-	.	ID=gene94;Name=SMGWSS_RS00480;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00480;old_locus_tag=SMGWSS_101
+NC_010118.1	Protein Homology	CDS	94199	95320	.	-	0	ID=cds76;Parent=gene94;Dbxref=Genbank:WP_012220991.1;Name=WP_012220991.1;gbkey=CDS;product=molecular chaperone DnaJ;protein_id=WP_012220991.1;transl_table=11
+NC_010118.1	RefSeq	gene	95333	95866	.	-	.	ID=gene95;Name=SMGWSS_RS00485;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00485;old_locus_tag=SMGWSS_102
+NC_010118.1	Protein Homology	CDS	95333	95866	.	-	0	ID=cds77;Parent=gene95;Dbxref=Genbank:WP_012220990.1;Name=WP_012220990.1;gbkey=CDS;product=co-chaperone GrpE;protein_id=WP_012220990.1;transl_table=11
+NC_010118.1	RefSeq	gene	95982	97379	.	+	.	ID=gene96;Name=SMGWSS_RS00490;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00490;old_locus_tag=SMGWSS_103
+NC_010118.1	Protein Homology	CDS	95982	97379	.	+	0	ID=cds78;Parent=gene96;Dbxref=Genbank:WP_012220989.1;Name=WP_012220989.1;Note=Catalyzes the oxidation of dihydrolipoamide to lipoamide;gbkey=CDS;product=dihydrolipoamide dehydrogenase;protein_id=WP_012220989.1;transl_table=11
+NC_010118.1	RefSeq	gene	97467	98462	.	+	.	ID=gene97;Name=SMGWSS_RS00495;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00495;old_locus_tag=SMGWSS_104
+NC_010118.1	Protein Homology	CDS	97467	98462	.	+	0	ID=cds79;Parent=gene97;Dbxref=Genbank:WP_012220988.1;Name=WP_012220988.1;gbkey=CDS;product=peptidase M42;protein_id=WP_012220988.1;transl_table=11
+NC_010118.1	RefSeq	gene	98449	98754	.	-	.	ID=gene98;Name=SMGWSS_RS00500;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00500;old_locus_tag=SMGWSS_105
+NC_010118.1	Protein Homology	CDS	98449	98754	.	-	0	ID=cds80;Parent=gene98;Dbxref=Genbank:WP_012220987.1;Name=WP_012220987.1;gbkey=CDS;product=ribosome-binding factor A;protein_id=WP_012220987.1;transl_table=11
+NC_010118.1	RefSeq	gene	98831	100195	.	+	.	ID=gene99;Name=SMGWSS_RS00505;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00505;old_locus_tag=SMGWSS_106
+NC_010118.1	Protein Homology	CDS	98831	100195	.	+	0	ID=cds81;Parent=gene99;Dbxref=Genbank:WP_012220986.1;Name=WP_012220986.1;gbkey=CDS;product=tRNA modification GTPase MnmE;protein_id=WP_012220986.1;transl_table=11
+NC_010118.1	RefSeq	gene	100219	100296	.	+	.	ID=gene100;Name=SMGWSS_RS00510;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00510;old_locus_tag=SMGWSS_107
+NC_010118.1	tRNAscan-SE	tRNA	100219	100296	.	+	.	ID=rna17;Parent=gene100;anticodon=(pos:100254..100256);gbkey=tRNA;product=tRNA-Val
+NC_010118.1	tRNAscan-SE	exon	100219	100296	.	+	.	ID=id18;Parent=rna17;anticodon=(pos:100254..100256);gbkey=tRNA;product=tRNA-Val
+NC_010118.1	RefSeq	gene	100318	104553	.	+	.	ID=gene101;Name=SMGWSS_RS00515;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00515;old_locus_tag=SMGWSS_108
+NC_010118.1	Protein Homology	CDS	100318	104553	.	+	0	ID=cds82;Parent=gene101;Dbxref=Genbank:WP_012220985.1;Name=WP_012220985.1;gbkey=CDS;product=DNA polymerase III subunit alpha;protein_id=WP_012220985.1;transl_table=11
+NC_010118.1	RefSeq	gene	104576	106318	.	+	.	ID=gene102;Name=SMGWSS_RS00520;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00520;old_locus_tag=SMGWSS_109
+NC_010118.1	Protein Homology	CDS	104576	106318	.	+	0	ID=cds83;Parent=gene102;Dbxref=Genbank:WP_012220984.1;Name=WP_012220984.1;gbkey=CDS;product=argininosuccinate synthase;protein_id=WP_012220984.1;transl_table=11
+NC_010118.1	RefSeq	gene	106311	107288	.	+	.	ID=gene103;Name=SMGWSS_RS00525;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00525;old_locus_tag=SMGWSS_110
+NC_010118.1	Protein Homology	CDS	106311	107288	.	+	0	ID=cds84;Parent=gene103;Dbxref=Genbank:WP_012220983.1;Name=WP_012220983.1;gbkey=CDS;product=n-acetyl-gamma-glutamyl-phosphate reductase;protein_id=WP_012220983.1;transl_table=11
+NC_010118.1	RefSeq	gene	107288	108433	.	+	.	ID=gene104;Name=SMGWSS_RS00530;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00530;old_locus_tag=SMGWSS_111
+NC_010118.1	Protein Homology	CDS	107288	108433	.	+	0	ID=cds85;Parent=gene104;Dbxref=Genbank:WP_012220982.1;Name=WP_012220982.1;gbkey=CDS;product=acetylornithine aminotransferase;protein_id=WP_012220982.1;transl_table=11
+NC_010118.1	RefSeq	gene	108423	109499	.	+	.	ID=gene105;Name=SMGWSS_RS00535;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00535;old_locus_tag=SMGWSS_112
+NC_010118.1	Protein Homology	CDS	108423	109499	.	+	0	ID=cds86;Parent=gene105;Dbxref=Genbank:WP_012220981.1;Name=WP_012220981.1;gbkey=CDS;product=carbamoyl phosphate synthase small subunit;protein_id=WP_012220981.1;transl_table=11
+NC_010118.1	RefSeq	gene	109496	112684	.	+	.	ID=gene106;Name=SMGWSS_RS00540;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00540;old_locus_tag=SMGWSS_113
+NC_010118.1	Protein Homology	CDS	109496	112684	.	+	0	ID=cds87;Parent=gene106;Dbxref=Genbank:WP_012220980.1;Name=WP_012220980.1;gbkey=CDS;product=carbamoyl phosphate synthase large subunit;protein_id=WP_012220980.1;transl_table=11
+NC_010118.1	RefSeq	gene	112684	113640	.	+	.	ID=gene107;Name=SMGWSS_RS00545;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00545;old_locus_tag=SMGWSS_114
+NC_010118.1	Protein Homology	CDS	112684	113640	.	+	0	ID=cds88;Parent=gene107;Dbxref=Genbank:WP_007743836.1;Name=WP_007743836.1;gbkey=CDS;product=acetylornithine carbamoyltransferase;protein_id=WP_007743836.1;transl_table=11
+NC_010118.1	RefSeq	gene	113637	114416	.	+	.	ID=gene108;Name=SMGWSS_RS00550;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00550;old_locus_tag=SMGWSS_115
+NC_010118.1	Protein Homology	CDS	113637	114416	.	+	0	ID=cds89;Parent=gene108;Dbxref=Genbank:WP_007743838.1;Name=WP_007743838.1;gbkey=CDS;product=acetylglutamate kinase;protein_id=WP_007743838.1;transl_table=11
+NC_010118.1	RefSeq	gene	114407	115474	.	+	.	ID=gene109;Name=SMGWSS_RS00555;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00555;old_locus_tag=SMGWSS_116
+NC_010118.1	Protein Homology	CDS	114407	115474	.	+	0	ID=cds90;Parent=gene109;Dbxref=Genbank:WP_007743845.1;Name=WP_007743845.1;gbkey=CDS;product=acetylornithine deacetylase;protein_id=WP_007743845.1;transl_table=11
+NC_010118.1	RefSeq	gene	115480	115553	.	+	.	ID=gene110;Name=SMGWSS_RS00560;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00560;old_locus_tag=SMGWSS_117
+NC_010118.1	tRNAscan-SE	tRNA	115480	115553	.	+	.	ID=rna18;Parent=gene110;anticodon=(pos:115514..115516);gbkey=tRNA;product=tRNA-Asp
+NC_010118.1	tRNAscan-SE	exon	115480	115553	.	+	.	ID=id19;Parent=rna18;anticodon=(pos:115514..115516);gbkey=tRNA;product=tRNA-Asp
+NC_010118.1	RefSeq	gene	115559	115635	.	-	.	ID=gene111;Name=SMGWSS_RS00565;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00565;old_locus_tag=SMGWSS_118
+NC_010118.1	tRNAscan-SE	tRNA	115559	115635	.	-	.	ID=rna19;Parent=gene111;anticodon=(pos:complement(115599..115601));gbkey=tRNA;product=tRNA-Lys
+NC_010118.1	tRNAscan-SE	exon	115559	115635	.	-	.	ID=id20;Parent=rna19;anticodon=(pos:complement(115599..115601));gbkey=tRNA;product=tRNA-Lys
+NC_010118.1	RefSeq	gene	115708	116193	.	+	.	ID=gene112;Name=SMGWSS_RS00570;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00570;old_locus_tag=SMGWSS_119
+NC_010118.1	Protein Homology	CDS	115708	116193	.	+	0	ID=cds91;Parent=gene112;Dbxref=Genbank:WP_007743846.1;Name=WP_007743846.1;gbkey=CDS;product=shikimate kinase;protein_id=WP_007743846.1;transl_table=11
+NC_010118.1	RefSeq	gene	116201	117511	.	+	.	ID=gene113;Name=SMGWSS_RS00575;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00575;old_locus_tag=SMGWSS_120
+NC_010118.1	Protein Homology	CDS	116201	117511	.	+	0	ID=cds92;Parent=gene113;Dbxref=Genbank:WP_012220979.1;Name=WP_012220979.1;gbkey=CDS;product=tRNA(Ile)-lysidine synthetase;protein_id=WP_012220979.1;transl_table=11
+NC_010118.1	RefSeq	gene	117501	118256	.	-	.	ID=gene114;Name=SMGWSS_RS00580;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00580;old_locus_tag=SMGWSS_121
+NC_010118.1	Protein Homology	CDS	117501	118256	.	-	0	ID=cds93;Parent=gene114;Dbxref=Genbank:WP_012220978.1;Name=WP_012220978.1;gbkey=CDS;product=tryptophan synthase alpha chain;protein_id=WP_012220978.1;transl_table=11
+NC_010118.1	RefSeq	gene	118249	119424	.	-	.	ID=gene115;Name=SMGWSS_RS00585;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00585
+NC_010118.1	Protein Homology	CDS	118249	119424	.	-	0	ID=cds94;Parent=gene115;Dbxref=Genbank:WP_041192345.1;Name=WP_041192345.1;Note=catalyzes the formation of L-tryptophan from L-serine and 1-(indol-3-yl)glycerol 3-phosphate;gbkey=CDS;product=tryptophan synthase subunit beta;protein_id=WP_041192345.1;transl_table=11
+NC_010118.1	RefSeq	gene	120029	120820	.	-	.	ID=gene116;Name=SMGWSS_RS00590;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00590;old_locus_tag=SMGWSS_123
+NC_010118.1	Protein Homology	CDS	120029	120820	.	-	0	ID=cds95;Parent=gene116;Dbxref=Genbank:WP_012220976.1;Name=WP_012220976.1;gbkey=CDS;product=indole-3-glycerol-phosphate synthase;protein_id=WP_012220976.1;transl_table=11
+NC_010118.1	RefSeq	gene	120820	121806	.	-	.	ID=gene117;Name=SMGWSS_RS00595;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00595;old_locus_tag=SMGWSS_124
+NC_010118.1	Protein Homology	CDS	120820	121806	.	-	0	ID=cds96;Parent=gene117;Dbxref=Genbank:WP_012220975.1;Name=WP_012220975.1;gbkey=CDS;product=anthranilate phosphoribosyltransferase;protein_id=WP_012220975.1;transl_table=11
+NC_010118.1	RefSeq	gene	121803	122375	.	-	.	ID=gene118;Name=SMGWSS_RS00600;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00600;old_locus_tag=SMGWSS_125
+NC_010118.1	Protein Homology	CDS	121803	122375	.	-	0	ID=cds97;Parent=gene118;Dbxref=Genbank:WP_012220974.1;Name=WP_012220974.1;gbkey=CDS;product=anthranilate synthase subunit II;protein_id=WP_012220974.1;transl_table=11
+NC_010118.1	RefSeq	gene	122377	123786	.	-	.	ID=gene119;Name=SMGWSS_RS00605;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00605;old_locus_tag=SMGWSS_126
+NC_010118.1	Protein Homology	CDS	122377	123786	.	-	0	ID=cds98;Parent=gene119;Dbxref=Genbank:WP_012220973.1;Name=WP_012220973.1;gbkey=CDS;product=anthranilate synthase;protein_id=WP_012220973.1;transl_table=11
+NC_010118.1	RefSeq	gene	123800	124939	.	+	.	ID=gene120;Name=SMGWSS_RS00610;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00610;old_locus_tag=SMGWSS_127
+NC_010118.1	Protein Homology	CDS	123800	124939	.	+	0	ID=cds99;Parent=gene120;Dbxref=Genbank:WP_012220972.1;Name=WP_012220972.1;gbkey=CDS;product=cysteine desulfurase;protein_id=WP_012220972.1;transl_table=11
+NC_010118.1	RefSeq	gene	124942	126411	.	-	.	ID=gene121;Name=SMGWSS_RS00615;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00615;old_locus_tag=SMGWSS_128
+NC_010118.1	Protein Homology	CDS	124942	126411	.	-	0	ID=cds100;Parent=gene121;Dbxref=Genbank:WP_012220971.1;Name=WP_012220971.1;Note=catalyzes the formation of prolyl-tRNA(Pro) from proline and tRNA(Pro);gbkey=CDS;product=prolyl-tRNA synthetase;protein_id=WP_012220971.1;transl_table=11
+NC_010118.1	RefSeq	gene	126467	129034	.	+	.	ID=gene122;Name=SMGWSS_RS00620;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00620;old_locus_tag=SMGWSS_129
+NC_010118.1	Protein Homology	CDS	126467	129034	.	+	0	ID=cds101;Parent=gene122;Dbxref=Genbank:WP_012220970.1;Name=WP_012220970.1;gbkey=CDS;product=lon protease;protein_id=WP_012220970.1;transl_table=11
+NC_010118.1	RefSeq	gene	129182	129382	.	-	.	ID=gene123;Name=SMGWSS_RS00625;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00625
+NC_010118.1	GeneMarkS+	CDS	129182	129382	.	-	0	ID=cds102;Parent=gene123;Dbxref=Genbank:WP_041192330.1;Name=WP_041192330.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_041192330.1;transl_table=11
+NC_010118.1	RefSeq	gene	130239	130327	.	+	.	ID=gene124;Name=SMGWSS_RS00630;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00630;old_locus_tag=SMGWSS_131
+NC_010118.1	tRNAscan-SE	tRNA	130239	130327	.	+	.	ID=rna20;Parent=gene124;anticodon=(pos:130273..130275);gbkey=tRNA;product=tRNA-Ser
+NC_010118.1	tRNAscan-SE	exon	130239	130327	.	+	.	ID=id21;Parent=rna20;anticodon=(pos:130273..130275);gbkey=tRNA;product=tRNA-Ser
+NC_010118.1	RefSeq	gene	130348	131418	.	+	.	ID=gene125;Name=SMGWSS_RS00635;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00635;old_locus_tag=SMGWSS_132
+NC_010118.1	Protein Homology	CDS	130348	131418	.	+	0	ID=cds103;Parent=gene125;Dbxref=Genbank:WP_012220968.1;Name=WP_012220968.1;gbkey=CDS;product=chorismate synthase;protein_id=WP_012220968.1;transl_table=11
+NC_010118.1	RefSeq	gene	131425	133245	.	+	.	ID=gene126;Name=SMGWSS_RS00640;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00640;old_locus_tag=SMGWSS_133
+NC_010118.1	Protein Homology	CDS	131425	133245	.	+	0	ID=cds104;Parent=gene126;Dbxref=Genbank:WP_012220967.1;Name=WP_012220967.1;gbkey=CDS;product=heat-shock protein Hsp90;protein_id=WP_012220967.1;transl_table=11
+NC_010118.1	RefSeq	gene	133256	134545	.	-	.	ID=gene127;Name=SMGWSS_RS00645;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00645;old_locus_tag=SMGWSS_134
+NC_010118.1	Protein Homology	CDS	133256	134545	.	-	0	ID=cds105;Parent=gene127;Dbxref=Genbank:WP_012220966.1;Name=WP_012220966.1;gbkey=CDS;product=2-methylthioadenine synthetase;protein_id=WP_012220966.1;transl_table=11
+NC_010118.1	RefSeq	gene	134558	137614	.	-	.	ID=gene128;Name=secA;gbkey=Gene;gene=secA;gene_biotype=protein_coding;gene_synonym=azi,div;locus_tag=SMGWSS_RS00650;old_locus_tag=SMGWSS_135
+NC_010118.1	Protein Homology	CDS	134558	137614	.	-	0	ID=cds106;Parent=gene128;Dbxref=Genbank:WP_012220965.1;Name=WP_012220965.1;Note=functions in protein export%3B can interact with acidic membrane phospholipids and the SecYEG protein complex%3B binds to preproteins%3B binds to ATP and undergoes a conformational change to promote membrane insertion of SecA/bound preprotein%3B ATP hydrolysis appears to drive release of the preprotein from SecA and deinsertion of SecA from the membrane%3B additional proteins SecD/F/YajC aid SecA recycling%3B exists in an equilibrium between monomers and dimers%3B may possibly form higher order oligomers%3B in some organisms%2C there are paralogous proteins that have been found to be nonessential but do function in secretion of a subset of exported proteins;gbkey=CDS;gene=secA;product=protein translocase subunit SecA;protein_id=WP_012220965.1;transl_table=11
+NC_010118.1	RefSeq	gene	137710	137997	.	+	.	ID=gene129;Name=SMGWSS_RS00655;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00655;old_locus_tag=SMGWSS_136
+NC_010118.1	Protein Homology	CDS	137710	137997	.	+	0	ID=cds107;Parent=gene129;Dbxref=Genbank:WP_012220964.1;Name=WP_012220964.1;gbkey=CDS;product=50S ribosomal protein L19;protein_id=WP_012220964.1;transl_table=11
+NC_010118.1	RefSeq	gene	138001	138261	.	+	.	ID=gene130;Name=SMGWSS_RS00660;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00660;old_locus_tag=SMGWSS_137
+NC_010118.1	Protein Homology	CDS	138001	138261	.	+	0	ID=cds108;Parent=gene130;Dbxref=Genbank:WP_012220963.1;Name=WP_012220963.1;gbkey=CDS;product=ferredoxin;protein_id=WP_012220963.1;transl_table=11
+NC_010118.1	RefSeq	gene	138245	139141	.	+	.	ID=gene131;Name=SMGWSS_RS00665;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00665;old_locus_tag=SMGWSS_138
+NC_010118.1	Protein Homology	CDS	138245	139141	.	+	0	ID=cds109;Parent=gene131;Dbxref=Genbank:WP_012220962.1;Name=WP_012220962.1;gbkey=CDS;product=1%2C4-dihydroxy-2-naphthoate octaprenyltransferase;protein_id=WP_012220962.1;transl_table=11
+NC_010118.1	RefSeq	gene	139136	140440	.	-	.	ID=gene132;Name=SMGWSS_RS00670;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00670;old_locus_tag=SMGWSS_139
+NC_010118.1	Protein Homology	CDS	139136	140440	.	-	0	ID=cds110;Parent=gene132;Dbxref=Genbank:WP_012220961.1;Name=WP_012220961.1;gbkey=CDS;product=threonine synthase;protein_id=WP_012220961.1;transl_table=11
+NC_010118.1	RefSeq	gene	140444	141376	.	-	.	ID=gene133;Name=SMGWSS_RS00675;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00675;old_locus_tag=SMGWSS_140
+NC_010118.1	Protein Homology	CDS	140444	141376	.	-	0	ID=cds111;Parent=gene133;Dbxref=Genbank:WP_012220960.1;Name=WP_012220960.1;gbkey=CDS;product=homoserine kinase;protein_id=WP_012220960.1;transl_table=11
+NC_010118.1	RefSeq	gene	141378	143813	.	-	.	ID=gene134;Name=SMGWSS_RS00680;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00680;old_locus_tag=SMGWSS_141
+NC_010118.1	Protein Homology	CDS	141378	143813	.	-	0	ID=cds112;Parent=gene134;Dbxref=Genbank:WP_041192346.1;Name=WP_041192346.1;gbkey=CDS;product=aspartate kinase;protein_id=WP_041192346.1;transl_table=11
+NC_010118.1	RefSeq	gene	143854	143929	.	-	.	ID=gene135;Name=SMGWSS_RS00685;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00685;old_locus_tag=SMGWSS_142
+NC_010118.1	tRNAscan-SE	tRNA	143854	143929	.	-	.	ID=rna21;Parent=gene135;anticodon=(pos:complement(143894..143896));gbkey=tRNA;product=tRNA-Arg
+NC_010118.1	tRNAscan-SE	exon	143854	143929	.	-	.	ID=id22;Parent=rna21;anticodon=(pos:complement(143894..143896));gbkey=tRNA;product=tRNA-Arg
+NC_010118.1	RefSeq	gene	143959	144033	.	-	.	ID=gene136;Name=SMGWSS_RS00690;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00690;old_locus_tag=SMGWSS_143
+NC_010118.1	tRNAscan-SE	tRNA	143959	144033	.	-	.	ID=rna22;Parent=gene136;anticodon=(pos:complement(143996..143998));gbkey=tRNA;product=tRNA-Pro
+NC_010118.1	tRNAscan-SE	exon	143959	144033	.	-	.	ID=id23;Parent=rna22;anticodon=(pos:complement(143996..143998));gbkey=tRNA;product=tRNA-Pro
+NC_010118.1	RefSeq	gene	144040	144125	.	-	.	ID=gene137;Name=SMGWSS_RS00695;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00695;old_locus_tag=SMGWSS_144
+NC_010118.1	tRNAscan-SE	tRNA	144040	144125	.	-	.	ID=rna23;Parent=gene137;anticodon=(pos:complement(144089..144091));gbkey=tRNA;product=tRNA-Ser
+NC_010118.1	tRNAscan-SE	exon	144040	144125	.	-	.	ID=id24;Parent=rna23;anticodon=(pos:complement(144089..144091));gbkey=tRNA;product=tRNA-Ser
+NC_010118.1	RefSeq	gene	144137	145420	.	-	.	ID=gene138;Name=SMGWSS_RS00700;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00700;old_locus_tag=SMGWSS_145
+NC_010118.1	Protein Homology	CDS	144137	145420	.	-	0	ID=cds113;Parent=gene138;Dbxref=Genbank:WP_012220958.1;Name=WP_012220958.1;gbkey=CDS;product=malate dehydrogenase;protein_id=WP_012220958.1;transl_table=11
+NC_010118.1	RefSeq	gene	145529	145981	.	-	.	ID=gene139;Name=SMGWSS_RS00705;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00705;old_locus_tag=SMGWSS_146
+NC_010118.1	Protein Homology	CDS	145529	145981	.	-	0	ID=cds114;Parent=gene139;Dbxref=Genbank:WP_012220957.1;Name=WP_012220957.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_012220957.1;transl_table=11
+NC_010118.1	RefSeq	gene	145985	146749	.	-	.	ID=gene140;Name=SMGWSS_RS00710;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00710;old_locus_tag=SMGWSS_147
+NC_010118.1	Protein Homology	CDS	145985	146749	.	-	0	ID=cds115;Parent=gene140;Dbxref=Genbank:WP_041192347.1;Name=WP_041192347.1;gbkey=CDS;product=cytochrome C oxidase;protein_id=WP_041192347.1;transl_table=11
+NC_010118.1	RefSeq	gene	146958	149159	.	-	.	ID=gene141;Name=SMGWSS_RS00715;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00715;old_locus_tag=SMGWSS_148
+NC_010118.1	Protein Homology	CDS	146958	149159	.	-	0	ID=cds116;Parent=gene141;Dbxref=Genbank:WP_041192348.1;Name=WP_041192348.1;Note=CcoN/CcoO FixN/FixO;gbkey=CDS;product=bifunctional cbb3-type cytochrome c oxidase subunit I/II;protein_id=WP_041192348.1;transl_table=11
+NC_010118.1	RefSeq	gene	149173	149298	.	-	.	ID=gene142;Name=SMGWSS_RS00720;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00720;old_locus_tag=SMGWSS_149
+NC_010118.1	Protein Homology	CDS	149173	149298	.	-	0	ID=cds117;Parent=gene142;Dbxref=Genbank:WP_012220954.1;Name=WP_012220954.1;gbkey=CDS;product=cbb3-type cytochrome C oxidase maturation protein;protein_id=WP_012220954.1;transl_table=11
+NC_010118.1	RefSeq	gene	149322	151709	.	-	.	ID=gene143;Name=SMGWSS_RS00725;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00725;old_locus_tag=SMGWSS_150
+NC_010118.1	Protein Homology	CDS	149322	151709	.	-	0	ID=cds118;Parent=gene143;Dbxref=Genbank:WP_012220953.1;Name=WP_012220953.1;gbkey=CDS;product=cation-transporting ATPase;protein_id=WP_012220953.1;transl_table=11
+NC_010118.1	RefSeq	repeat_region	151689	152022	.	+	.	ID=id25;Note=23.9 copies of a 14-mer (GTAACATGTCTTAT) tandem repeat;gbkey=repeat_region
+NC_010118.1	RefSeq	gene	152043	153344	.	-	.	ID=gene144;Name=SMGWSS_RS00730;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00730;old_locus_tag=SMGWSS_151
+NC_010118.1	Protein Homology	CDS	152043	153344	.	-	0	ID=cds119;Parent=gene144;Dbxref=Genbank:WP_012220952.1;Name=WP_012220952.1;gbkey=CDS;product=GTPase Der;protein_id=WP_012220952.1;transl_table=11
+NC_010118.1	RefSeq	gene	153341	154201	.	-	.	ID=gene145;Name=SMGWSS_RS00735;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00735;old_locus_tag=SMGWSS_152
+NC_010118.1	Protein Homology	CDS	153341	154201	.	-	0	ID=cds120;Parent=gene145;Dbxref=Genbank:WP_012220951.1;Name=WP_012220951.1;gbkey=CDS;product=lipoyl synthase;protein_id=WP_012220951.1;transl_table=11
+NC_010118.1	RefSeq	gene	154173	154337	.	-	.	ID=gene146;Name=SMGWSS_RS00740;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00740;old_locus_tag=SMGWSS_153
+NC_010118.1	Protein Homology	CDS	154173	154337	.	-	0	ID=cds121;Parent=gene146;Dbxref=Genbank:WP_012220950.1;Name=WP_012220950.1;gbkey=CDS;product=50S ribosomal protein L34;protein_id=WP_012220950.1;transl_table=11
+NC_010118.1	RefSeq	gene	154415	155290	.	+	.	ID=gene147;Name=SMGWSS_RS00745;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00745;old_locus_tag=SMGWSS_154
+NC_010118.1	Protein Homology	CDS	154415	155290	.	+	0	ID=cds122;Parent=gene147;Dbxref=Genbank:WP_012220949.1;Name=WP_012220949.1;gbkey=CDS;product=succinyl-CoA synthetase subunit alpha;protein_id=WP_012220949.1;transl_table=11
+NC_010118.1	RefSeq	gene	155303	155893	.	-	.	ID=gene148;Name=SMGWSS_RS00750;end_range=155893,.;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00750;old_locus_tag=SMGWSS_155;partial=true
+NC_010118.1	Protein Homology	CDS	155303	155893	.	-	0	ID=cds123;Parent=gene148;Dbxref=Genbank:WP_041192331.1;Name=WP_041192331.1;end_range=155893,.;exception=unextendable partial coding region;gbkey=CDS;partial=true;product=CAAX amino protease;protein_id=WP_041192331.1;transl_table=11
+NC_010118.1	RefSeq	gene	155890	155974	.	-	.	ID=gene149;Name=SMGWSS_RS00755;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00755;old_locus_tag=SMGWSS_156
+NC_010118.1	tRNAscan-SE	tRNA	155890	155974	.	-	.	ID=rna24;Parent=gene149;anticodon=(pos:complement(155938..155940));gbkey=tRNA;product=tRNA-Leu
+NC_010118.1	tRNAscan-SE	exon	155890	155974	.	-	.	ID=id26;Parent=rna24;anticodon=(pos:complement(155938..155940));gbkey=tRNA;product=tRNA-Leu
+NC_010118.1	RefSeq	gene	156001	156084	.	-	.	ID=gene150;Name=SMGWSS_RS00760;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00760;old_locus_tag=SMGWSS_157
+NC_010118.1	tRNAscan-SE	tRNA	156001	156084	.	-	.	ID=rna25;Parent=gene150;anticodon=(pos:complement(156048..156050));gbkey=tRNA;product=tRNA-Leu
+NC_010118.1	tRNAscan-SE	exon	156001	156084	.	-	.	ID=id27;Parent=rna25;anticodon=(pos:complement(156048..156050));gbkey=tRNA;product=tRNA-Leu
+NC_010118.1	RefSeq	gene	156195	157946	.	-	.	ID=gene151;Name=SMGWSS_RS00765;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00765;old_locus_tag=SMGWSS_158
+NC_010118.1	Protein Homology	CDS	156195	157946	.	-	0	ID=cds124;Parent=gene151;Dbxref=Genbank:WP_007743873.1;Name=WP_007743873.1;gbkey=CDS;product=2-oxoglutarate ferredoxin oxidoreductase subunit alpha;protein_id=WP_007743873.1;transl_table=11
+NC_010118.1	RefSeq	gene	157949	158728	.	-	.	ID=gene152;Name=SMGWSS_RS00770;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00770;old_locus_tag=SMGWSS_159
+NC_010118.1	Protein Homology	CDS	157949	158728	.	-	0	ID=cds125;Parent=gene152;Dbxref=Genbank:WP_007743872.1;Name=WP_007743872.1;gbkey=CDS;product=ATP-binding protein;protein_id=WP_007743872.1;transl_table=11
+NC_010118.1	RefSeq	gene	158721	159680	.	-	.	ID=gene153;Name=SMGWSS_RS00775;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00775;old_locus_tag=SMGWSS_160
+NC_010118.1	Protein Homology	CDS	158721	159680	.	-	0	ID=cds126;Parent=gene153;Dbxref=Genbank:WP_012220947.1;Name=WP_012220947.1;gbkey=CDS;product=tryptophanyl-tRNA synthetase;protein_id=WP_012220947.1;transl_table=11
+NC_010118.1	Protein Homology	gene	159716	162802	.	+	.	ID=gene154;Name=hypothetical protein;Note=disrupted;description=hypothetical protein;gbkey=Gene;gene=hypothetical protein;gene_biotype=pseudogene;locus_tag=SMGWSS_RS00780;old_locus_tag=SMGWSS_161;pseudo=true
+NC_010118.1	RefSeq	gene	162978	166394	.	-	.	ID=gene155;Name=SMGWSS_RS00785;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00785;old_locus_tag=SMGWSS_162
+NC_010118.1	Protein Homology	CDS	162978	166394	.	-	0	ID=cds127;Parent=gene155;Dbxref=Genbank:WP_012220946.1;Name=WP_012220946.1;gbkey=CDS;product=membrane protein;protein_id=WP_012220946.1;transl_table=11
+NC_010118.1	RefSeq	gene	166637	168019	.	+	.	ID=gene156;Name=SMGWSS_RS00790;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00790;old_locus_tag=SMGWSS_163
+NC_010118.1	Protein Homology	CDS	166637	168019	.	+	0	ID=cds128;Parent=gene156;Dbxref=Genbank:WP_012220945.1;Name=WP_012220945.1;gbkey=CDS;product=asparaginyl-tRNA synthetase;protein_id=WP_012220945.1;transl_table=11
+NC_010118.1	RefSeq	gene	168029	168115	.	+	.	ID=gene157;Name=SMGWSS_RS00795;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00795;old_locus_tag=SMGWSS_164
+NC_010118.1	tRNAscan-SE	tRNA	168029	168115	.	+	.	ID=rna26;Parent=gene157;anticodon=(pos:168063..168065);gbkey=tRNA;product=tRNA-Ser
+NC_010118.1	tRNAscan-SE	exon	168029	168115	.	+	.	ID=id28;Parent=rna26;anticodon=(pos:168063..168065);gbkey=tRNA;product=tRNA-Ser
+NC_010118.1	RefSeq	gene	168146	168222	.	+	.	ID=gene158;Name=SMGWSS_RS00800;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00800;old_locus_tag=SMGWSS_165
+NC_010118.1	tRNAscan-SE	tRNA	168146	168222	.	+	.	ID=rna27;Parent=gene158;anticodon=(pos:168180..168182);gbkey=tRNA;product=tRNA-Met
+NC_010118.1	tRNAscan-SE	exon	168146	168222	.	+	.	ID=id29;Parent=rna27;anticodon=(pos:168180..168182);gbkey=tRNA;product=tRNA-Met
+NC_010118.1	RefSeq	gene	168246	168560	.	+	.	ID=gene159;Name=SMGWSS_RS00805;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00805;old_locus_tag=SMGWSS_166
+NC_010118.1	Protein Homology	CDS	168246	168560	.	+	0	ID=cds129;Parent=gene159;Dbxref=Genbank:WP_012220944.1;Name=WP_012220944.1;gbkey=CDS;product=50S ribosomal protein L21;protein_id=WP_012220944.1;transl_table=11
+NC_010118.1	RefSeq	gene	168566	168820	.	+	.	ID=gene160;Name=SMGWSS_RS00810;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00810;old_locus_tag=SMGWSS_167
+NC_010118.1	Protein Homology	CDS	168566	168820	.	+	0	ID=cds130;Parent=gene160;Dbxref=Genbank:WP_007743953.1;Name=WP_007743953.1;gbkey=CDS;product=50S ribosomal protein L27;protein_id=WP_007743953.1;transl_table=11
+NC_010118.1	RefSeq	gene	168833	168906	.	+	.	ID=gene161;Name=SMGWSS_RS00815;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00815;old_locus_tag=SMGWSS_168
+NC_010118.1	tRNAscan-SE	tRNA	168833	168906	.	+	.	ID=rna28;Parent=gene161;anticodon=(pos:168867..168869);gbkey=tRNA;product=tRNA-Arg
+NC_010118.1	tRNAscan-SE	exon	168833	168906	.	+	.	ID=id30;Parent=rna28;anticodon=(pos:168867..168869);gbkey=tRNA;product=tRNA-Arg
+NC_010118.1	RefSeq	gene	168916	169302	.	+	.	ID=gene162;Name=ssrA;gbkey=Gene;gene=ssrA;gene_biotype=misc_RNA;locus_tag=SMGWSS_RS00005
+NC_010118.1	RefSeq	transcript	168916	169302	.	+	.	ID=rna29;Parent=gene162;gbkey=misc_RNA;gene=ssrA;product=tmRNA (10Sa RNA)
+NC_010118.1	RefSeq	exon	168916	169302	.	+	.	ID=id31;Parent=rna29;gbkey=misc_RNA;gene=ssrA;product=tmRNA (10Sa RNA)
+NC_010118.1	RefSeq	gene	169323	169649	.	+	.	ID=gene163;Name=SMGWSS_RS00820;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00820;old_locus_tag=SMGWSS_170
+NC_010118.1	Protein Homology	CDS	169323	169649	.	+	0	ID=cds131;Parent=gene163;Dbxref=Genbank:WP_007743954.1;Name=WP_007743954.1;gbkey=CDS;product=30S ribosomal protein S6;protein_id=WP_007743954.1;transl_table=11
+NC_010118.1	RefSeq	gene	169660	170202	.	+	.	ID=gene164;Name=SMGWSS_RS00825;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00825;old_locus_tag=SMGWSS_171
+NC_010118.1	Protein Homology	CDS	169660	170202	.	+	0	ID=cds132;Parent=gene164;Dbxref=Genbank:WP_007743955.1;Name=WP_007743955.1;gbkey=CDS;product=30S ribosomal protein S18;protein_id=WP_007743955.1;transl_table=11
+NC_010118.1	RefSeq	repeat_region	170208	170316	.	+	.	ID=id32;Note=9.9 copies of a 11-mer (AAAGTAAAGGG) tandem repeat;gbkey=repeat_region
+NC_010118.1	RefSeq	gene	170371	170934	.	-	.	ID=gene165;Name=SMGWSS_RS00830;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00830
+NC_010118.1	Protein Homology	CDS	170371	170934	.	-	0	ID=cds133;Parent=gene165;Dbxref=Genbank:WP_041192332.1;Name=WP_041192332.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_041192332.1;transl_table=11
+NC_010118.1	RefSeq	gene	170915	171934	.	-	.	ID=gene166;Name=SMGWSS_RS00835;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00835;old_locus_tag=SMGWSS_173
+NC_010118.1	Protein Homology	CDS	170915	171934	.	-	0	ID=cds134;Parent=gene166;Dbxref=Genbank:WP_041192333.1;Name=WP_041192333.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_041192333.1;transl_table=11
+NC_010118.1	RefSeq	gene	171931	172821	.	-	.	ID=gene167;Name=SMGWSS_RS00840;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00840;old_locus_tag=SMGWSS_174
+NC_010118.1	Protein Homology	CDS	171931	172821	.	-	0	ID=cds135;Parent=gene167;Dbxref=Genbank:WP_012220941.1;Name=WP_012220941.1;gbkey=CDS;product=4-hydroxy-tetrahydrodipicolinate synthase;protein_id=WP_012220941.1;transl_table=11
+NC_010118.1	RefSeq	gene	172885	173088	.	+	.	ID=gene168;Name=SMGWSS_RS00845;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00845;old_locus_tag=SMGWSS_175
+NC_010118.1	Protein Homology	CDS	172885	173088	.	+	0	ID=cds136;Parent=gene168;Dbxref=Genbank:WP_012220940.1;Name=WP_012220940.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_012220940.1;transl_table=11
+NC_010118.1	RefSeq	gene	173069	173929	.	+	.	ID=gene169;Name=SMGWSS_RS00850;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00850
+NC_010118.1	Protein Homology	CDS	173069	173929	.	+	0	ID=cds137;Parent=gene169;Dbxref=Genbank:WP_041192334.1;Name=WP_041192334.1;gbkey=CDS;product=peptide chain release factor 2;protein_id=WP_041192334.1;transl_table=11
+NC_010118.1	RefSeq	gene	173965	174690	.	+	.	ID=gene170;Name=SMGWSS_RS00855;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00855;old_locus_tag=SMGWSS_177
+NC_010118.1	Protein Homology	CDS	173965	174690	.	+	0	ID=cds138;Parent=gene170;Dbxref=Genbank:WP_012220938.1;Name=WP_012220938.1;gbkey=CDS;product=dihydrodipicolinate reductase;protein_id=WP_012220938.1;transl_table=11
+NC_010118.1	RefSeq	gene	174717	176153	.	+	.	ID=gene171;Name=SMGWSS_RS00860;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00860;old_locus_tag=SMGWSS_178
+NC_010118.1	Protein Homology	CDS	174717	176153	.	+	0	ID=cds139;Parent=gene171;Dbxref=Genbank:WP_012220937.1;Name=WP_012220937.1;gbkey=CDS;product=signal peptidase I;protein_id=WP_012220937.1;transl_table=11
+NC_010118.1	RefSeq	gene	176150	176344	.	+	.	ID=gene172;Name=SMGWSS_RS00865;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00865;old_locus_tag=SMGWSS_179
+NC_010118.1	Protein Homology	CDS	176150	176344	.	+	0	ID=cds140;Parent=gene172;Dbxref=Genbank:WP_012220936.1;Name=WP_012220936.1;gbkey=CDS;product=30S ribosomal protein S21;protein_id=WP_012220936.1;transl_table=11
+NC_010118.1	RefSeq	gene	176356	177132	.	+	.	ID=gene173;Name=aroE;gbkey=Gene;gene=aroE;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00870;old_locus_tag=SMGWSS_180
+NC_010118.1	Protein Homology	CDS	176356	177132	.	+	0	ID=cds141;Parent=gene173;Dbxref=Genbank:WP_012220935.1;Name=WP_012220935.1;Note=AroE%3B catalyzes the conversion of shikimate to 3-dehydroshikimate;gbkey=CDS;gene=aroE;product=shikimate 5-dehydrogenase;protein_id=WP_012220935.1;transl_table=11
+NC_010118.1	RefSeq	gene	177108	178091	.	-	.	ID=gene174;Name=SMGWSS_RS00875;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00875;old_locus_tag=SMGWSS_181
+NC_010118.1	Protein Homology	CDS	177108	178091	.	-	0	ID=cds142;Parent=gene174;Dbxref=Genbank:WP_012220934.1;Name=WP_012220934.1;gbkey=CDS;product=GTPase Obg;protein_id=WP_012220934.1;transl_table=11
+NC_010118.1	RefSeq	gene	178093	179490	.	-	.	ID=gene175;Name=SMGWSS_RS00880;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00880;old_locus_tag=SMGWSS_182
+NC_010118.1	Protein Homology	CDS	178093	179490	.	-	0	ID=cds143;Parent=gene175;Dbxref=Genbank:WP_007743889.1;Name=WP_007743889.1;gbkey=CDS;product=dihydrolipoyl dehydrogenase;protein_id=WP_007743889.1;transl_table=11
+NC_010118.1	RefSeq	gene	179520	179609	.	-	.	ID=gene176;Name=SMGWSS_RS00885;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00885;old_locus_tag=SMGWSS_183
+NC_010118.1	tRNAscan-SE	tRNA	179520	179609	.	-	.	ID=rna30;Parent=gene176;anticodon=(pos:complement(179573..179575));gbkey=tRNA;product=tRNA-Leu
+NC_010118.1	tRNAscan-SE	exon	179520	179609	.	-	.	ID=id33;Parent=rna30;anticodon=(pos:complement(179573..179575));gbkey=tRNA;product=tRNA-Leu
+NC_010118.1	RefSeq	gene	179620	179997	.	-	.	ID=gene177;Name=SMGWSS_RS00890;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00890;old_locus_tag=SMGWSS_184
+NC_010118.1	Protein Homology	CDS	179620	179997	.	-	0	ID=cds144;Parent=gene177;Dbxref=Genbank:WP_007743891.1;Name=WP_007743891.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_007743891.1;transl_table=11
+NC_010118.1	RefSeq	gene	180036	180109	.	+	.	ID=gene178;Name=SMGWSS_RS00895;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00895;old_locus_tag=SMGWSS_185
+NC_010118.1	tRNAscan-SE	tRNA	180036	180109	.	+	.	ID=rna31;Parent=gene178;anticodon=(pos:180070..180072);gbkey=tRNA;product=tRNA-Met
+NC_010118.1	tRNAscan-SE	exon	180036	180109	.	+	.	ID=id34;Parent=rna31;anticodon=(pos:180070..180072);gbkey=tRNA;product=tRNA-Met
+NC_010118.1	RefSeq	gene	180132	182846	.	+	.	ID=gene179;Name=SMGWSS_RS00900;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00900;old_locus_tag=SMGWSS_186
+NC_010118.1	Protein Homology	CDS	180132	182846	.	+	0	ID=cds145;Parent=gene179;Dbxref=Genbank:WP_012220933.1;Name=WP_012220933.1;gbkey=CDS;product=2-oxoglutarate dehydrogenase E1;protein_id=WP_012220933.1;transl_table=11
+NC_010118.1	RefSeq	gene	182851	183996	.	+	.	ID=gene180;Name=SMGWSS_RS00905;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00905;old_locus_tag=SMGWSS_187
+NC_010118.1	Protein Homology	CDS	182851	183996	.	+	0	ID=cds146;Parent=gene180;Dbxref=Genbank:WP_012220932.1;Name=WP_012220932.1;gbkey=CDS;product=2-oxoglutarate dehydrogenase E2;protein_id=WP_012220932.1;transl_table=11
+NC_010118.1	RefSeq	gene	184005	184760	.	+	.	ID=gene181;Name=SMGWSS_RS00910;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00910;old_locus_tag=SMGWSS_188
+NC_010118.1	Protein Homology	CDS	184005	184760	.	+	0	ID=cds147;Parent=gene181;Dbxref=Genbank:WP_007743856.1;Name=WP_007743856.1;gbkey=CDS;product=preprotein translocase subunit TatC;protein_id=WP_007743856.1;transl_table=11
+NC_010118.1	RefSeq	gene	184757	185197	.	-	.	ID=gene182;Name=SMGWSS_RS00915;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00915;old_locus_tag=SMGWSS_189
+NC_010118.1	Protein Homology	CDS	184757	185197	.	-	0	ID=cds148;Parent=gene182;Dbxref=Genbank:WP_012220931.1;Name=WP_012220931.1;gbkey=CDS;product=single-stranded DNA-binding protein;protein_id=WP_012220931.1;transl_table=11
+NC_010118.1	RefSeq	gene	185210	185527	.	+	.	ID=gene183;Name=SMGWSS_RS00920;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00920;old_locus_tag=SMGWSS_190
+NC_010118.1	Protein Homology	CDS	185210	185527	.	+	0	ID=cds149;Parent=gene183;Dbxref=Genbank:WP_012220930.1;Name=WP_012220930.1;gbkey=CDS;product=metal-sulfur cluster biosynthetic protein;protein_id=WP_012220930.1;transl_table=11
+NC_010118.1	RefSeq	gene	185600	185998	.	+	.	ID=gene184;Name=SMGWSS_RS00925;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00925;old_locus_tag=SMGWSS_191
+NC_010118.1	Protein Homology	CDS	185600	185998	.	+	0	ID=cds150;Parent=gene184;Dbxref=Genbank:WP_041192349.1;Name=WP_041192349.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_041192349.1;transl_table=11
+NC_010118.1	RefSeq	gene	186137	187768	.	-	.	ID=gene185;Name=groEL;gbkey=Gene;gene=groEL;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00930;old_locus_tag=SMGWSS_192
+NC_010118.1	Protein Homology	CDS	186137	187768	.	-	0	ID=cds151;Parent=gene185;Dbxref=Genbank:WP_007743854.1;Name=WP_007743854.1;Note=60 kDa chaperone family%3B promotes refolding of misfolded polypeptides especially under stressful conditions%3B forms two stacked rings of heptamers to form a barrel-shaped 14mer%3B ends can be capped by GroES%3B misfolded proteins enter the barrel where they are refolded when GroES binds%3B many bacteria have multiple copies of the groEL gene which are active under different environmental conditions%3B the B.japonicum protein in this cluster is expressed constitutively%3B in Rhodobacter%2C Corynebacterium and Rhizobium this protein is essential for growth;gbkey=CDS;gene=groEL;product=molecular chaperone GroEL;protein_id=WP_007743854.1;transl_table=11
+NC_010118.1	RefSeq	gene	187777	188055	.	-	.	ID=gene186;Name=SMGWSS_RS00935;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00935;old_locus_tag=SMGWSS_193
+NC_010118.1	Protein Homology	CDS	187777	188055	.	-	0	ID=cds152;Parent=gene186;Dbxref=Genbank:WP_012220928.1;Name=WP_012220928.1;gbkey=CDS;product=molecular chaperone GroES;protein_id=WP_012220928.1;transl_table=11
+NC_010118.1	RefSeq	gene	188293	189654	.	-	.	ID=gene187;Name=SMGWSS_RS00940;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00940;old_locus_tag=SMGWSS_194
+NC_010118.1	Protein Homology	CDS	188293	189654	.	-	0	ID=cds153;Parent=gene187;Dbxref=Genbank:WP_012220927.1;Name=WP_012220927.1;Note=catalyzes the formation of 2-methylthio-N6-(dimethylallyl)adenosine (ms(2)i(6)A) at position 37 in tRNAs that read codons beginning with uridine from N6-(dimethylallyl)adenosine (i(6)A);gbkey=CDS;product=tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase;protein_id=WP_012220927.1;transl_table=11
+NC_010118.1	RefSeq	gene	189742	191148	.	+	.	ID=gene188;Name=SMGWSS_RS00945;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00945;old_locus_tag=SMGWSS_195
+NC_010118.1	Protein Homology	CDS	189742	191148	.	+	0	ID=cds154;Parent=gene188;Dbxref=Genbank:WP_041192350.1;Name=WP_041192350.1;gbkey=CDS;product=Fe-S cluster assembly protein SufB;protein_id=WP_041192350.1;transl_table=11
+NC_010118.1	RefSeq	gene	191168	191908	.	+	.	ID=gene189;Name=sufC;gbkey=Gene;gene=sufC;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00950;old_locus_tag=SMGWSS_196
+NC_010118.1	Protein Homology	CDS	191168	191908	.	+	0	ID=cds155;Parent=gene189;Dbxref=Genbank:WP_012220925.1;Name=WP_012220925.1;Note=part of SUF system involved in inserting iron-sulfur clusters into proteins%3B in Escherichia coli this protein forms a complex with SufBD%3B the SufBCD complex stimulates the cysteine desulfurase SufS in conjunction with SufE;gbkey=CDS;gene=sufC;product=Fe-S cluster assembly ATPase SufC;protein_id=WP_012220925.1;transl_table=11
+NC_010118.1	RefSeq	gene	191916	193217	.	+	.	ID=gene190;Name=SMGWSS_RS00955;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00955;old_locus_tag=SMGWSS_197
+NC_010118.1	Protein Homology	CDS	191916	193217	.	+	0	ID=cds156;Parent=gene190;Dbxref=Genbank:WP_012220924.1;Name=WP_012220924.1;gbkey=CDS;product=Fe-S cluster assembly protein SufD;protein_id=WP_012220924.1;transl_table=11
+NC_010118.1	RefSeq	gene	193221	194447	.	+	.	ID=gene191;Name=SMGWSS_RS00960;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00960;old_locus_tag=SMGWSS_198
+NC_010118.1	Protein Homology	CDS	193221	194447	.	+	0	ID=cds157;Parent=gene191;Dbxref=Genbank:WP_012220923.1;Name=WP_012220923.1;gbkey=CDS;product=cysteine desulfurase;protein_id=WP_012220923.1;transl_table=11
+NC_010118.1	RefSeq	gene	194509	196005	.	+	.	ID=gene192;Name=SMGWSS_RS00965;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00965;old_locus_tag=SMGWSS_199;partial=true;start_range=.,194509
+NC_010118.1	Protein Homology	CDS	194509	196005	.	+	0	ID=cds158;Parent=gene192;Dbxref=Genbank:WP_041192351.1;Name=WP_041192351.1;exception=unextendable partial coding region;gbkey=CDS;partial=true;product=translation initiation factor IF-2;protein_id=WP_041192351.1;start_range=.,194509;transl_table=11
+NC_010118.1	RefSeq	gene	196009	197079	.	-	.	ID=gene193;Name=SMGWSS_RS00970;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00970;old_locus_tag=SMGWSS_200
+NC_010118.1	Protein Homology	CDS	196009	197079	.	-	0	ID=cds159;Parent=gene193;Dbxref=Genbank:WP_012220921.1;Name=WP_012220921.1;gbkey=CDS;product=cytochrome C4;protein_id=WP_012220921.1;transl_table=11
+NC_010118.1	RefSeq	gene	197097	197918	.	-	.	ID=gene194;Name=SMGWSS_RS00975;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00975;old_locus_tag=SMGWSS_201
+NC_010118.1	Protein Homology	CDS	197097	197918	.	-	0	ID=cds160;Parent=gene194;Dbxref=Genbank:WP_012220920.1;Name=WP_012220920.1;gbkey=CDS;product=prephenate dehydratase;protein_id=WP_012220920.1;transl_table=11
+NC_010118.1	RefSeq	gene	197872	198894	.	-	.	ID=gene195;Name=SMGWSS_RS00980;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00980;old_locus_tag=SMGWSS_202
+NC_010118.1	Protein Homology	CDS	197872	198894	.	-	0	ID=cds161;Parent=gene195;Dbxref=Genbank:WP_012220919.1;Name=WP_012220919.1;gbkey=CDS;product=aspartate-semialdehyde dehydrogenase;protein_id=WP_012220919.1;transl_table=11
+NC_010118.1	RefSeq	gene	198927	199166	.	-	.	ID=gene196;Name=SMGWSS_RS00985;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00985;old_locus_tag=SMGWSS_203
+NC_010118.1	Protein Homology	CDS	198927	199166	.	-	0	ID=cds162;Parent=gene196;Dbxref=Genbank:WP_007743861.1;Name=WP_007743861.1;gbkey=CDS;product=30S ribosomal protein S20;protein_id=WP_007743861.1;transl_table=11
+NC_010118.1	RefSeq	gene	199184	199255	.	-	.	ID=gene197;Name=SMGWSS_RS00990;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS00990;old_locus_tag=SMGWSS_204
+NC_010118.1	tRNAscan-SE	tRNA	199184	199255	.	-	.	ID=rna32;Parent=gene197;anticodon=(pos:complement(199220..199222));gbkey=tRNA;product=tRNA-Glu
+NC_010118.1	tRNAscan-SE	exon	199184	199255	.	-	.	ID=id35;Parent=rna32;anticodon=(pos:complement(199220..199222));gbkey=tRNA;product=tRNA-Glu
+NC_010118.1	RefSeq	gene	199256	200497	.	-	.	ID=gene198;Name=SMGWSS_RS00995;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS00995;old_locus_tag=SMGWSS_205
+NC_010118.1	Protein Homology	CDS	199256	200497	.	-	0	ID=cds163;Parent=gene198;Dbxref=Genbank:WP_007743863.1;Name=WP_007743863.1;gbkey=CDS;product=3-phosphoshikimate 1-carboxyvinyltransferase;protein_id=WP_007743863.1;transl_table=11
+NC_010118.1	RefSeq	gene	200517	200855	.	-	.	ID=gene199;Name=SMGWSS_RS01000;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01000;old_locus_tag=SMGWSS_206
+NC_010118.1	Protein Homology	CDS	200517	200855	.	-	0	ID=cds164;Parent=gene199;Dbxref=Genbank:WP_007743865.1;Name=WP_007743865.1;gbkey=CDS;product=30S ribosomal protein S16;protein_id=WP_007743865.1;transl_table=11
+NC_010118.1	RefSeq	gene	200890	200960	.	-	.	ID=gene200;Name=SMGWSS_RS01005;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS01005;old_locus_tag=SMGWSS_207
+NC_010118.1	tRNAscan-SE	tRNA	200890	200960	.	-	.	ID=rna33;Parent=gene200;anticodon=(pos:complement(200926..200928));gbkey=tRNA;product=tRNA-Gln
+NC_010118.1	tRNAscan-SE	exon	200890	200960	.	-	.	ID=id36;Parent=rna33;anticodon=(pos:complement(200926..200928));gbkey=tRNA;product=tRNA-Gln
+NC_010118.1	RefSeq	gene	200973	202931	.	-	.	ID=gene201;Name=gyrB;gbkey=Gene;gene=gyrB;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01010;old_locus_tag=SMGWSS_208
+NC_010118.1	Protein Homology	CDS	200973	202931	.	-	0	ID=cds165;Parent=gene201;Dbxref=Genbank:WP_041192335.1;Name=WP_041192335.1;Note=negatively supercoils closed circular double-stranded DNA;gbkey=CDS;gene=gyrB;product=DNA gyrase subunit B;protein_id=WP_041192335.1;transl_table=11
+NC_010118.1	RefSeq	gene	202973	203611	.	-	.	ID=gene202;Name=SMGWSS_RS01015;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01015;old_locus_tag=SMGWSS_209
+NC_010118.1	Protein Homology	CDS	202973	203611	.	-	0	ID=cds166;Parent=gene202;Dbxref=Genbank:WP_012220917.1;Name=WP_012220917.1;gbkey=CDS;product=ribosomal RNA small subunit methyltransferase G;protein_id=WP_012220917.1;transl_table=11
+NC_010118.1	RefSeq	gene	203655	204836	.	+	.	ID=gene203;Name=SMGWSS_RS01020;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01020;old_locus_tag=SMGWSS_210
+NC_010118.1	Protein Homology	CDS	203655	204836	.	+	0	ID=cds167;Parent=gene203;Dbxref=Genbank:WP_007743913.1;Name=WP_007743913.1;gbkey=CDS;product=aspartate aminotransferase;protein_id=WP_007743913.1;transl_table=11
+NC_010118.1	RefSeq	gene	204882	205157	.	+	.	ID=gene204;Name=SMGWSS_RS01025;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01025;old_locus_tag=SMGWSS_211
+NC_010118.1	Protein Homology	CDS	204882	205157	.	+	0	ID=cds168;Parent=gene204;Dbxref=Genbank:WP_007743914.1;Name=WP_007743914.1;gbkey=CDS;product=50S ribosomal protein L32;protein_id=WP_007743914.1;transl_table=11
+NC_010118.1	RefSeq	gene	205154	206131	.	-	.	ID=gene205;Name=SMGWSS_RS01030;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01030;old_locus_tag=SMGWSS_212
+NC_010118.1	Protein Homology	CDS	205154	206131	.	-	0	ID=cds169;Parent=gene205;Dbxref=Genbank:WP_007743915.1;Name=WP_007743915.1;gbkey=CDS;product=pyruvate dehydrogenase subunit beta;protein_id=WP_007743915.1;transl_table=11
+NC_010118.1	RefSeq	gene	206278	206526	.	+	.	ID=gene206;Name=SMGWSS_RS01035;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01035
+NC_010118.1	Protein Homology	CDS	206278	206526	.	+	0	ID=cds170;Parent=gene206;Dbxref=Genbank:WP_041192336.1;Name=WP_041192336.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_041192336.1;transl_table=11
+NC_010118.1	RefSeq	repeat_region	206595	206762	.	+	.	ID=id37;Note=6.2 copies of a 27-mer (TACTTATGTAAGTAGGTAGCGTAACGC) tandem repeat;gbkey=repeat_region
+NC_010118.1	RefSeq	gene	206791	207633	.	-	.	ID=gene207;Name=SMGWSS_RS01040;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01040
+NC_010118.1	Protein Homology	CDS	206791	207633	.	-	0	ID=cds171;Parent=gene207;Dbxref=Genbank:WP_041192352.1;Name=WP_041192352.1;gbkey=CDS;product=RNA polymerase sigma factor RpoD;protein_id=WP_041192352.1;transl_table=11
+NC_010118.1	RefSeq	gene	207843	210029	.	-	.	ID=gene208;Name=SMGWSS_RS01045;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01045;old_locus_tag=SMGWSS_214
+NC_010118.1	Protein Homology	CDS	207843	210029	.	-	0	ID=cds172;Parent=gene208;Dbxref=Genbank:WP_012220914.1;Name=WP_012220914.1;gbkey=CDS;product=polyribonucleotide nucleotidyltransferase;protein_id=WP_012220914.1;transl_table=11
+NC_010118.1	RefSeq	gene	210045	210281	.	-	.	ID=gene209;Name=SMGWSS_RS01050;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01050;old_locus_tag=SMGWSS_215
+NC_010118.1	Protein Homology	CDS	210045	210281	.	-	0	ID=cds173;Parent=gene209;Dbxref=Genbank:WP_007743976.1;Name=WP_007743976.1;gbkey=CDS;product=30S ribosomal protein S15;protein_id=WP_007743976.1;transl_table=11
+NC_010118.1	RefSeq	gene	210291	211019	.	-	.	ID=gene210;Name=SMGWSS_RS01055;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01055;old_locus_tag=SMGWSS_216
+NC_010118.1	Protein Homology	CDS	210291	211019	.	-	0	ID=cds174;Parent=gene210;Dbxref=Genbank:WP_007743977.1;Name=WP_007743977.1;gbkey=CDS;product=ubiquinone biosynthesis methyltransferase UbiE;protein_id=WP_007743977.1;transl_table=11
+NC_010118.1	RefSeq	gene	211069	211317	.	+	.	ID=gene211;Name=SMGWSS_RS01060;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01060
+NC_010118.1	Protein Homology	CDS	211069	211317	.	+	0	ID=cds175;Parent=gene211;Dbxref=Genbank:WP_007743978.1;Name=WP_007743978.1;gbkey=CDS;product=50S ribosomal protein L31;protein_id=WP_007743978.1;transl_table=11
+NC_010118.1	RefSeq	gene	211388	211783	.	+	.	ID=gene212;Name=SMGWSS_RS01065;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01065;old_locus_tag=SMGWSS_218
+NC_010118.1	Protein Homology	CDS	211388	211783	.	+	0	ID=cds176;Parent=gene212;Dbxref=Genbank:WP_007743979.1;Name=WP_007743979.1;gbkey=CDS;product=30S ribosomal protein S12;protein_id=WP_007743979.1;transl_table=11
+NC_010118.1	RefSeq	gene	211780	212244	.	+	.	ID=gene213;Name=SMGWSS_RS01070;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01070;old_locus_tag=SMGWSS_219
+NC_010118.1	Protein Homology	CDS	211780	212244	.	+	0	ID=cds177;Parent=gene213;Dbxref=Genbank:WP_012220912.1;Name=WP_012220912.1;gbkey=CDS;product=30S ribosomal protein S7;protein_id=WP_012220912.1;transl_table=11
+NC_010118.1	RefSeq	gene	212258	214339	.	+	.	ID=gene214;Name=fusA;gbkey=Gene;gene=fusA;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01075;old_locus_tag=SMGWSS_220
+NC_010118.1	Protein Homology	CDS	212258	214339	.	+	0	ID=cds178;Parent=gene214;Dbxref=Genbank:WP_007743760.1;Name=WP_007743760.1;Note=EF-G%3B promotes GTP-dependent translocation of the ribosome during translation%3B many organisms have multiple copies of this gene;gbkey=CDS;gene=fusA;product=elongation factor G;protein_id=WP_007743760.1;transl_table=11
+NC_010118.1	RefSeq	gene	214347	214646	.	+	.	ID=gene215;Name=SMGWSS_RS01080;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01080;old_locus_tag=SMGWSS_221
+NC_010118.1	Protein Homology	CDS	214347	214646	.	+	0	ID=cds179;Parent=gene215;Dbxref=Genbank:WP_007743758.1;Name=WP_007743758.1;gbkey=CDS;product=30S ribosomal protein S10;protein_id=WP_007743758.1;transl_table=11
+NC_010118.1	RefSeq	gene	214652	215272	.	+	.	ID=gene216;Name=SMGWSS_RS01085;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01085;old_locus_tag=SMGWSS_222
+NC_010118.1	Protein Homology	CDS	214652	215272	.	+	0	ID=cds180;Parent=gene216;Dbxref=Genbank:WP_007743756.1;Name=WP_007743756.1;gbkey=CDS;product=50S ribosomal protein L3;protein_id=WP_007743756.1;transl_table=11
+NC_010118.1	RefSeq	gene	215269	215892	.	+	.	ID=gene217;Name=SMGWSS_RS01090;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01090;old_locus_tag=SMGWSS_223
+NC_010118.1	Protein Homology	CDS	215269	215892	.	+	0	ID=cds181;Parent=gene217;Dbxref=Genbank:WP_012220910.1;Name=WP_012220910.1;gbkey=CDS;product=50S ribosomal protein L4;protein_id=WP_012220910.1;transl_table=11
+NC_010118.1	RefSeq	gene	215895	216125	.	+	.	ID=gene218;Name=SMGWSS_RS01095;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01095;old_locus_tag=SMGWSS_224
+NC_010118.1	Protein Homology	CDS	215895	216125	.	+	0	ID=cds182;Parent=gene218;Dbxref=Genbank:WP_012220909.1;Name=WP_012220909.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_012220909.1;transl_table=11
+NC_010118.1	RefSeq	gene	216116	216931	.	+	.	ID=gene219;Name=rplB;gbkey=Gene;gene=rplB;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01100;old_locus_tag=SMGWSS_225
+NC_010118.1	Protein Homology	CDS	216116	216931	.	+	0	ID=cds183;Parent=gene219;Dbxref=Genbank:WP_007743749.1;Name=WP_007743749.1;Note=one of the primary rRNA-binding proteins%3B required for association of the 30S and 50S subunits to form the 70S ribosome%2C for tRNA binding and peptide bond formation;gbkey=CDS;gene=rplB;product=50S ribosomal protein L2;protein_id=WP_007743749.1;transl_table=11
+NC_010118.1	RefSeq	gene	216939	217220	.	+	.	ID=gene220;Name=SMGWSS_RS01105;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01105;old_locus_tag=SMGWSS_226
+NC_010118.1	Protein Homology	CDS	216939	217220	.	+	0	ID=cds184;Parent=gene220;Dbxref=Genbank:WP_007743748.1;Name=WP_007743748.1;gbkey=CDS;product=30S ribosomal protein S19;protein_id=WP_007743748.1;transl_table=11
+NC_010118.1	RefSeq	gene	217228	217632	.	+	.	ID=gene221;Name=SMGWSS_RS01110;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01110;old_locus_tag=SMGWSS_227
+NC_010118.1	Protein Homology	CDS	217228	217632	.	+	0	ID=cds185;Parent=gene221;Dbxref=Genbank:WP_007743747.1;Name=WP_007743747.1;gbkey=CDS;product=50S ribosomal protein L22;protein_id=WP_007743747.1;transl_table=11
+NC_010118.1	RefSeq	gene	217622	218302	.	+	.	ID=gene222;Name=SMGWSS_RS01115;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01115;old_locus_tag=SMGWSS_228
+NC_010118.1	Protein Homology	CDS	217622	218302	.	+	0	ID=cds186;Parent=gene222;Dbxref=Genbank:WP_007743746.1;Name=WP_007743746.1;gbkey=CDS;product=30S ribosomal protein S3;protein_id=WP_007743746.1;transl_table=11
+NC_010118.1	RefSeq	gene	218321	218731	.	+	.	ID=gene223;Name=SMGWSS_RS01120;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01120;old_locus_tag=SMGWSS_229
+NC_010118.1	Protein Homology	CDS	218321	218731	.	+	0	ID=cds187;Parent=gene223;Dbxref=Genbank:WP_012220908.1;Name=WP_012220908.1;gbkey=CDS;product=50S ribosomal protein L16;protein_id=WP_012220908.1;transl_table=11
+NC_010118.1	RefSeq	gene	218724	218978	.	+	.	ID=gene224;Name=SMGWSS_RS01125;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01125;old_locus_tag=SMGWSS_230
+NC_010118.1	Protein Homology	CDS	218724	218978	.	+	0	ID=cds188;Parent=gene224;Dbxref=Genbank:WP_007743743.1;Name=WP_007743743.1;gbkey=CDS;product=30S ribosomal protein S17;protein_id=WP_007743743.1;transl_table=11
+NC_010118.1	RefSeq	gene	218982	219344	.	+	.	ID=gene225;Name=SMGWSS_RS01130;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01130;old_locus_tag=SMGWSS_231
+NC_010118.1	Protein Homology	CDS	218982	219344	.	+	0	ID=cds189;Parent=gene225;Dbxref=Genbank:WP_007743742.1;Name=WP_007743742.1;gbkey=CDS;product=50S ribosomal protein L14;protein_id=WP_007743742.1;transl_table=11
+NC_010118.1	RefSeq	repeat_region	219356	219626	.	+	.	ID=id38;Note=11.8 copies of a 23-mer (TAAAACTAAAGTAACAATAAAAT) tandem repeat;gbkey=repeat_region
+NC_010118.1	RefSeq	gene	219625	220185	.	+	.	ID=gene226;Name=SMGWSS_RS01135;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01135;old_locus_tag=SMGWSS_232
+NC_010118.1	Protein Homology	CDS	219625	220185	.	+	0	ID=cds190;Parent=gene226;Dbxref=Genbank:WP_007743741.1;Name=WP_007743741.1;gbkey=CDS;product=50S ribosomal protein L5;protein_id=WP_007743741.1;transl_table=11
+NC_010118.1	RefSeq	gene	220178	220447	.	+	.	ID=gene227;Name=SMGWSS_RS01140;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01140;old_locus_tag=SMGWSS_233
+NC_010118.1	Protein Homology	CDS	220178	220447	.	+	0	ID=cds191;Parent=gene227;Dbxref=Genbank:WP_007743740.1;Name=WP_007743740.1;gbkey=CDS;product=30S ribosomal protein S14;protein_id=WP_007743740.1;transl_table=11
+NC_010118.1	RefSeq	gene	220450	220851	.	+	.	ID=gene228;Name=SMGWSS_RS01145;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01145;old_locus_tag=SMGWSS_234
+NC_010118.1	Protein Homology	CDS	220450	220851	.	+	0	ID=cds192;Parent=gene228;Dbxref=Genbank:WP_007743739.1;Name=WP_007743739.1;gbkey=CDS;product=30S ribosomal protein S8;protein_id=WP_007743739.1;transl_table=11
+NC_010118.1	RefSeq	gene	220864	221412	.	+	.	ID=gene229;Name=SMGWSS_RS01150;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01150;old_locus_tag=SMGWSS_235
+NC_010118.1	Protein Homology	CDS	220864	221412	.	+	0	ID=cds193;Parent=gene229;Dbxref=Genbank:WP_007743738.1;Name=WP_007743738.1;gbkey=CDS;product=50S ribosomal protein L6;protein_id=WP_007743738.1;transl_table=11
+NC_010118.1	RefSeq	gene	221419	221769	.	+	.	ID=gene230;Name=SMGWSS_RS01155;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01155;old_locus_tag=SMGWSS_236
+NC_010118.1	Protein Homology	CDS	221419	221769	.	+	0	ID=cds194;Parent=gene230;Dbxref=Genbank:WP_007743736.1;Name=WP_007743736.1;gbkey=CDS;product=50S ribosomal protein L18;protein_id=WP_007743736.1;transl_table=11
+NC_010118.1	RefSeq	gene	221782	222297	.	+	.	ID=gene231;Name=SMGWSS_RS01160;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01160;old_locus_tag=SMGWSS_237
+NC_010118.1	Protein Homology	CDS	221782	222297	.	+	0	ID=cds195;Parent=gene231;Dbxref=Genbank:WP_007743735.1;Name=WP_007743735.1;gbkey=CDS;product=30S ribosomal protein S5;protein_id=WP_007743735.1;transl_table=11
+NC_010118.1	RefSeq	gene	222330	222749	.	+	.	ID=gene232;Name=SMGWSS_RS01165;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01165;old_locus_tag=SMGWSS_238
+NC_010118.1	Protein Homology	CDS	222330	222749	.	+	0	ID=cds196;Parent=gene232;Dbxref=Genbank:WP_007743734.1;Name=WP_007743734.1;gbkey=CDS;product=50S ribosomal protein L15;protein_id=WP_007743734.1;transl_table=11
+NC_010118.1	RefSeq	gene	222752	224053	.	+	.	ID=gene233;Name=SMGWSS_RS01170;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01170;old_locus_tag=SMGWSS_239
+NC_010118.1	Protein Homology	CDS	222752	224053	.	+	0	ID=cds197;Parent=gene233;Dbxref=Genbank:WP_007743733.1;Name=WP_007743733.1;gbkey=CDS;product=preprotein translocase subunit SecY;protein_id=WP_007743733.1;transl_table=11
+NC_010118.1	RefSeq	gene	224065	224280	.	+	.	ID=gene234;Name=SMGWSS_RS01175;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01175;old_locus_tag=SMGWSS_240
+NC_010118.1	Protein Homology	CDS	224065	224280	.	+	0	ID=cds198;Parent=gene234;Dbxref=Genbank:WP_007743732.1;Name=WP_007743732.1;gbkey=CDS;product=translation initiation factor IF-1;protein_id=WP_007743732.1;transl_table=11
+NC_010118.1	RefSeq	gene	224282	224398	.	+	.	ID=gene235;Name=SMGWSS_RS01180;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01180;old_locus_tag=SMGWSS_241
+NC_010118.1	Protein Homology	CDS	224282	224398	.	+	0	ID=cds199;Parent=gene235;Dbxref=Genbank:WP_012220907.1;Name=WP_012220907.1;gbkey=CDS;product=50S ribosomal protein L36;protein_id=WP_012220907.1;transl_table=11
+NC_010118.1	RefSeq	gene	224398	224778	.	+	.	ID=gene236;Name=SMGWSS_RS01185;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01185;old_locus_tag=SMGWSS_242
+NC_010118.1	Protein Homology	CDS	224398	224778	.	+	0	ID=cds200;Parent=gene236;Dbxref=Genbank:WP_007743726.1;Name=WP_007743726.1;gbkey=CDS;product=30S ribosomal protein S13;protein_id=WP_007743726.1;transl_table=11
+NC_010118.1	RefSeq	gene	224779	225165	.	+	.	ID=gene237;Name=SMGWSS_RS01190;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01190;old_locus_tag=SMGWSS_243
+NC_010118.1	Protein Homology	CDS	224779	225165	.	+	0	ID=cds201;Parent=gene237;Dbxref=Genbank:WP_007743724.1;Name=WP_007743724.1;gbkey=CDS;product=30S ribosomal protein S11;protein_id=WP_007743724.1;transl_table=11
+NC_010118.1	RefSeq	gene	225178	225765	.	+	.	ID=gene238;Name=SMGWSS_RS01195;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01195;old_locus_tag=SMGWSS_244
+NC_010118.1	Protein Homology	CDS	225178	225765	.	+	0	ID=cds202;Parent=gene238;Dbxref=Genbank:WP_007743722.1;Name=WP_007743722.1;gbkey=CDS;product=30S ribosomal protein S4;protein_id=WP_007743722.1;transl_table=11
+NC_010118.1	RefSeq	gene	225798	226517	.	+	.	ID=gene239;Name=SMGWSS_RS01200;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01200;old_locus_tag=SMGWSS_245
+NC_010118.1	Protein Homology	CDS	225798	226517	.	+	0	ID=cds203;Parent=gene239;Dbxref=Genbank:WP_012220906.1;Name=WP_012220906.1;gbkey=CDS;product=DNA-directed RNA polymerase subunit alpha;protein_id=WP_012220906.1;transl_table=11
+NC_010118.1	RefSeq	gene	226495	226893	.	+	.	ID=gene240;Name=SMGWSS_RS01205;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01205;old_locus_tag=SMGWSS_246
+NC_010118.1	Protein Homology	CDS	226495	226893	.	+	0	ID=cds204;Parent=gene240;Dbxref=Genbank:WP_007743918.1;Name=WP_007743918.1;gbkey=CDS;product=50S ribosomal protein L17;protein_id=WP_007743918.1;transl_table=11
+NC_010118.1	RefSeq	gene	226860	227645	.	-	.	ID=gene241;Name=SMGWSS_RS01210;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01210;old_locus_tag=SMGWSS_247
+NC_010118.1	Protein Homology	CDS	226860	227645	.	-	0	ID=cds205;Parent=gene241;Dbxref=Genbank:WP_007743931.1;Name=WP_007743931.1;gbkey=CDS;product=diaminopimelate epimerase;protein_id=WP_007743931.1;transl_table=11
+NC_010118.1	RefSeq	gene	227669	228571	.	+	.	ID=gene242;Name=SMGWSS_RS01215;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01215;old_locus_tag=SMGWSS_248
+NC_010118.1	Protein Homology	CDS	227669	228571	.	+	0	ID=cds206;Parent=gene242;Dbxref=Genbank:WP_007743932.1;Name=WP_007743932.1;gbkey=CDS;product=ribosomal RNA small subunit methyltransferase H;protein_id=WP_007743932.1;transl_table=11
+NC_010118.1	RefSeq	gene	228583	228915	.	-	.	ID=gene243;Name=SMGWSS_RS01305;gbkey=Gene;gene_biotype=RNase_P_RNA;locus_tag=SMGWSS_RS01305
+NC_010118.1	cmsearch	ncRNA	228583	228915	.	-	.	ID=rna34;Parent=gene243;gbkey=ncRNA;ncrna_class=RNase_P_RNA;product=bacterial RNase P
+NC_010118.1	cmsearch	exon	228583	228915	.	-	.	ID=id39;Parent=rna34;gbkey=ncRNA;ncrna_class=RNase_P_RNA;product=bacterial RNase P
+NC_010118.1	RefSeq	gene	228923	230164	.	-	.	ID=gene244;Name=SMGWSS_RS01220;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01220;old_locus_tag=SMGWSS_249
+NC_010118.1	Protein Homology	CDS	228923	230164	.	-	0	ID=cds207;Parent=gene244;Dbxref=Genbank:WP_012220905.1;Name=WP_012220905.1;gbkey=CDS;product=1-pyrroline-5-carboxylate dehydrogenase;protein_id=WP_012220905.1;transl_table=11
+NC_010118.1	RefSeq	gene	230211	230399	.	+	.	ID=gene245;Name=SMGWSS_RS01225;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01225;old_locus_tag=SMGWSS_250
+NC_010118.1	GeneMarkS+	CDS	230211	230399	.	+	0	ID=cds208;Parent=gene245;Dbxref=Genbank:WP_012220904.1;Name=WP_012220904.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_012220904.1;transl_table=11
+NC_010118.1	RefSeq	gene	230628	231731	.	-	.	ID=gene246;Name=SMGWSS_RS01230;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01230;old_locus_tag=SMGWSS_251
+NC_010118.1	Protein Homology	CDS	230628	231731	.	-	0	ID=cds209;Parent=gene246;Dbxref=Genbank:WP_012220903.1;Name=WP_012220903.1;gbkey=CDS;product=DNA mismatch repair protein MutL;protein_id=WP_012220903.1;transl_table=11
+NC_010118.1	RefSeq	gene	231763	233103	.	+	.	ID=gene247;Name=SMGWSS_RS01235;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01235;old_locus_tag=SMGWSS_252
+NC_010118.1	Protein Homology	CDS	231763	233103	.	+	0	ID=cds210;Parent=gene247;Dbxref=Genbank:WP_012220902.1;Name=WP_012220902.1;gbkey=CDS;product=argininosuccinate lyase;protein_id=WP_012220902.1;transl_table=11
+NC_010118.1	RefSeq	gene	233101	233174	.	-	.	ID=gene248;Name=SMGWSS_RS01240;gbkey=Gene;gene_biotype=tRNA;locus_tag=SMGWSS_RS01240;old_locus_tag=SMGWSS_253
+NC_010118.1	tRNAscan-SE	tRNA	233101	233174	.	-	.	ID=rna35;Parent=gene248;anticodon=(pos:complement(233138..233140));gbkey=tRNA;product=tRNA-Arg
+NC_010118.1	tRNAscan-SE	exon	233101	233174	.	-	.	ID=id40;Parent=rna35;anticodon=(pos:complement(233138..233140));gbkey=tRNA;product=tRNA-Arg
+NC_010118.1	RefSeq	gene	233236	234234	.	+	.	ID=gene249;Name=SMGWSS_RS01245;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01245;old_locus_tag=SMGWSS_254
+NC_010118.1	Protein Homology	CDS	233236	234234	.	+	0	ID=cds211;Parent=gene249;Dbxref=Genbank:WP_012220901.1;Name=WP_012220901.1;gbkey=CDS;product=pyruvate dehydrogenase E1 subunit alpha;protein_id=WP_012220901.1;transl_table=11
+NC_010118.1	RefSeq	gene	234246	235361	.	+	.	ID=gene250;Name=SMGWSS_RS01250;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01250;old_locus_tag=SMGWSS_255
+NC_010118.1	Protein Homology	CDS	234246	235361	.	+	0	ID=cds212;Parent=gene250;Dbxref=Genbank:WP_007743826.1;Name=WP_007743826.1;gbkey=CDS;product=dihydrolipoamide acyltransferase;protein_id=WP_007743826.1;transl_table=11
+NC_010118.1	RefSeq	gene	235344	236063	.	-	.	ID=gene251;Name=SMGWSS_RS01255;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01255;old_locus_tag=SMGWSS_256
+NC_010118.1	Protein Homology	CDS	235344	236063	.	-	0	ID=cds213;Parent=gene251;Dbxref=Genbank:WP_007743825.1;Name=WP_007743825.1;gbkey=CDS;product=membrane protein;protein_id=WP_007743825.1;transl_table=11
+NC_010118.1	RefSeq	gene	236272	237276	.	+	.	ID=gene252;Name=SMGWSS_RS01260;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01260;old_locus_tag=SMGWSS_257
+NC_010118.1	Protein Homology	CDS	236272	237276	.	+	0	ID=cds214;Parent=gene252;Dbxref=Genbank:WP_007743824.1;Name=WP_007743824.1;gbkey=CDS;product=glyceraldehyde-3-phosphate dehydrogenase;protein_id=WP_007743824.1;transl_table=11
+NC_010118.1	RefSeq	gene	237285	237710	.	-	.	ID=gene253;Name=SMGWSS_RS01265;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01265;old_locus_tag=SMGWSS_258
+NC_010118.1	Protein Homology	CDS	237285	237710	.	-	0	ID=cds215;Parent=gene253;Dbxref=Genbank:WP_012220900.1;Name=WP_012220900.1;gbkey=CDS;product=hypothetical protein;protein_id=WP_012220900.1;transl_table=11
+NC_010118.1	RefSeq	gene	237799	238518	.	+	.	ID=gene254;Name=SMGWSS_RS01270;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01270;old_locus_tag=SMGWSS_259
+NC_010118.1	Protein Homology	CDS	237799	238518	.	+	0	ID=cds216;Parent=gene254;Dbxref=Genbank:WP_007743823.1;Name=WP_007743823.1;gbkey=CDS;product=RNA methyltransferase;protein_id=WP_007743823.1;transl_table=11
+NC_010118.1	RefSeq	gene	238522	239499	.	-	.	ID=gene255;Name=SMGWSS_RS01275;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01275;old_locus_tag=SMGWSS_260
+NC_010118.1	Protein Homology	CDS	238522	239499	.	-	0	ID=cds217;Parent=gene255;Dbxref=Genbank:WP_012220899.1;Name=WP_012220899.1;gbkey=CDS;product=phenylalanine--tRNA ligase subunit alpha;protein_id=WP_012220899.1;transl_table=11
+NC_010118.1	RefSeq	gene	239509	240774	.	-	.	ID=gene256;Name=SMGWSS_RS01280;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01280;old_locus_tag=SMGWSS_261
+NC_010118.1	Protein Homology	CDS	239509	240774	.	-	0	ID=cds218;Parent=gene256;Dbxref=Genbank:WP_012220898.1;Name=WP_012220898.1;Note=catalyzes the formation of 2-oxobutanoate from L-threonine%3B biosynthetic;gbkey=CDS;product=threonine dehydratase;protein_id=WP_012220898.1;transl_table=11
+NC_010118.1	RefSeq	gene	240849	241883	.	-	.	ID=gene257;Name=SMGWSS_RS01285;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01285;old_locus_tag=SMGWSS_262
+NC_010118.1	Protein Homology	CDS	240849	241883	.	-	0	ID=cds219;Parent=gene257;Dbxref=Genbank:WP_007743785.1;Name=WP_007743785.1;gbkey=CDS;product=ketol-acid reductoisomerase;protein_id=WP_007743785.1;transl_table=11
+NC_010118.1	RefSeq	gene	241893	242144	.	-	.	ID=gene258;Name=SMGWSS_RS01290;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01290;old_locus_tag=SMGWSS_263
+NC_010118.1	Protein Homology	CDS	241893	242144	.	-	0	ID=cds220;Parent=gene258;Dbxref=Genbank:WP_007743786.1;Name=WP_007743786.1;gbkey=CDS;product=acetolactate synthase;protein_id=WP_007743786.1;transl_table=11
+NC_010118.1	RefSeq	gene	242149	243849	.	-	.	ID=gene259;Name=SMGWSS_RS01295;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01295;old_locus_tag=SMGWSS_264
+NC_010118.1	Protein Homology	CDS	242149	243849	.	-	0	ID=cds221;Parent=gene259;Dbxref=Genbank:WP_007743787.1;Name=WP_007743787.1;Note=catalyzes the formation of 2-acetolactate from pyruvate%3B also known as acetolactate synthase large subunit;gbkey=CDS;product=acetolactate synthase;protein_id=WP_007743787.1;transl_table=11
+NC_010118.1	RefSeq	gene	243849	245525	.	-	.	ID=gene260;Name=SMGWSS_RS01300;gbkey=Gene;gene_biotype=protein_coding;locus_tag=SMGWSS_RS01300;old_locus_tag=SMGWSS_265
+NC_010118.1	Protein Homology	CDS	243849	245525	.	-	0	ID=cds222;Parent=gene260;Dbxref=Genbank:WP_007743788.1;Name=WP_007743788.1;Note=catalyzes the dehydration of 2%2C3-dihydroxy-3-methylbutanoate to 3-methyl-2-oxobutanoate in valine and isoleucine biosynthesis;gbkey=CDS;product=dihydroxy-acid dehydratase;protein_id=WP_007743788.1;transl_table=11
+###

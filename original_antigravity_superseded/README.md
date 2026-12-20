@@ -1,0 +1,1 @@
+Superseded by audit/fix/REPORT_REVISED.md; withdrawn claims are listed in its section 8. These first-pass files are kept unchanged for provenance (hashes: audit/fix/logs/original_manifest_sha256_archived.txt).

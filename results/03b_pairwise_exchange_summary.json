@@ -1,0 +1,61 @@
+{
+  "n_orthologs": 66,
+  "CAG_GAG": 20,
+  "CAG_GAA": 114,
+  "CAA_GAA": 132,
+  "CAA_GAG": 35,
+  "CAG_CAA": 28,
+  "GAG_GAA": 166,
+  "CAG_to_Glu_frac": 0.17962466487935658,
+  "CAA_to_Glu_frac": 0.09636468551644548,
+  "Fisher_CAG_vs_CAA_to_Glu": {
+    "OR": 2.0531877421627334,
+    "p": 1.1209818881156719e-08
+  },
+  "Fisher_CAG_CAA_vs_GAG_GAA": {
+    "OR": 0.18464946135517,
+    "p": 1.472999589788304e-20
+  },
+  "CAG_partners": {
+    "GAA": 114,
+    "AAA": 77,
+    "AAT": 40,
+    "GAT": 35,
+    "TTA": 31,
+    "CAA": 28,
+    "ATA": 25,
+    "TTT": 21,
+    "GAG": 20,
+    "TCT": 20,
+    "AGT": 19,
+    "ACT": 17
+  },
+  "GAG_partners": {
+    "GAA": 166,
+    "AAA": 108,
+    "AAT": 67,
+    "GAT": 56,
+    "CAA": 35,
+    "TTA": 33,
+    "TCT": 24,
+    "TTT": 23,
+    "ACT": 22,
+    "AGT": 21,
+    "ATA": 21,
+    "AAC": 21
+  },
+  "CAA_partners": {
+    "AAA": 197,
+    "GAA": 132,
+    "AAT": 117,
+    "TTA": 81,
+    "GAT": 69,
+    "ACT": 63,
+    "AGA": 60,
+    "TTT": 53,
+    "TAT": 52,
+    "ATT": 52,
+    "TCT": 48,
+    "AGT": 44
+  }
+}

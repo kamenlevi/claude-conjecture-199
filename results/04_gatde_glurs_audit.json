@@ -1,0 +1,99 @@
+{
+  "GATD": {
+    "ref": "sp|O26802|GATD_METTH",
+    "ref_len": 435,
+    "sukuna_len": 344,
+    "n_clade_orthologs": 1,
+    "conserved_matched": 34,
+    "conserved_total": 91,
+    "conserved_gapped": 8,
+    "windows": [
+      {
+        "window": "N-term connector (1-120)",
+        "ref_len": 120,
+        "coverage_pct": 39.2,
+        "ident_pct": 8.3,
+        "conserved_matched": 7,
+        "conserved_total": 17
+      },
+      {
+        "window": "Glutaminase core (121-end)",
+        "ref_len": 315,
+        "coverage_pct": 87.3,
+        "ident_pct": 20.3,
+        "conserved_matched": 27,
+        "conserved_total": 74
+      }
+    ]
+  },
+  "GATE": {
+    "ref": "sp|O26803|GATE_METTH",
+    "ref_len": 619,
+    "sukuna_len": 527,
+    "n_clade_orthologs": 2,
+    "conserved_matched": 61,
+    "conserved_total": 150,
+    "conserved_gapped": 20,
+    "windows": [
+      {
+        "window": "Cradle/Catalytic (1-300)",
+        "ref_len": 300,
+        "coverage_pct": 85.7,
+        "ident_pct": 29.0,
+        "conserved_matched": 46,
+        "conserved_total": 94
+      },
+      {
+        "window": "Helical/Linker (301-415)",
+        "ref_len": 115,
+        "coverage_pct": 67.8,
+        "ident_pct": 8.7,
+        "conserved_matched": 6,
+        "conserved_total": 35
+      },
+      {
+        "window": "Tail/tRNA-binding (416-end)",
+        "ref_len": 204,
+        "coverage_pct": 76.0,
+        "ident_pct": 13.7,
+        "conserved_matched": 9,
+        "conserved_total": 21
+      }
+    ]
+  },
+  "SYE": {
+    "ref": "sp|O26157|SYE_METTH",
+    "ref_len": 553,
+    "sukuna_len": 437,
+    "n_clade_orthologs": 3,
+    "conserved_matched": 37,
+    "conserved_total": 90,
+    "conserved_gapped": 11,
+    "windows": [
+      {
+        "window": "Catalytic Rossmann (1-250)",
+        "ref_len": 250,
+        "coverage_pct": 89.2,
+        "ident_pct": 18.4,
+        "conserved_matched": 23,
+        "conserved_total": 49
+      },
+      {
+        "window": "Linker/Stem-contact (251-350)",
+        "ref_len": 100,
+        "coverage_pct": 90.0,
+        "ident_pct": 19.0,
+        "conserved_matched": 9,
+        "conserved_total": 21
+      },
+      {
+        "window": "Anticodon-binding C-term (351-end)",
+        "ref_len": 203,
+        "coverage_pct": 54.7,
+        "ident_pct": 9.9,
+        "conserved_matched": 5,
+        "conserved_total": 19
+      }
+    ]
+  }
+}

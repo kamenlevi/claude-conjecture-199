@@ -1,0 +1,64 @@
+{
+  "n_clade_genomes": 4,
+  "n_ortholog_clusters": 66,
+  "TestA_CAG_GAG_vs_CAA_GAA": {
+    "OR": 0.0,
+    "p": 1.0,
+    "cag_gag": [
+      0,
+      214
+    ],
+    "caa_gaa": [
+      9,
+      1531
+    ]
+  },
+  "TestB_CAG_CAA_vs_GAG_GAA": {
+    "OR": 0.0,
+    "p": 0.0011547794390060191,
+    "cag_caa": [
+      0,
+      599
+    ],
+    "gag_gaa": [
+      16,
+      1146
+    ]
+  },
+  "TestC_dir_CAG_to_GAG_vs_CAA_to_GAA": {
+    "OR": 0.0,
+    "p": 1.0,
+    "cag_gag": [
+      0,
+      99
+    ],
+    "caa_gaa": [
+      4,
+      500
+    ]
+  },
+  "TestD_dir_GAG_to_CAG_vs_GAA_to_CAA": {
+    "OR": 0.0,
+    "p": 1.0,
+    "gag_cag": [
+      0,
+      115
+    ],
+    "gaa_caa": [
+      5,
+      1031
+    ]
+  },
+  "TestE_dir_CAG_to_CAA_vs_GAG_to_GAA": {
+    "OR": 0.0,
+    "p": 0.5373831775700935,
+    "cag_caa": [
+      0,
+      99
+    ],
+    "gag_gaa": [
+      1,
+      115
+    ]
+  }
+}

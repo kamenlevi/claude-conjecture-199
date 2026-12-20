@@ -1,0 +1,145 @@
+IQ-TREE single-core version 3.1.4 for MacOS ARM 64-bit built Sep 10 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Kamens-MacBook-Pro.local (SSE4.2, 64 GB RAM)
+Command: iqtree3 -s /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_masked_ac.aln.fna -m GTR+F+G4 -B 1000 -pre /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_unconstrained -redo --quiet
+Seed:    552698 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec 20 17:26:25 2026
+Kernel:  SSE2
+
+NOTE: Consider using the multicore version because your CPU has 18 cores!
+
+Reading alignment file /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_masked_ac.aln.fna ... Fasta format detected
+Reading fasta file: done in 8.91685e-05 secs using 67.29% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.000156879 secs using 56.73% CPU
+WARNING: 3 sites contain only gaps or ambiguous characters.
+Alignment has 22 sequences with 90 columns, 74 distinct patterns
+56 parsimony-informative, 13 singleton sites, 21 constant sites
+                             Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.00136e-05 secs using 59.92% CPU
+   1  clad_AP040136_CUC_0           20.00%    passed     28.14%
+   2  clad_AP040136_UUC_1           12.22%    passed     13.42%
+   3  clad_AP040136_UUG_2            7.78%    failed      0.46%
+   4  clad_ERZ28654971_CUG_3        23.33%    passed     28.40%
+   5  arch_GCA_000008085.1_CUG_4    22.22%    passed     11.29%
+   6  arch_GCA_000402355.1_UUC_5    14.44%    passed     10.05%
+   7  arch_GCA_000402355.1_UUG_6     5.56%    passed     96.75%
+   8  arch_GCA_027068385.1_UUC_7    14.44%    passed     23.15%
+   9  arch_GCA_030055615.1_CUC_8     3.33%    passed     99.89%
+  10  arch_GCA_030055615.1_UUG_9    13.33%    passed     91.35%
+  11  arch_GCA_030055615.1_CUG_10   12.22%    passed     98.27%
+  12  arch_GCF_000017185.1_UUC_11    6.67%    passed     90.49%
+  13  arch_GCF_000017185.1_UUC_12    4.44%    passed     91.59%
+  14  arch_GCF_000017185.1_UUG_13   22.22%    passed     99.86%
+  15  arch_GCF_000091665.1_UUG_14   11.11%    passed     34.34%
+  16  clad_AP040136_UUC_15          21.11%    passed     28.63%
+  17  clad_AP040136_UUG_16          22.22%    failed      0.35%
+  18  arch_GCF_000091665.1_UUC_17   20.00%    passed     18.64%
+  19  arch_GCF_000091665.1_UUG_18   22.22%    passed     19.23%
+  20  arch_GCF_000016525.1_UUG_19   23.33%    passed     93.23%
+  21  arch_GCF_000016525.1_UUC_20   20.00%    passed     71.70%
+  22  arch_GCF_000017185.1_UUC_21   20.00%    passed     80.26%
+****  TOTAL                         15.56%  2 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 4.22001e-05 secs using 35.54% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.001 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 552698)...
+
+NOTE: 0 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -994.027
+2. Current log-likelihood: -958.641
+3. Current log-likelihood: -955.754
+Optimal log-likelihood: -955.646
+Rate parameters:  A-C: 0.23250  A-G: 4.25942  A-T: 2.78585  C-G: 2.02185  C-T: 3.68554  G-T: 1.00000
+Base frequencies:  A: 0.194  C: 0.268  G: 0.304  T: 0.234
+Gamma shape alpha: 0.688
+Parameters optimization took 3 rounds (0.025 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.00101495 secs using 90.35% CPU
+Computing ML distances took 0.001112 sec (of wall-clock time) 0.000956 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 3.60012e-05 secs using 58.33% CPU
+Constructing RapidNJ tree: done in 4.48227e-05 secs using 73.62% CPU
+Computing RapidNJ tree took 0.000106 sec (of wall-clock time) 0.000062 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -945.679
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.047 second
+Computing log-likelihood of 98 initial trees ... 0.079 seconds
+Current best score: -940.049
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -937.440
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -935.920
+BETTER TREE FOUND at iteration 4: -935.918
+UPDATE BEST LOG-LIKELIHOOD: -935.918
+Iteration 10 / LogL: -937.523 / Time: 0h:0m:0s
+Iteration 20 / LogL: -935.942 / Time: 0h:0m:0s
+Finish initializing candidate tree set (11)
+Current best tree score: -935.918 / CPU time: 0.632
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -935.918 / Time: 0h:0m:0s (0h:0m:2s left)
+UPDATE BEST LOG-LIKELIHOOD: -935.918
+Iteration 40 / LogL: -935.918 / Time: 0h:0m:1s (0h:0m:2s left)
+UPDATE BEST LOG-LIKELIHOOD: -935.918
+Iteration 50 / LogL: -954.015 / Time: 0h:0m:1s (0h:0m:1s left)
+Log-likelihood cutoff on original alignment: -960.086
+Iteration 60 / LogL: -935.942 / Time: 0h:0m:1s (0h:0m:1s left)
+Iteration 70 / LogL: -935.918 / Time: 0h:0m:2s (0h:0m:1s left)
+Iteration 80 / LogL: -935.936 / Time: 0h:0m:2s (0h:0m:0s left)
+Iteration 90 / LogL: -935.918 / Time: 0h:0m:2s (0h:0m:0s left)
+Iteration 100 / LogL: -935.918 / Time: 0h:0m:3s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -960.086
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.999
+TREE SEARCH COMPLETED AFTER 105 ITERATIONS / Time: 0h:0m:3s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -935.918
+Optimal log-likelihood: -935.915
+Rate parameters:  A-C: 0.44810  A-G: 4.29516  A-T: 2.82804  C-G: 2.03645  C-T: 3.66582  G-T: 1.00000
+Base frequencies:  A: 0.194  C: 0.268  G: 0.304  T: 0.234
+Gamma shape alpha: 0.656
+Parameters optimization took 1 rounds (0.002 sec)
+BEST SCORE FOUND : -935.915
+Creating bootstrap support values...
+Split supports printed to NEXUS file /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_unconstrained.splits.nex
+Total tree length: 5.897
+
+Total number of iterations: 105
+CPU time used for tree search: 3.067 sec (0h:0m:3s)
+Wall-clock time used for tree search: 3.279 sec (0h:0m:3s)
+Total CPU time used: 3.135 sec (0h:0m:3s)
+Total wall-clock time used: 3.356 sec (0h:0m:3s)
+
+Computing bootstrap consensus tree...
+Reading input file /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_unconstrained.splits.nex...
+22 taxa and 203 splits.
+Consensus tree written to /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_unconstrained.contree
+Reading input trees file /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_unconstrained.contree
+Log-likelihood of consensus tree: -935.935
+
+Analysis results written to: 
+  IQ-TREE report:                /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_unconstrained.iqtree
+  Maximum-likelihood tree:       /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_unconstrained.treefile
+  Likelihood distances:          /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_unconstrained.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_unconstrained.splits.nex
+  Consensus tree:                /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_unconstrained.contree
+  Screen log file:               /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_unconstrained.log
+
+Date and Time: Sun Dec 20 17:26:28 2026

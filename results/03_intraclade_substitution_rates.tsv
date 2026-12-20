@@ -1,0 +1,11 @@
+pair	description	c1_to_c2	c2_to_c1	total_changes	opp_c1	opp_c2	total_opp	rate_per_branch_opp	r_12	r_21
+CAG<->GAG	CAG<->GAG (1st-pos C<->G; syn ONLY if CAG=Glu)	0	0	0	99	115	214	0.0	0.0	0.0
+CAA<->GAA	CAA<->GAA (1st-pos C<->G; ALWAYS Gln<->Glu)	4	5	9	500	1031	1531	0.005879	0.008	0.00485
+CAG<->CAA	CAG<->CAA (3rd-pos G<->A; syn ONLY if CAG=Gln)	0	0	0	99	500	599	0.0	0.0	0.0
+GAG<->GAA	GAG<->GAA (3rd-pos G<->A; ALWAYS syn Glu)	1	15	16	115	1031	1146	0.013962	0.008696	0.014549
+CTG<->GTG	CTG<->GTG (1st-pos C<->G; ALWAYS Leu<->Val)	0	0	0	63	10	73	0.0	0.0	0.0
+CTA<->GTA	CTA<->GTA (1st-pos C<->G; ALWAYS Leu<->Val)	3	2	5	443	351	794	0.006297	0.006772	0.005698
+CCG<->GCG	CCG<->GCG (1st-pos C<->G; ALWAYS Pro<->Ala)	0	0	0	20	12	32	0.0	0.0	0.0
+CCA<->GCA	CCA<->GCA (1st-pos C<->G; ALWAYS Pro<->Ala)	0	0	0	146	259	405	0.0	0.0	0.0
+CAT<->GAT	CAT<->GAT (1st-pos C<->G; ALWAYS His<->Asp)	0	0	0	371	1195	1566	0.0	0.0	0.0
+CAC<->GAC	CAC<->GAC (1st-pos C<->G; ALWAYS His<->Asp)	0	0	0	54	126	180	0.0	0.0	0.0

@@ -1,0 +1,223 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Input file name: /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_masked_ac.aln.fna
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 552698
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 22 sequences with 90 nucleotide sites
+Number of constant sites: 21 (= 23.3333% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 21 (= 23.3333% of all sites)
+Number of parsimony informative sites: 56
+Number of distinct site patterns: 74
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+G4
+
+Rate parameter R:
+
+  A-C: 0.4481
+  A-G: 4.2952
+  A-T: 2.8280
+  C-G: 2.0365
+  C-T: 3.6658
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.1938
+  pi(C) = 0.2679
+  pi(G) = 0.3038
+  pi(T) = 0.2344
+
+Rate matrix Q:
+
+  A    -1.197   0.06885    0.7483    0.3802
+  C   0.04979   -0.8974    0.3548    0.4928
+  G    0.4773    0.3129   -0.9246    0.1344
+  T    0.3143    0.5633    0.1742    -1.052
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.6563
+
+ Category  Relative_rate  Proportion
+  1         0.06489        0.25
+  2         0.3422         0.25
+  3         0.9075         0.25
+  4         2.685          0.25
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -935.9147 (s.e. 61.8185)
+Unconstrained log-likelihood (without tree): -374.5023
+Number of free parameters (#branches + #model parameters): 50
+Akaike information criterion (AIC) score: 1971.8294
+Corrected Akaike information criterion (AICc) score: 2102.5986
+Bayesian information criterion (BIC) score: 2096.8199
+
+Total tree length (sum of branch lengths): 5.8971
+Sum of internal branch lengths: 2.0610 (34.9499% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0111) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'clad_AP040136_CUC_0' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---clad_AP040136_CUC_0
+|
+|      +**clad_AP040136_UUC_1
+|   +--| (86)
+|   |  +**clad_AP040136_UUC_15
++---| (65)
+|   |                                       +--arch_GCA_000008085.1_CUG_4
+|   |                                    +--| (40)
+|   |                                    |  +------------------arch_GCA_000402355.1_UUG_6
+|   |                            +-------| (87)
+|   |                            |       |                  +**arch_GCA_030055615.1_UUG_9
+|   |                            |       |               +--| (73)
+|   |                            |       |               |  +--arch_GCF_000016525.1_UUG_19
+|   |                            |       |  +------------| (98)
+|   |                            |       |  |            +---arch_GCA_030055615.1_CUG_10
+|   |                            |       +--| (45)
+|   |                            |          |  +----arch_GCF_000017185.1_UUG_13
+|   |                            |          +**| (42)
+|   |                            |             |  +**arch_GCF_000091665.1_UUG_14
+|   |                            |             +--| (90)
+|   |                            |                +**arch_GCF_000091665.1_UUG_18
+|   |                         +--| (59)
+|   |                         |  |   +-----arch_GCA_000402355.1_UUC_5
+|   |                         |  +---| (87)
+|   |                         |      +--------arch_GCA_027068385.1_UUC_7
+|   |                      +**| (45)
+|   |                      |  |    +--arch_GCA_030055615.1_CUC_8
+|   |                      |  +----| (82)
+|   |                      |       +--arch_GCF_000016525.1_UUC_20
+|   |                   +--| (86)
+|   |                   |  +**arch_GCF_000091665.1_UUC_17
+|   |                +**| (23)
+|   |                |  +--arch_GCF_000017185.1_UUC_12
+|   +----------------| (85)
+|                    |  +**arch_GCF_000017185.1_UUC_11
+|                    +--| (46)
+|                       +**arch_GCF_000017185.1_UUC_21
+|
+|                                  +**clad_AP040136_UUG_2
+|  +-------------------------------| (100)
+|  |                               +**clad_AP040136_UUG_16
++**| (46)
+   +-----------------------clad_ERZ28654971_CUG_3
+
+Tree in newick format:
+
+(clad_AP040136_CUC_0:0.1398067808,((clad_AP040136_UUC_1:0.0000010000,clad_AP040136_UUC_15:0.0000010000)86:0.0689677632,(((((((arch_GCA_000008085.1_CUG_4:0.0701717934,arch_GCA_000402355.1_UUG_6:0.6016696660)40:0.0494169571,(((arch_GCA_030055615.1_UUG_9:0.0058752049,arch_GCF_000016525.1_UUG_19:0.1204114846)73:0.0825197154,arch_GCA_030055615.1_CUG_10:0.1279717254)98:0.4129332399,(arch_GCF_000017185.1_UUG_13:0.1795615573,(arch_GCF_000091665.1_UUG_14:0.0000010000,arch_GCF_000091665.1_UUG_18:0.0000010000)90:0.1065448391)42:0.0000023158)45:0.0823027083)87:0.2694445219,(arch_GCA_000402355.1_UUC_5:0.1986555786,arch_GCA_027068385.1_UUC_7:0.2894409240)87:0.1379028263)59:0.0691745911,(arch_GCA_030055615.1_CUC_8:0.0749905337,arch_GCF_000016525.1_UUC_20:0.0740693515)82:0.1577253512)45:0.0000020762,arch_GCF_000091665.1_UUC_17:0.0000010000)86:0.1196195528,arch_GCF_000017185.1_UUC_12:0.0288205476)23:0.0000029306,(arch_GCF_000017185.1_UUC_11:0.0000010000,arch_GCF_000017185.1_UUC_21:0.0000010000)46:0.0241874172)85:0.5282975531)65:0.1515868390,((clad_AP040136_UUG_2:0.0000010000,clad_AP040136_UUG_16:0.0000010000)100:0.9810653536,clad_ERZ28654971_CUG_3:0.7438560013)46:0.0001024949);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -935.934951
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++---clad_AP040136_CUC_0
+|
+|      +--clad_AP040136_UUC_1
+|   +--| (86)
+|   |  +--clad_AP040136_UUC_15
++---| (65)
+|   |                                       +--arch_GCA_000008085.1_CUG_4
+|   |                                    +--| (40)
+|   |                                    |  +------------------arch_GCA_000402355.1_UUG_6
+|   |                            +-------| (87)
+|   |                            |       |                  +--arch_GCA_030055615.1_UUG_9
+|   |                            |       |               +--| (73)
+|   |                            |       |               |  +--arch_GCF_000016525.1_UUG_19
+|   |                            |       |  +------------| (98)
+|   |                            |       |  |            +---arch_GCA_030055615.1_CUG_10
+|   |                            |       +--| (45)
+|   |                            |          |  +----arch_GCF_000017185.1_UUG_13
+|   |                            |          +--| (42)
+|   |                            |             |  +--arch_GCF_000091665.1_UUG_14
+|   |                            |             +--| (90)
+|   |                            |                +--arch_GCF_000091665.1_UUG_18
+|   |                         +--| (59)
+|   |                         |  |   +-----arch_GCA_000402355.1_UUC_5
+|   |                         |  +---| (87)
+|   |                         |      +--------arch_GCA_027068385.1_UUC_7
+|   |                      +--| (45)
+|   |                      |  |    +--arch_GCA_030055615.1_CUC_8
+|   |                      |  +----| (82)
+|   |                      |       +--arch_GCF_000016525.1_UUC_20
+|   |                   +--| (86)
+|   |                   |  +--arch_GCF_000091665.1_UUC_17
+|   |                +--| (24)
+|   |                |  |  +--arch_GCF_000017185.1_UUC_11
+|   |                |  +--| (46)
+|   |                |     +--arch_GCF_000017185.1_UUC_21
+|   +----------------| (85)
+|                    +--arch_GCF_000017185.1_UUC_12
+|
+|                                 +--clad_AP040136_UUG_2
+|  +------------------------------| (100)
+|  |                              +--clad_AP040136_UUG_16
++--| (46)
+   +-----------------------clad_ERZ28654971_CUG_3
+
+
+Consensus tree in newick format: 
+
+(clad_AP040136_CUC_0:0.1400610871,((clad_AP040136_UUC_1:0.0000024093,clad_AP040136_UUC_15:0.0000023823)86:0.0689750733,(((((((arch_GCA_000008085.1_CUG_4:0.0704829642,arch_GCA_000402355.1_UUG_6:0.6039213356)40:0.0494568205,(((arch_GCA_030055615.1_UUG_9:0.0062509008,arch_GCF_000016525.1_UUG_19:0.1204171103)73:0.0843973119,arch_GCA_030055615.1_CUG_10:0.1260758886)98:0.4159895561,(arch_GCF_000017185.1_UUG_13:0.1804538479,(arch_GCF_000091665.1_UUG_14:0.0000021458,arch_GCF_000091665.1_UUG_18:0.0000023823)90:0.1063764872)42:0.0000021632)45:0.0826864283)87:0.2705473995,(arch_GCA_000402355.1_UUC_5:0.1990329368,arch_GCA_027068385.1_UUC_7:0.2903319024)87:0.1382468060)59:0.0693916206,(arch_GCA_030055615.1_CUC_8:0.0751910242,arch_GCF_000016525.1_UUC_20:0.0742407332)82:0.1580108715)45:0.0000025942,arch_GCF_000091665.1_UUC_17:0.0000023823)86:0.1201022409,(arch_GCF_000017185.1_UUC_11:0.0121040839,arch_GCF_000017185.1_UUC_21:0.0000023823)46:0.0112321078)24:0.0000021583,arch_GCF_000017185.1_UUC_12:0.0290702037)85:0.5295979993)65:0.1521895014,((clad_AP040136_UUG_2:0.0000023653,clad_AP040136_UUG_16:0.0000023823)100:0.9838602806,clad_ERZ28654971_CUG_3:0.7462614390)46:0.0000023687);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_unconstrained.treefile -m "GTR{0.448099,4.29516,2.82804,2.03645,3.66582}+F{0.19378,0.267943,0.303828,0.23445}+G4{0.656281}" --length 90
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_masked_ac.aln.fna --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /Users/kamen/.gemini/antigravity/scratch/conjecture-199/results/trna_gatde/trna_masked_ac.aln.fna --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec 20 17:26:28 2026
+Total CPU time used: 3.13523 seconds (0h:0m:3s)
+Total wall-clock time used: 3.365860939 seconds (0h:0m:3s)
+
