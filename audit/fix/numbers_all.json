@@ -475,6 +475,7 @@
  "n_ctrl_total_endo": "6",
  "date": "2026-12-20",
  "clade_lengths": "AP040136 238.0 kb; ERZ28654971 160.5 kb; ERZ21818090 116.7 kb; ERZ925373 58.5 kb",
+ "code_doi": "10.5281/zenodo.25463002",
  "feedback_chars": "3,476",
  "feedback_chars_raw": "3476"
 }

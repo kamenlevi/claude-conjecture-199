@@ -24,5 +24,7 @@ rep = (F / "REPORT_REVISED.md").read_text() + (F / "ANTHROPIC_FEEDBACK_REVISED.t
 miss = [k for k, v in used.items() if v not in rep]
 if miss:
     print("values not found in rendered text:", miss); bad += 1
+if "XXXXXXXX" in (F / "ANTHROPIC_FEEDBACK_REVISED.txt").read_text():
+    print("NOTE: a DOI placeholder (XXXXXXXX) remains in ANTHROPIC_FEEDBACK_REVISED.txt; replace it before the text is sent")
 print("check_text:", "FAIL" if bad else "OK", f"({len(used)} keys used)")
 sys.exit(1 if bad else 0)

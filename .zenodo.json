@@ -1,0 +1,28 @@
+{
+  "title": "Testing Claude Conjecture #199: do Sukunaarchaeum and relatives read the glutamine codon CAG as glutamate? (code, tables and revised report)",
+  "upload_type": "software",
+  "description": "Code, derived tables, figure and revised report for an independent re-analysis of Claude Conjecture #199 (https://conjectures.claude.com/genome-gazing/199), which proposes that Sukunaarchaeum and most known relatives read the glutamine codon CAG mainly as glutamate. Uses only public sequence data (GenBank, ENA, UniProt). Masking CAG and CAA before alignment, CAG sits at conserved glutamate sites in the published genome AP040136 (one-sided gene-stratified exact p from 1.3e-6 at the page's 80% agreement rule; the strictest tier is marginal after removing ORFs), with controls, an anti-drift expectation, tRNA and GatDE re-checks, and a count of the tests run. The evidence is consistent with a reassignment; alignments cannot show that CAG is translated as glutamate (that needs mass spectrometry of the proteins), and the clade membership of the three metagenome contigs is not demonstrated. Several first-pass results were withdrawn after an independent audit; the first-pass files are archived unchanged. Original analysis by Google Antigravity (Gemini); audit and revision by Anthropic Claude, under the direction of the author, who is responsible for the content.",
+  "creators": [
+    {
+      "name": "Levi, Kamen Petrov",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0003-1626-5919"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "genetic code",
+    "codon reassignment",
+    "Sukunaarchaeum",
+    "DPANN",
+    "ultra-reduced archaea",
+    "Claude Conjectures"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://conjectures.claude.com/genome-gazing/199",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
