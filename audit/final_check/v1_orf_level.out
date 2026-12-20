@@ -1,0 +1,3 @@
+T80: CAG 22E/2Q  CAA 14E/71Q  ORFs=36 informative=13  strat p=1.3262e-06  worst LOO=1.2538e-04  worst-of-triples=2.0820e-03 (286 fits)
+T90: CAG 14E/1Q  CAA 9E/53Q  ORFs=29 informative=10  strat p=2.2541e-04  worst LOO=1.2377e-03  worst-of-triples=1.6818e-02 (120 fits)
+T100: CAG 13E/1Q  CAA 6E/45Q  ORFs=26 informative=9  strat p=8.1066e-04  worst LOO=3.3730e-03  worst-of-triples=4.3651e-02 (84 fits)

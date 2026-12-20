@@ -1,0 +1,5 @@
+low-GC controls in table: 24 | bacteria: 11
+  T80: CAG 366 E / 3740 Q   (report: T80 111/1705, T100 18/879)
+  T100: CAG 85 E / 1910 Q   (report: T80 111/1705, T100 18/879)
+pooled T80: strata=100  p(ORF strata)=6.47e-14   (report: T100 9.1e-10, T80 1.0e-16)
+pooled T100: strata=69  p(ORF strata)=7.13e-08   (report: T100 9.1e-10, T80 1.0e-16)

@@ -1,0 +1,11 @@
+OGs=66, sequences not matched back to an ORF=0
+  CAG_GAG: rebuilt=20  03b_json=20
+  CAG_GAA: rebuilt=114  03b_json=114
+  CAA_GAA: rebuilt=132  03b_json=132
+  CAA_GAG: rebuilt=35  03b_json=35
+  CAG_CAA: rebuilt=28  03b_json=28
+  GAG_GAA: rebuilt=166  03b_json=166
+  total exchanges involving CAG=746, CAA=1733, GAG=952
+  CAG_to_Glu_frac rebuilt: 0.1796 json: 0.1796
+  OGs with >=1 CAG<->GAA pair: 39 ; top 5 OGs: [('og_045.aln', 13, 0), ('og_004.aln', 10, 3), ('og_025.aln', 10, 1), ('og_046.aln', 9, 1), ('og_056.aln', 7, 3)]
+  OGs with >=1 CAG<->CAA pair: 18

@@ -1,0 +1,61 @@
+== 1. Clade pooled, by threshold
+  T80: CAG 45E/3Q of 93 invariant | CAA 33E/182Q of 349 | OR=82.7 p=9.58e-26
+  T90: CAG 30E/2Q of 45 invariant | CAA 18E/137Q of 210 | OR=114.2 p=6.21e-20
+  T100: CAG 25E/1Q of 33 invariant | CAA 14E/111Q of 162 | OR=198.2 p=1.49e-17
+== 1b. Per genome (T80 / T100)
+  AP040136     T80 CAG 22E/2Q CAA 14E/71Q p=1.2e-11 | T100 CAG 13E/1Q CAA 6E/45Q p=2.1e-08
+  ERZ21818090  T80 CAG 3E/0Q CAA 8E/59Q p=0.003 | T100 CAG 2E/0Q CAA 3E/33Q p=0.014
+  ERZ28654971  T80 CAG 17E/1Q CAA 10E/50Q p=2e-09 | T100 CAG 8E/0Q CAA 4E/31Q p=3.4e-06
+  ERZ925373    T80 CAG 3E/0Q CAA 1E/2Q p=0.4 | T100 CAG 2E/0Q CAA 1E/2Q p=0.4
+== 1c. Leave one clade genome out (T100)
+  without AP040136    : CAG 12E/0Q, CAA 8E/66Q, p=8.24e-10
+  without ERZ21818090 : CAG 23E/1Q, CAA 11E/78Q, p=1.04e-14
+  without ERZ28654971 : CAG 17E/1Q, CAA 10E/80Q, p=4.94e-12
+  without ERZ925373   : CAG 23E/1Q, CAA 13E/109Q, p=1.33e-16
+== 2. Expected CAG at Q-invariant sites if CAG meant Gln
+  T80: observed CAG at Q-invariant sites = 3, expected from CAG:CAA usage ~ 47.8
+  T100: observed CAG at Q-invariant sites = 1, expected from CAG:CAA usage ~ 29.1
+  AP040136     genome-wide CAG=663 CAA=2293 GAG=1026 GAA=3067 CAG share of CA[AG]=0.224
+  ERZ21818090  genome-wide CAG=115 CAA=423 GAG=242 GAA=1648 CAG share of CA[AG]=0.214
+  ERZ28654971  genome-wide CAG=561 CAA=1022 GAG=565 GAA=1963 CAG share of CA[AG]=0.354
+  ERZ925373    genome-wide CAG=296 CAA=478 GAG=264 GAA=581 CAG share of CA[AG]=0.382
+== 3. Control drift test (archaeal_dpann_ctrl group)
+  T80: 7/14 controls p<0.01; pooled CAG/GAG@E=0.037 vs CAA/GAA@E=0.016, p=1.23e-23; hits=['GCA_000402355.1', 'GCA_002404835.1', 'GCA_002483745.1', 'GCA_018829335.1', 'GCA_035655375.1', 'GCF_000016525.1', 'GCF_003550015.1']
+  T90: 6/14 controls p<0.01; pooled CAG/GAG@E=0.021 vs CAA/GAA@E=0.008, p=2.77e-12; hits=['GCA_000402355.1', 'GCA_002404835.1', 'GCA_002483745.1', 'GCA_018829335.1', 'GCA_035655375.1', 'GCF_000016525.1']
+  T100: 5/14 controls p<0.01; pooled CAG/GAG@E=0.015 vs CAA/GAA@E=0.006, p=2.19e-07; hits=['GCA_002404835.1', 'GCA_002483745.1', 'GCA_018829335.1', 'GCA_035655375.1', 'GCF_000016525.1']
+== 4. Control identities (FASTA header of first record)
+  controls      GCA_000008085.1  >AE017199.1 Nanoarchaeum equitans Kin4-M chromosome, complete genome
+  controls      GCA_000402355.1  >AQRS01000001.1 Candidatus Iainarchaeum andersonii SCGC AAA011-E11 A11E11DRAFT_contig_42_0.43_C
+  controls      GCA_002399785.1  >ENA|DHEH01000001|DHEH01000001.1 TPA_asm: Bacillales bacterium UBA4855 UBA4855_contig_112, whol
+  controls      GCA_002404835.1  >ENA|DHKM01000001|DHKM01000001.1 TPA_asm: Bacillales bacterium UBA4694 UBA4694_contig_10615, wh
+  controls      GCA_002438785.1  >ENA|DJQS01000001|DJQS01000001.1 TPA_asm: Bacillales bacterium UBA6380 UBA6380_contig_1027, who
+  controls      GCA_002483745.1  >ENA|DLIM01000001|DLIM01000001.1 TPA_asm: Bacillales bacterium UBA7642 UBA7642_contig_17999, wh
+  controls      GCA_018829335.1  >JAHJUD010000035.1 MAG: Candidatus Micrarchaeota archaeon isolate OS_PC_MetaG.mb.82 OS_PC_MetaG
+  controls      GCA_027068385.1  >JAMOTR010000001.1 MAG: Candidatus Heimdallarchaeota archaeon isolate 4571-419_metabat2_scaf2bi
+  controls      GCA_030055615.1  >JASFYN010000001.1 MAG: Methanothermobacter sp. isolate JZ_65_OP_bin_148 NODE_1_length_543363_c
+  controls      GCA_035655375.1  >DASRUO010000001.1 MAG TPA_asm: archaeon isolate SMAG_U8114 k141_1115854, whole genome shotgun 
+  controls      GCF_000016525.1  >NC_009515.1 Methanobrevibacter smithii ATCC 35061, complete sequence
+  controls      GCF_000017185.1  >NC_009635.1 Methanococcus aeolicus Nankai-3, complete sequence
+  controls      GCF_000091665.1  >NC_000909.1 Methanocaldococcus jannaschii DSM 2661, complete sequence
+  controls      GCF_003550015.1  >NZ_QXEV01000001.1 Anaeroplasma bactoclasticum strain ATCC 27112 EI71DRAFT_scaffold00001.1, who
+  ultra_reduced GCA_000023645.1  >CP001226.1 Candidatus Hodgkinia cicadicola Dsem, complete genome
+  ultra_reduced GCA_000147015.1  >CP002161.1 Candidatus Zinderia insecticola CARI, complete genome
+  ultra_reduced GCF_000010365.1  >NC_008512.1 Candidatus Carsonella ruddii PV, complete sequence
+  ultra_reduced GCF_000017525.1  >NC_010118.1 Candidatus Sulcia muelleri GWSS, complete genome
+  ultra_reduced GCF_000219195.1  >NC_015736.1 Candidatus Tremblaya princeps PCIT, complete genome
+  ultra_reduced GCF_000442605.1  >NC_021919.1 Candidatus Nasuia deltocephalinicola str. NAS-ALF, complete genome
+== 5. D-arm 8-26 of AP040136 tRNA(CUG) vs all AP040136 tRNAs (crude: assumes pos1 = first nt of annotation + offset)
+  CUG D-arm: TGGTGTAATGGTTAAGCAT
+  18/19  tRNA-Gln   @205767  TGGTGTAATGGTTTAGCAT
+  15/19  tRNA-Cys   @ 37884  TGGTGAAATGGTTTAACAC
+  14/19  tRNA-Asp   @140248  TAGTATAATGGCTTAGTAT
+  13/19  tRNA-Gly   @169156  TGGTATAAGGGTTATTACT
+  12/19  tRNA-Ser   @ 78390  TCGTATAATGGTTATTACA
+  12/19  tRNA-Phe   @116144  TAGTATAATGGAAATGCCA
+  12/19  tRNA-Asn   @172037  AGCTCAATTGGTAGAGCAT
+  12/19  tRNA-Arg   @204938  GTGTTAAAGGTTTTAGCAT
+  11/19  tRNA-Lys   @159606  TAGCGTAATTGGTTAACGC
+  11/19  tRNA-Ile   @116379  TAGCATAGTGGTTAATGCA
+== 6. Exchange partners (03b JSON)
+  CAG top5: [('GAA', 114), ('AAA', 77), ('AAT', 40), ('GAT', 35), ('TTA', 31)]
+  GAG top6: [('GAA', 166), ('AAA', 108), ('AAT', 67), ('GAT', 56), ('CAA', 35), ('TTA', 33)]

@@ -1,0 +1,6 @@
+clade ORFs: 545 | in a family: 162
+pooled T80: strata=61  p(family strata)=1.03e-16
+pooled T90: strata=49  p(family strata)=3.08e-12
+pooled T100: strata=44  p(family strata)=9.08e-10
+(report: T100 9.1e-10, T80 1.0e-16)
+low-GC controls: 12 | T80 CAG 111 E / 1705 Q | T100 CAG 18 E / 879 Q   (report: 111/1705 and 18/879)

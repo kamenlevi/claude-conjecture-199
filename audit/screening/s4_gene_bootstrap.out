@@ -1,0 +1,5 @@
+point: CAG<->CAA 28/746 vs GAG<->GAA 166/952  OR=0.187 (Fisher p=1.98e-20)
+point: CAG->Glu 134/746 vs CAA->Glu 167/1733  OR=2.054 (Fisher p=2.02e-08)
+bootstrap over 66 ortholog families (10,000 reps):
+  OR(CAG<->CAA vs GAG<->GAA): 95% CI 0.111-0.283; reps with OR>=1: 0.0000
+  OR(CAG->Glu vs CAA->Glu):   95% CI 1.538-2.749; reps with OR<=1: 0.0000
