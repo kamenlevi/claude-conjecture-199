@@ -29,6 +29,7 @@ audit/fix/ANTHROPIC_FEEDBACK_REVISED.txt   text for the conjecture page's feedba
 audit/fix/FIX_LOG.md                  what the audit asked for and what was done
 audit/fix/scripts/                    revised pipeline r0-r9, figure, report builder, text lint
 audit/fix/results/, tables/, figures/ outputs of the revised pipeline (Fig1_revised, TableS1-S3, tests_registry)
+manuscript/                           manuscript.pdf and manuscript.tex: layout-only conversion of audit/fix/REPORT_REVISED.md for the Zenodo preprint (built by audit/fix/scripts/build_manuscript.sh; needs pandoc and pdflatex)
 audit/fix/results/conjecture_page_199_provenance.md  source, retrieval date, SHA-256 and short quotations of the conjecture page (the full saved copy is retained locally, not redistributed)
 audit/fix/logs/                       hash manifests (original_manifest_sha256.txt: first-pass files at their first locations; original_manifest_sha256_archived.txt: the same hashes after the archive move), number check, run logs
 audit/SCREENING_REVIEW_199.md         the independent screening review that triggered the revision
@@ -74,6 +75,7 @@ Inputs are public: the AP040136.1 genome (GenBank) and contigs from ENA analyses
 for s in r0_control_annotation r1_rerun_persite r1b_fidelity_and_code r2_gene_level_tests r3_clade_membership r3b_page_membership; do python3 audit/fix/scripts/$s.py; done
 bash audit/fix/scripts/r4_run_trnascan.sh
 for s in r4_parse_trnas r4b_darm r5_gatde_hmm r6_exchange_descriptive r7_gc3_drift_test r8_robustness r9_tests_registry fig1_revised build_report check_text; do python3 audit/fix/scripts/$s.py; done
+bash audit/fix/scripts/build_manuscript.sh   # optional: manuscript/manuscript.pdf from the report (pandoc, pdflatex)
 ```
 
 All revised scripts locate the project from their own path. The original scripts in `scripts/`, the files of the screening session (`audit/SCREENING_REVIEW_199.md`, `audit/screening/`; not edited) and of the final re-check (`audit/final_check/`) and the tool logs and verifier reports under `audit/fix/` still record absolute paths of the machine they were produced on. `requirements-lock.txt` gives the exact package versions that reproduce the reported numbers; `requirements.txt` gives minimum versions. Compute ran at low priority (`nice -n 15`); thread counts are set in each script.

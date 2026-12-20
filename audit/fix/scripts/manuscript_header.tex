@@ -1,0 +1,13 @@
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{etoolbox}
+\usepackage{booktabs}
+\graphicspath{{../../audit/fix/}}
+\emergencystretch=4em
+\newcommand{\tablesize}{\footnotesize}
+\AtBeginEnvironment{longtable}{\tablesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.1}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em plus 0.2em minus 0.1em}
+\makeatletter
+\def\@maketitle{\newpage\null\vskip 1.5em\begin{center}{\Large\bfseries\@title\par}\vskip 1.2em{\large\lineskip .5em\begin{tabular}[t]{c}\@author\end{tabular}\par}\vskip 0.8em{\large\@date}\end{center}\par\vskip 1em}
+\makeatother
